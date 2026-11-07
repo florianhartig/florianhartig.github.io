@@ -14,16 +14,17 @@ links:
   - name: "Database (DOI)"
     url: "https://doi.org/10.5880/PIK.2020.006"
 # Entry in the publication list: title and first-release year
-# from the Crossref record of the CRAN DOI, authors from the credit line below.
+# from the Crossref record of the CRAN DOI, authors in its order (the credit
+# line below names the maintainer first).
 pub_entry:
   title: "ProfoundData: Downloading and Exploring Data from the PROFOUND Database"
   year: "2020"
   doi: "10.32614/CRAN.package.ProfoundData"
   authors:
-    - "Florian Hartig"
     - "Ramiro Silveyra Gonzalez"
     - "Christopher Reyer"
     - "Mats Mahnken"
+    - "Florian Hartig"
 ---
 
 **ProfoundData** is an R interface to the PROFOUND database, which collects

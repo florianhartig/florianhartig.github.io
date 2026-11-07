@@ -9,9 +9,6 @@
 CLAUDE.md
 .mcp.json
 
-# Output of scripts/citation_stats.R — personal research data, not site content
-/citation_reports/
-
 # Dropbox conflict files, macOS
 *onflicted copy*
 .DS_Store

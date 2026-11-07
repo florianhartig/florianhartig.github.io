@@ -34,6 +34,9 @@ User-agent: Claude-SearchBot
 Disallow: /publications/*?
 Allow: /
 
+# Not crawlers but control tokens, read by Googlebot and Applebot: whether
+# content may be used for Gemini (Google-Extended) and for training Apple's
+# models (Applebot-Extended).
 User-agent: Google-Extended
 Disallow: /publications/*?
 Allow: /

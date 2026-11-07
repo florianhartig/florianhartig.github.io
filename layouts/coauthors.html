@@ -26,7 +26,7 @@
     <p class="ca-summary">In my studies and publications, I have collaborated with {{ lang.FormatNumber 0 $c.count }} co-authors across {{ $nCountries }} countries and territories. <button type="button" class="au-toggle ca-method-toggle" aria-expanded="false" aria-controls="ca-method" hidden>Methodology <span class="au-cue" aria-hidden="true">▶</span></button></p>
     {{- /* Visible without JS; the script collapses it behind the toggle. */}}
     <div class="ca-method" id="ca-method">
-      <p>Co-authors are counted from the author lists of the {{ len (where site.RegularPages "Section" "publications") }} <a href="{{ $pubs }}">publications</a> on this site (including preprints and book chapters); different spellings of the same name are merged. The map shows each co-author's last known institution at city level, checked by hand where possible against staff pages, ORCID records and recent papers; where no newer evidence was found, the affiliation on the joint paper is used, and retired or deceased co-authors are shown at their last institution; co-authors who left research are shown at their current employer. {{ $c.located }} of {{ $c.count }} co-authors are mapped; the others are not, mostly because no reliable affiliation was found. Countries are those of the current institutions. As of {{ time.Format "2 January 2006" $c.locations_as_of }}. Larger dots: more co-authors in the same city.</p>
+      <p>Co-authors are counted from the author lists of the {{ len (where site.RegularPages "Section" "publications") }} <a href="{{ $pubs }}">publications</a> on this site (including preprints and book chapters); different spellings of the same name are merged. The map shows each co-author's last known institution at city level, checked by hand where possible against staff pages, ORCID records and recent papers; where no newer evidence was found, the affiliation on the joint paper is used, and retired or deceased co-authors, and co-authors who left research, are shown at their last research institution. {{ $c.located }} of {{ $c.count }} co-authors are mapped; the others are not, mostly because no reliable affiliation was found. Countries are those of the institutions shown. As of {{ time.Format "2 January 2006" $c.locations_as_of }}. Larger dots: more co-authors in the same city.</p>
       <p>Sources: OpenAlex, Crossref, ORCID, ROR and institutional pages; city coordinates from ROR/GeoNames and OpenStreetMap (© OpenStreetMap contributors); map: Natural Earth. If you are a co-author and would like your entry corrected or removed, please <a href="{{ "/contact/" | relURL }}">get in touch</a>.</p>
     </div>
 
@@ -77,10 +77,13 @@
     <p class="ca-note">By number of joint publications; ties are ordered by the most recent joint publication.</p>
 
     <h2>All co-authors</h2>
+    <details class="ca-all-list">
+      <summary>Show all {{ len $c.people }} names</summary>
     <p class="ca-all">
       {{- range $i, $p := sort $c.people "id" }}{{ if $i }}, {{ end }}<a href="{{ $pubs }}?keys={{ delimit $p.papers "," }}&amp;with={{ $p.name | urlquery }}">{{ $p.name }}</a>{{ end -}}
     </p>
     <p class="ca-note">Alphabetical by family name. Each name opens the list of joint publications.</p>
+    </details>
 
     <details class="ca-bycountry">
       <summary>Co-authors by country and institution</summary>

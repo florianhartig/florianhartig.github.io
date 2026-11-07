@@ -82,7 +82,7 @@ people:
     y: 69.6
   - id: "reyer-c"
     name: "Christopher P. O. Reyer"
-    aliases: ["Christopher Reyer"]
+    aliases: ["C. Reyer"]
     n: 6
     papers: ["mahnken2022accuracy", "ruizbenito2020available", "reyer2020profound", "berzaghi2020towards", "bugmann2019tree", "vanoijen2013bayesian"]
     institution: "Potsdam Institute for Climate Impact Research"
@@ -190,7 +190,7 @@ people:
     y: 77.2
   - id: "bohn-f"
     name: "Friedrich J. Bohn"
-    aliases: ["Friedrich Bohn"]
+    aliases: ["F. J. Bohn", "Friedrich Bohn"]
     n: 5
     papers: ["mahnken2022accuracy", "reyer2020profound", "berzaghi2020towards", "bugmann2019tree", "vanoijen2013bayesian"]
     institution: "Helmholtz Centre for Environmental Research"
@@ -202,7 +202,7 @@ people:
     y: 65.6
   - id: "cameron-d"
     name: "David R. Cameron"
-    aliases: ["David Cameron"]
+    aliases: ["D. R. Cameron", "David Cameron"]
     n: 5
     papers: ["mahnken2022accuracy", "cameron2022issues", "oberpriller2021towards", "reyer2020profound", "vanoijen2013bayesian"]
     institution: "UK Centre for Ecology & Hydrology"
@@ -214,7 +214,7 @@ people:
     y: 52.8
   - id: "minunno-f"
     name: "Francesco Minunno"
-    aliases: ["Francesco Minnuno"]
+    aliases: ["F. Minunno", "Francesco Minnuno"]
     n: 5
     papers: ["mahnken2022accuracy", "cameron2022issues", "trotsiuk2020assessing", "augustynczik2017productivity", "vanoijen2013bayesian"]
     institution: "University of Helsinki"
@@ -310,7 +310,7 @@ people:
     y: 89.0
   - id: "lasch-born-p"
     name: "Petra Lasch-Born"
-    aliases: ["Petra Lasch"]
+    aliases: ["P. Lasch"]
     n: 4
     papers: ["mahnken2022accuracy", "reyer2020profound", "bugmann2019tree", "vanoijen2013bayesian"]
     institution: "Potsdam Institute for Climate Impact Research"
@@ -322,7 +322,7 @@ people:
     y: 62.5
   - id: "makela-a"
     name: "Annikki Mäkelä"
-    aliases: []
+    aliases: ["A. Mäkelä"]
     n: 4
     papers: ["mahnken2022accuracy", "ruizbenito2020available", "reyer2020profound", "vanoijen2013bayesian"]
     institution: "University of Helsinki"
@@ -454,7 +454,7 @@ people:
     y: 74.1
   - id: "latifi-h"
     name: "Hooman Latifi"
-    aliases: []
+    aliases: ["H. Latifi"]
     n: 4
     papers: ["fassnacht2018using", "latifi2015assessing", "latifi2015stratified", "fassnacht2014importance"]
     institution: "K. N. Toosi University of Technology"
@@ -682,7 +682,7 @@ people:
     y: 88.5
   - id: "bagnara-m"
     name: "Maurizio Bagnara"
-    aliases: []
+    aliases: ["M. Bagnara"]
     n: 3
     papers: ["dormann2020plant", "bagnara2019r", "pullens2017nucombog"]
     institution: "Justus-Liebig-Universität Gießen"
@@ -802,7 +802,7 @@ people:
     y: 94.5
   - id: "silveyra-gonzalez-r"
     name: "Ramiro Silveyra Gonzalez"
-    aliases: ["Ramiro Silveyra González"]
+    aliases: ["R. Silveyra González"]
     n: 3
     papers: ["reyer2020profound", "bagnara2019r", "pullens2017nucombog"]
     institution: "Karlsruhe Institute of Technology"
@@ -874,7 +874,7 @@ people:
     y: 65.6
   - id: "fassnacht-f"
     name: "Fabian Ewald Fassnacht"
-    aliases: ["Fabian E. Fassnacht", "Fabian Fassnacht"]
+    aliases: ["F. E. Fassnacht", "Fabian E. Fassnacht"]
     n: 3
     papers: ["fassnacht2018using", "latifi2015stratified", "fassnacht2014importance"]
     institution: "Freie Universität Berlin"
@@ -1689,8 +1689,8 @@ people:
     x: 528.9
     y: 92.3
   - id: "van-oijen-m"
-    name: "Marcel van Oijen"
-    aliases: ["Marcel Van Oijen"]
+    name: "Marcel Van Oijen"
+    aliases: ["M. van Oijen"]
     n: 2
     papers: ["cameron2022issues", "vanoijen2013bayesian"]
     institution: "Biomathematics and Statistics Scotland"
@@ -2122,7 +2122,7 @@ people:
     y: 72.8
   - id: "mette-t"
     name: "Tobias Mette"
-    aliases: []
+    aliases: ["T. Mette"]
     n: 2
     papers: ["bugmann2019tree", "vanoijen2013bayesian"]
     institution: "Bayerische Landesanstalt für Wald und Forstwirtschaft"
@@ -2134,7 +2134,7 @@ people:
     y: 74.1
   - id: "rammer-w"
     name: "Werner Rammer"
-    aliases: []
+    aliases: ["W. Rammer"]
     n: 2
     papers: ["bugmann2019tree", "vanoijen2013bayesian"]
     institution: "Technical University of Munich"
@@ -2259,19 +2259,19 @@ people:
     y: 76.8
   - id: "berger-c"
     name: "Christian Berger"
-    aliases: []
+    aliases: ["C. Berger"]
     n: 2
     papers: ["latifi2015stratified", "fassnacht2014importance"]
-    institution: "City of Jena, Dept. for Urban Development and Environment (Team Geoinformation)"
+    institution: "Friedrich Schiller University Jena"
     city: "Jena"
     country: "Germany"
-    lat: 50.9282
-    lon: 11.5879
-    x: 526.3
+    lat: 50.9288
+    lon: 11.5899
+    x: 526.4
     y: 66.7
   - id: "corvalan-p"
     name: "Patricio Corvalán"
-    aliases: []
+    aliases: ["P. Corvalán"]
     n: 2
     papers: ["latifi2015stratified", "fassnacht2014importance"]
     institution: "University of Chile"
@@ -2283,7 +2283,7 @@ people:
     y: 364.8
   - id: "hernandez-j"
     name: "Jaime Hernández"
-    aliases: []
+    aliases: ["J. Hernández"]
     n: 2
     papers: ["latifi2015stratified", "fassnacht2014importance"]
     institution: "University of Chile"
@@ -2295,7 +2295,7 @@ people:
     y: 364.8
   - id: "koch-b"
     name: "Barbara Koch"
-    aliases: []
+    aliases: ["B. Koch"]
     n: 2
     papers: ["latifi2015stratified", "fassnacht2014importance"]
     institution: "University of Freiburg"
@@ -2918,7 +2918,7 @@ people:
     x: 498.5
     y: 65.4
   - id: "burkle-l"
-    name: "Laura Burkle"
+    name: "Laura A. Burkle"
     aliases: []
     n: 1
     papers: ["dormann2025predicting"]
@@ -2954,7 +2954,7 @@ people:
     x: 286.9
     y: 93.4
   - id: "castillo-w"
-    name: "William Castillo"
+    name: "William Joel Castillo"
     aliases: []
     n: 1
     papers: ["dormann2025predicting"]
@@ -3054,13 +3054,13 @@ people:
     aliases: []
     n: 1
     papers: ["grimm2025using"]
-    institution: "Lycée International de Barcelona Bon Soleil"
-    city: "Barcelona"
-    country: "Spain"
-    lat: 41.3826
-    lon: 2.1771
-    x: 505.3
-    y: 95.8
+    institution: "French National Institute for Agricultural Research (INRA)"
+    city: "Jouy-en-Josas"
+    country: "France"
+    lat: 48.7646
+    lon: 2.1685
+    x: 505.0
+    y: 73.1
   - id: "fraaije-b"
     name: "Bart A. Fraaije"
     aliases: []
@@ -3218,7 +3218,7 @@ people:
     x: 485.1
     y: 108.8
   - id: "kaiser-bunbury-c"
-    name: "Christopher Kaiser-Bunbury"
+    name: "Christopher N. Kaiser-Bunbury"
     aliases: []
     n: 1
     papers: ["dormann2025predicting"]
@@ -3242,7 +3242,7 @@ people:
     x: 500.3
     y: 63.1
   - id: "knight-t"
-    name: "Tiffany Knight"
+    name: "Tiffany M. Knight"
     aliases: []
     n: 1
     papers: ["dormann2025predicting"]
@@ -3326,7 +3326,7 @@ people:
     x: 497.2
     y: 64.4
   - id: "pascual-tudanca-m"
-    name: "María Pascual Tudanca"
+    name: "María P. Pascual Tudanca"
     aliases: []
     n: 1
     papers: ["dormann2025predicting"]
@@ -3614,7 +3614,7 @@ people:
     x: 513.2
     y: 64.1
   - id: "vazquez-d"
-    name: "Diego Vázquez"
+    name: "Diego P. Vázquez"
     aliases: []
     n: 1
     papers: ["dormann2025predicting"]
@@ -5848,11 +5848,11 @@ people:
     aliases: []
     n: 1
     papers: ["reyer2020profound"]
-    institution: "MSCI ESG Research"
+    institution: "Potsdam Institute for Climate Impact Research"
     city: "Potsdam"
     country: "Germany"
-    lat: 52.4009
-    lon: 13.0591
+    lat: 52.3989
+    lon: 13.0657
     x: 529.3
     y: 62.5
   - id: "lehtonen-a"
@@ -7268,7 +7268,7 @@ people:
     x: 518.3
     y: 75.3
   - id: "gianelle-d"
-    name: "Damiano Gianelle"
+    name: "D. Gianelle"
     aliases: []
     n: 1
     papers: ["pullens2017nucombog"]
@@ -7304,7 +7304,7 @@ people:
     x: 518.3
     y: 75.3
   - id: "heijmans-m"
-    name: "Monique M. P. D. Heijmans"
+    name: "M. M. P. D. Heijmans"
     aliases: []
     n: 1
     papers: ["pullens2017nucombog"]
@@ -7328,7 +7328,7 @@ people:
     x: 518.3
     y: 75.3
   - id: "kiely-g"
-    name: "Gerard Kiely"
+    name: "G. Kiely"
     aliases: []
     n: 1
     papers: ["pullens2017nucombog"]
@@ -7364,7 +7364,7 @@ people:
     x: 522.2
     y: 59.3
   - id: "pullens-j"
-    name: "Johannes W. M. Pullens"
+    name: "J. W. M. Pullens"
     aliases: []
     n: 1
     papers: ["pullens2017nucombog"]
@@ -7388,7 +7388,7 @@ people:
     x: 281.9
     y: 244.2
   - id: "sottocornola-m"
-    name: "Matteo Sottocornola"
+    name: "M. Sottocornola"
     aliases: []
     n: 1
     papers: ["pullens2017nucombog"]
@@ -7860,7 +7860,7 @@ people:
     x: 517.7
     y: 76.7
   - id: "deckmyn-g"
-    name: "Gaby Deckmyn"
+    name: "G. Deckmyn"
     aliases: []
     n: 1
     papers: ["vanoijen2013bayesian"]
@@ -7877,7 +7877,7 @@ people:
     n: 1
     papers: ["taubert2013challenge"]
   - id: "flechsig-m"
-    name: "Michael Flechsig"
+    name: "M. Flechsig"
     aliases: []
     n: 1
     papers: ["vanoijen2013bayesian"]
@@ -7889,12 +7889,12 @@ people:
     x: 529.3
     y: 62.5
   - id: "harkonen-s"
-    name: "Sanna Härkönen"
+    name: "S. Härkönen"
     aliases: []
     n: 1
     papers: ["vanoijen2013bayesian"]
   - id: "kiviste-a"
-    name: "Andres Kiviste"
+    name: "A. Kiviste"
     aliases: []
     n: 1
     papers: ["vanoijen2013bayesian"]
@@ -8071,10 +8071,10 @@ people:
     aliases: []
     n: 1
     papers: ["hartig2010ecotrade"]
-    institution: "Graz University of Technology"
-    city: "Graz"
-    country: "Austria"
-    lat: 47.0673
-    lon: 15.442
-    x: 536.2
-    y: 78.1
+    institution: "Leipzig University"
+    city: "Leipzig"
+    country: "Germany"
+    lat: 51.3396
+    lon: 12.3713
+    x: 528.0
+    y: 65.6

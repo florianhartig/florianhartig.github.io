@@ -34,9 +34,9 @@ uneven-aged or mixed-species stands.
 Compiled code makes the model fast enough for sensitivity analysis and full
 Bayesian calibration, which both require running it many times.
 
-r3PG succeeds **threePGN**, an earlier R package by Francesco Minunno,
-Florian Hartig and Volodymyr Trotsiuk that wrapped a Fortran implementation
-of 3PGN, a variant of the 3-PG model. threePGN is no longer maintained; its
+An earlier, related R package, **threePGN**, by Francesco Minunno, Florian
+Hartig and Volodymyr Trotsiuk, wrapped a Fortran implementation of 3PGN, a
+variant of the 3-PG model. threePGN is no longer maintained; its
 code remains available on
 [GitHub](https://github.com/ForModLabUHel/threePGN-package).
 

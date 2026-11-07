@@ -23,7 +23,8 @@ positions:
 
 education:
   - period: "2006 – 2009"
-    role: "Dr. rer. nat., Applied System Science"
+    # Degree-granting unit as on the thesis title page (osnaDocs PDF) and in ORCID.
+    role: "Dr. rer. nat., Department of Mathematics/Computer Science"
     where: "Osnabrück University (2009); research at UFZ Leipzig"
     note: "Thesis: Metapopulations, Markets and the Individual"
   - period: "2004 – 2005"

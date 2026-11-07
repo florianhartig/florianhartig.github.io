@@ -13,8 +13,9 @@ Angaben gemäß § 5 DDG (Digitale-Dienste-Gesetz)
 ## Datenschutzhinweis
 
 Diese Website wird über GitHub Pages gehostet. GitHub Inc. protokolliert dabei
-serverseitig automatisch die IP-Adresse und weitere technische Daten jedes
-Zugriffs (Server-Logs), unabhängig von einer Interaktion mit der Seite. Diese
+nach eigenen Angaben bei jedem Aufruf die IP-Adresse und speichert sie aus
+Sicherheitsgründen (Server-Logs), unabhängig von einer Interaktion mit der
+Seite. Diese
 Website selbst setzt keine Cookies und bindet keine Tracking- oder
 Analyse-Dienste ein. Informationen zum Datenschutz bei GitHub Pages finden Sie
 in der
@@ -40,10 +41,10 @@ berechtigte Interesse liegt in einer sicheren und zuverlässigen Bereitstellung
 der Website. Wie lange die Logdaten gespeichert werden, legt GitHub fest; eine
 konkrete Frist nennt GitHub nicht.
 
-GitHub, Inc. hat ihren Sitz in den USA. Nach eigenen Angaben ist GitHub unter
-dem EU-U.S. Data Privacy Framework zertifiziert, für das ein
-Angemessenheitsbeschluss der EU-Kommission besteht (Art. 45 DSGVO), und stützt
-Übermittlungen zusätzlich auf die Standardvertragsklauseln der EU-Kommission.
+GitHub, Inc. hat ihren Sitz in den USA. Nach eigenen Angaben stützt GitHub
+Übermittlungen in der Regel auf die Standardvertragsklauseln der EU-Kommission
+und ist außerdem unter dem EU-U.S. Data Privacy Framework zertifiziert, für das
+ein Angemessenheitsbeschluss der EU-Kommission besteht (Art. 45 DSGVO).
 
 Sie haben das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16),
 Löschung (Art. 17) und Einschränkung der Verarbeitung (Art. 18). Schreiben Sie dazu an die oben genannte
@@ -63,9 +64,9 @@ Situation ergeben, jederzeit widersprechen (Art. 21 Abs. 1 DSGVO).
 
 *Translation for convenience; the German text above is authoritative.*
 
-This website is hosted on GitHub Pages. GitHub Inc. automatically logs the IP
-address and further technical data of every request on its servers (server
-logs), regardless of any interaction with the page. This website itself sets
+This website is hosted on GitHub Pages. According to GitHub, the IP address
+of every visit is logged and stored for security purposes (server logs),
+regardless of any interaction with the page. This website itself sets
 no cookies and does not embed any tracking or analytics services. Information
 on data protection at GitHub Pages is given in the
 [GitHub Pages documentation (section “Data collection”)](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection)
@@ -89,10 +90,10 @@ and for the server logs this involves is Art. 6(1)(f) GDPR; the legitimate
 interest is the secure and reliable provision of the website. How long the log
 data are kept is determined by GitHub; GitHub does not state a specific period.
 
-GitHub, Inc. is based in the USA. According to GitHub, it is certified under
-the EU-U.S. Data Privacy Framework, for which an adequacy decision of the
-European Commission exists (Art. 45 GDPR), and it additionally relies on the
-European Commission's standard contractual clauses for transfers.
+GitHub, Inc. is based in the USA. According to GitHub, it generally relies on
+the European Commission's standard contractual clauses for transfers and is
+also certified under the EU-U.S. Data Privacy Framework, for which an adequacy
+decision of the European Commission exists (Art. 45 GDPR).
 
 You have the right of access (Art. 15 GDPR), rectification (Art. 16), erasure
 (Art. 17) and restriction of processing (Art. 18). To exercise these rights, write to the postal address above or use

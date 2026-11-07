@@ -4,6 +4,9 @@
 {{- $title := "" -}}
 {{- if .IsHome -}}
   {{- $title = printf "%s — %s" site.Title site.Params.author.tagline -}}
+{{- else if .Params.project -}}
+  {{- /* Project pages: a project can share its name with a software page. */ -}}
+  {{- $title = printf "%s (research project) — %s" .Title site.Title -}}
 {{- else -}}
   {{- $title = printf "%s — %s" .Title site.Title -}}
 {{- end -}}

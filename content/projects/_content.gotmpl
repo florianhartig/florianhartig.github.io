@@ -1,0 +1,16 @@
+{{- /* One page per project in data/projects.yaml, at /projects/<urlized name>/
+       (layouts/projects/page.html). The CV list and /research/ link here;
+       these pages link on to the group's website and the project's own site. */ -}}
+{{- range hugo.Data.projects.projects }}
+  {{- /* Meta description: the first sentence of the summary (the whole text was up to 700 characters). */ -}}
+  {{- $first := index (findRE `^.*?\.(?:\s+[A-Z]|$)` .summary 1) 0 | default .summary }}
+  {{- $first = replaceRE `\s+[A-Z]$` "" $first | replaceRE `\[([^\]]+)\]\([^)]*\)` "$1" | replaceRE `[*_]` "" | strings.FirstUpper }}
+  {{- $.AddPage (dict
+      "path" (urlize .name)
+      "title" .name
+      "description" $first
+      "kind" "page"
+      "content" (dict "mediaType" "text/markdown" "value" (strings.FirstUpper .summary))
+      "params" (dict "project" .)
+  ) }}
+{{- end }}

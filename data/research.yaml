@@ -1,0 +1,101 @@
+# Research themes — single source for the ring on the homepage and on
+# /research/ (layouts/_partials/research-ring.html) and for the theme
+# sections of /research/ (layouts/research.html).
+# id: anchor on /research/ (and the key in data/projects.yaml `themes`).
+# short: name in the project list next to the ring on /research/;
+# label: the two-line text next to the ring; title: the full wording;
+# text: the short description (ring card; theme section if there is no long).
+# long: the theme section's text on /research/ (markdown, paragraphs separated
+# by a blank line): the research field in general and why it matters, ending
+# with a sentence on Florian's own focus; the papers are listed below it.
+# Voice of text and long: first person, "I", now and then "my group"
+# (Florian, 7 Nov 2026).
+# papers: publication keys shown as key papers on /research/.
+# software: page names under /software/.
+# figure: theme image on /research/ — a figure (or a cropped part of one) from
+# one of our CC-licensed papers; image in assets/images/research/<id>.jpg
+# (cropped from assets/images/publications/<paper>.jpg, 6 Nov 2026); paper =
+# .bib key (credit line and licence come from its front matter); label = the
+# figure number in the paper; cropped = say so in the credit (CC BY: changes
+# must be indicated); alt = short description of what the image shows.
+center: ["Biodiversity", "in ecology, evolution", "and conservation"]
+themes:
+  - id: "communities"
+    short: "Community assembly"
+    title: "Understanding the assembly of communities and biotic interaction networks"
+    label: ["Community assembly &", "biotic interaction networks"]
+    text: >-
+      Why do some species coexist while others exclude each other, and how do networks of competition, pollination and other interactions arise? With my group, I combine data from forest plots, interaction networks and eDNA surveys with models to infer and test mechanisms such as density dependence and trait matching.
+    long: |-
+      Why do so many species live side by side, and what decides which of them occur together? It depends on how species interact, through competition, predation or pollination, but also on the environment, on dispersal and on chance. The question matters in practice, because interactions influence how the loss or arrival of a species spreads through a community. Yet interactions and the other influences leave similar traces in the data, so they are hard to tell apart. New data sources such as environmental DNA, combined with joint species distribution models that analyse whole communities, can help to separate them. With my group, I study density dependence and trait matching, two ways in which interactions shape communities, and work on these community models.
+    papers: ["hulsmann2024latitudinal", "hulsmann2021variation", "hartig2024novel"]
+    software: ["sjsdm"]
+    figure:
+      paper: "hulsmann2024latitudinal"
+      label: "Figure 1"
+      cropped: true
+      alt: "World map with the locations of the 23 forest plots of the study, from tropical to temperate"
+
+  - id: "macroecology"
+    short: "Macroecology & macroevolution"
+    title: "Mechanisms behind biodiversity patterns in macroecology and macroevolution"
+    label: ["Mechanisms behind", "biodiversity patterns"]
+    text: >-
+      Why are there more species in the tropics, and how did today's distribution of species richness arise? I link ecological and evolutionary processes such as speciation, dispersal, extinction and adaptation to large-scale patterns, using eco-evolutionary simulations such as gen3sis and phylogenetic models of diversification.
+    long: |-
+      Across the globe, biodiversity follows strikingly regular patterns. The best known is that species richness generally rises from the poles towards the equator. Such patterns show where biodiversity is concentrated, which makes them important for conservation. Proposed explanations include differences in speciation and extinction, in the time available for species to accumulate, and in how many species a region can support, and they need not exclude one another. Models built on several of these explanations can reproduce the gradient, so this one pattern cannot tell them apart. The models therefore have to be tested against many patterns at once, from range sizes to the shape of phylogenies. With my group, I work on eco-evolutionary simulation models for such tests and fit diversification models to phylogenies.
+    papers: ["pontarp2019latitudinal", "hagen2021gen3sis", "morlon2022studying"]
+    software: ["gen3sis"]
+    figure:
+      paper: "hagen2021gen3sis"
+      label: "Figure 2"
+      cropped: false
+      alt: "Schematic of the gen3sis simulation cycle: a changing landscape, and the processes ecology, speciation, dispersal and evolution acting on species populations"
+
+  - id: "process-models"
+    short: "Process-based models"
+    title: "Systems ecology and process-based simulation models"
+    label: ["Process-based models of", "ecological systems"]
+    text: >-
+      How do forests, vegetation and populations respond to climate and land use? I develop and apply process-based models, from forest growth and dynamic vegetation models to population models, to understand and project the dynamics of ecological systems. R interfaces such as r3PG and rLPJGUESS make these models accessible.
+    long: |-
+      Many questions that society asks of ecology concern the future, for example how forests will grow in a changing climate. Because future conditions may lie outside anything observed so far, past correlations are a weak guide. Process-based models instead aim to describe the mechanisms of a system, such as growth, competition, mortality and the cycling of carbon and water, and to derive its behaviour from them. Their projections, however, are only as reliable as these mechanisms and their parameters, which are often uncertain. I work on forest and vegetation models and test their assumptions against inventory and monitoring data.
+    papers: ["bugmann2019tree", "kaber2024inferring", "reyer2020profound"]
+    software: ["r3pg", "rlpjguess", "nucombog", "profounddata"]
+    figure:
+      paper: "trotsiuk2020assessing"
+      label: "Figure 5"
+      cropped: true
+      alt: "Map of Switzerland showing simulated anomalies of Norway spruce productivity in the warm, dry year 2003, from decreases (red) to increases (blue)"
+
+  - id: "model-data"
+    short: "Model-data integration"
+    title: "Model-data integration, simulation-based inference and Bayesian statistics"
+    label: ["Model-data integration &", "Bayesian inference"]
+    text: >-
+      How can complex simulation models be fitted to data, and how certain are their predictions? My group develops methods to calibrate process-based and stochastic models, from approximate Bayesian computation to Bayesian calibration and uncertainty quantification, and software such as BayesianTools that makes these methods usable.
+    long: |-
+      For prediction, a model is only as useful as its connection to data. Fitting a model to data, known as calibration, shows which parameter values are consistent with the observations and, given the model structure, how uncertain the predictions are. For simple statistical models this is routine. Many ecological models, however, are complex simulations that are costly to run. If they are also stochastic, the likelihood, the probability of the observations under the model, often cannot be calculated directly. Simulation-based methods such as approximate Bayesian computation still make calibration possible in this case. My group develops calibration methods for such models.
+    papers: ["hartig2011statistical", "hartig2012connecting", "malchow2026calibration"]
+    software: ["bayesiantools"]
+    figure:
+      paper: "malchow2026calibration"
+      label: "Figure 3"
+      cropped: true
+      alt: "Sketch of a model response surface over two parameters, with sample points used for sensitivity analysis"
+
+  - id: "statistics-ml"
+    short: "Statistics & machine learning"
+    title: "Statistics, machine learning and deep learning in ecology"
+    label: ["Statistics, machine learning", "& deep learning in ecology"]
+    text: >-
+      How can statistics and machine learning deliver robust inference, not only predictions, from ecological data? I develop and test such methods; R packages from my group, such as DHARMa for residual diagnostics, sjSDM for joint species distribution models and cito for deep learning, bring them into everyday practice, and I apply them to predict and monitor biodiversity, for example in the BaySenseAI project.
+    long: |-
+      Almost every empirical conclusion in ecology rests on a statistical model, so an unsuitable method can turn good data into confident but wrong results. Ecological data make this a real risk: they are often structured in space, time, groups or phylogeny, violate standard distributional assumptions, and contain only what was detected, not everything that is present. At the same time, machine learning and deep learning open up new possibilities, especially for images, sounds and remote sensing, but the model that predicts best is not necessarily the one that reveals causes. Ecology therefore needs robust and accessible methods that combine predictive power with understanding causes and quantifying uncertainty. My own work focuses on residual diagnostics and on machine and deep learning for ecological inference.
+    papers: ["roberts2017cross", "dormann2018model", "pichler2023machine"]
+    software: ["dharma", "sjsdm", "cito"]
+    figure:
+      paper: "amesoder2024cito"
+      label: "Figure 3"
+      cropped: true
+      alt: "Map of southern Africa showing the predicted occurrence probability of the African elephant from a deep neural network"

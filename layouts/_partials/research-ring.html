@@ -1,0 +1,172 @@
+{{- /* Research themes (data/research.yaml) as a ring of equal segments with
+       labels. Segments are deliberately equal — the ring shows the themes,
+       not shares of anything. Context: "popover" or "nav".
+       popover (homepage, via the research-wheel shortcode): hovering, focusing
+         or clicking a segment opens that theme's card next to its label (text
+         and a link to its section on /research/). The cards are <details>
+         elements: on phones the ring is hidden and they work as a plain
+         expandable list; on wider screens their summary is hidden and the
+         script below opens and positions them as cards.
+       nav (/research/): each segment links to its theme section on the page.
+         On phones a plain list of links replaces the ring. */ -}}
+{{- $mode := . -}}
+{{- $themes := hugo.Data.research.themes -}}
+{{- $n := len $themes -}}
+{{- $research := "/research/" | relURL -}}
+{{- if gt $n 0 }}
+{{- $cx := 320.0 }}{{ $cy := 168.0 }}{{ $R := 104.0 }}{{ $r := 64.0 }}
+{{- $step := div 360.0 $n }}
+<figure class="research-wheel{{ if eq $mode "nav" }} rw-nav{{ end }}">
+  <svg viewBox="0 0 640 345" role="group" aria-label="{{ if eq $mode "nav" }}Research themes — select one to go to its section{{ else }}Research themes — select one to learn more{{ end }}">
+    {{- range $i, $t := $themes }}
+    {{- $a0 := math.ToRadians (sub (mul $step $i) 90.0) }}
+    {{- $a1 := math.ToRadians (sub (mul $step (add $i 1)) 90.0) }}
+    {{- $am := math.ToRadians (sub (mul $step (add $i 0.5)) 90.0) }}
+    {{- $ox0 := add $cx (mul $R (math.Cos $a0)) }}{{ $oy0 := add $cy (mul $R (math.Sin $a0)) }}
+    {{- $ox1 := add $cx (mul $R (math.Cos $a1)) }}{{ $oy1 := add $cy (mul $R (math.Sin $a1)) }}
+    {{- $ix0 := add $cx (mul $r (math.Cos $a0)) }}{{ $iy0 := add $cy (mul $r (math.Sin $a0)) }}
+    {{- $ix1 := add $cx (mul $r (math.Cos $a1)) }}{{ $iy1 := add $cy (mul $r (math.Sin $a1)) }}
+    {{- $cos := math.Cos $am }}{{ $sin := math.Sin $am }}
+    {{- /* leader line from the ring edge outwards, then the label */ -}}
+    {{- $lx0 := add $cx (mul (add $R 6.0) $cos) }}{{ $ly0 := add $cy (mul (add $R 6.0) $sin) }}
+    {{- $lx1 := add $cx (mul (add $R 26.0) $cos) }}{{ $ly1 := add $cy (mul (add $R 26.0) $sin) }}
+    {{- $anchor := "middle" }}{{ $tx := $lx1 }}{{ $ty := add $ly1 18.0 }}
+    {{- if gt $cos 0.2 }}{{ $anchor = "start" }}{{ $tx = add $lx1 8.0 }}{{ $ty = sub $ly1 4.0 }}{{ end }}
+    {{- if lt $cos -0.2 }}{{ $anchor = "end" }}{{ $tx = sub $lx1 8.0 }}{{ $ty = sub $ly1 4.0 }}{{ end }}
+    {{- $seg := printf "M%.1f %.1f A%v %v 0 0 1 %.1f %.1f L%.1f %.1f A%v %v 0 0 0 %.1f %.1f Z" $ox0 $oy0 $R $R $ox1 $oy1 $ix1 $iy1 $r $r $ix0 $iy0 }}
+    {{- if eq $mode "nav" }}
+    <a class="rw-theme" href="#{{ $t.id }}">
+      <path class="rw-seg" d="{{ $seg }}"/>
+      <line class="rw-lead" x1="{{ printf "%.1f" $lx0 }}" y1="{{ printf "%.1f" $ly0 }}" x2="{{ printf "%.1f" $lx1 }}" y2="{{ printf "%.1f" $ly1 }}"/>
+      <text class="rw-label" x="{{ printf "%.1f" $tx }}" y="{{ printf "%.1f" $ty }}" text-anchor="{{ $anchor }}">
+        {{- range $j, $line := $t.label }}<tspan x="{{ printf "%.1f" $tx }}" dy="{{ if $j }}1.25em{{ else }}0{{ end }}">{{ $line }}</tspan>{{ end -}}
+      </text>
+    </a>
+    {{- else }}
+    <a class="rw-theme" href="#rw-theme-{{ $i }}" data-panel="rw-theme-{{ $i }}" role="button"
+       aria-expanded="false" aria-controls="rw-theme-{{ $i }}" aria-describedby="rw-text-{{ $i }}"
+       aria-label="{{ delimit $t.label " " }}">
+      <path class="rw-seg" d="{{ $seg }}"/>
+      <line class="rw-lead" x1="{{ printf "%.1f" $lx0 }}" y1="{{ printf "%.1f" $ly0 }}" x2="{{ printf "%.1f" $lx1 }}" y2="{{ printf "%.1f" $ly1 }}"/>
+      <text class="rw-label" x="{{ printf "%.1f" $tx }}" y="{{ printf "%.1f" $ty }}" text-anchor="{{ $anchor }}">
+        {{- range $j, $line := $t.label }}<tspan x="{{ printf "%.1f" $tx }}" dy="{{ if $j }}1.25em{{ else }}0{{ end }}">{{ $line }}</tspan>{{ end -}}
+      </text>
+    </a>
+    {{- end }}
+    {{- end }}
+    {{- with hugo.Data.research.center }}
+    <text class="rw-center" x="{{ $cx }}" y="{{ sub $cy (mul 8.0 (sub (len .) 1)) }}" text-anchor="middle" aria-hidden="true">
+      {{- range $j, $line := . }}<tspan x="{{ $cx }}" dy="{{ if $j }}1.35em{{ else }}0.35em{{ end }}"{{ if $j }} class="rw-center-sub"{{ end }}>{{ $line }}</tspan>{{ end -}}
+    </text>
+    {{- end }}
+  </svg>
+  {{- if eq $mode "nav" }}
+  <ul class="rw-list">
+    {{- range $themes }}
+    <li><a href="#{{ .id }}">{{ .title }}</a></li>
+    {{- end }}
+  </ul>
+  {{- else }}
+  <figcaption class="rw-hint">Hover over, click or tab to a theme to learn more.</figcaption>
+  <div class="rw-panels">
+    {{- range $i, $t := $themes }}
+    <details class="rw-panel" id="rw-theme-{{ $i }}">
+      <summary>{{ $t.title }}</summary>
+      <div class="rw-panel-body">
+        <p class="rw-panel-title">{{ $t.title }}</p>
+        {{- with $t.text }}
+        <p class="rw-panel-text" id="rw-text-{{ $i }}">{{ . | markdownify }}</p>
+        {{- end }}
+        <p class="rw-panel-more"><a href="{{ $research }}#{{ $t.id }}">Papers, software and projects&nbsp;→</a></p>
+      </div>
+    </details>
+    {{- end }}
+  </div>
+  {{- end }}
+</figure>
+{{- if ne $mode "nav" }}
+<script>
+(function () {
+  var fig = document.currentScript.previousElementSibling;
+  var links = fig.querySelectorAll('.rw-theme');
+  var panels = fig.querySelectorAll('.rw-panel');
+  var wide = window.matchMedia('(min-width: 40.01rem)');
+  var pinned = null, timer = null;
+
+  function place(a, p) {
+    var f = fig.getBoundingClientRect();
+    var l = a.querySelector('.rw-label').getBoundingClientRect();
+    var anchor = a.querySelector('.rw-label').getAttribute('text-anchor');
+    var w = Math.min(p.offsetWidth || 360, f.width);
+    var left = anchor === 'end' ? l.right - f.left - w
+             : anchor === 'middle' ? l.left + l.width / 2 - f.left - w / 2
+             : l.left - f.left;
+    p.style.left = Math.max(0, Math.min(left, f.width - w)) + 'px';
+    p.style.top = (l.bottom - f.top + 6) + 'px';
+  }
+  function show(a) {
+    clearTimeout(timer);
+    var id = a ? a.getAttribute('data-panel') : null;
+    links.forEach(function (x) {
+      var on = x === a;
+      x.classList.toggle('is-active', on);
+      x.setAttribute('aria-expanded', on ? 'true' : 'false');
+    });
+    panels.forEach(function (p) {
+      p.open = (p.id === id);
+      if (p.open && wide.matches) place(a, p);
+    });
+    fig.classList.toggle('has-selection', !!a);
+  }
+  function hideSoon() {
+    clearTimeout(timer);
+    timer = setTimeout(function () { show(pinned); }, 250);
+  }
+  // When keyboard focus leaves the ring, show the pinned card or none.
+  fig.addEventListener('focusout', function (e) {
+    if (!fig.contains(e.relatedTarget)) show(pinned);
+  });
+  function panelLink(a) {
+    var p = fig.querySelector('#' + a.getAttribute('data-panel'));
+    return p ? p.querySelector('.rw-panel-more a') : null;
+  }
+  links.forEach(function (a, i) {
+    a.addEventListener('keydown', function (e) {
+      // SVG <a> has no .click(): dispatch the event.
+      if (e.key === ' ') { e.preventDefault(); a.dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true })); }
+      // The cards sit after the ring in the DOM, so Tab would skip the open
+      // card's link: step into it, and from there on to the next segment.
+      if (e.key === 'Tab' && !e.shiftKey && wide.matches) {
+        var l = panelLink(a);
+        if (l && a.getAttribute('aria-expanded') === 'true') { e.preventDefault(); l.focus(); }
+      }
+    });
+    var link = panelLink(a);
+    if (link) link.addEventListener('keydown', function (e) {
+      if (e.key !== 'Tab' || !wide.matches) return;
+      var next = e.shiftKey ? a : links[i + 1];
+      if (next) { e.preventDefault(); next.focus(); }
+    });
+    a.addEventListener('mouseenter', function () { show(a); });
+    a.addEventListener('mouseleave', hideSoon);
+    a.addEventListener('focus', function () { show(a); });
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      pinned = (pinned === a) ? null : a;
+      show(pinned);
+    });
+  });
+  panels.forEach(function (p) {
+    p.addEventListener('mouseenter', function () { clearTimeout(timer); });
+    p.addEventListener('mouseleave', hideSoon);
+  });
+  document.addEventListener('click', function (e) {
+    if (pinned && !fig.contains(e.target)) { pinned = null; show(null); }
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') { pinned = null; show(null); }
+  });
+})();
+</script>
+{{- end }}
+{{- end }}

@@ -7,9 +7,13 @@ description: "Postal address of Florian Hartig at the University of Regensburg, 
 
 ## How to join our lab
 
-Information for prospective students, PhD candidates, postdocs and visitors is
+Information for prospective students, PhD candidates and postdocs is
 on our group's page
 [Joining the lab](https://www.uni-regensburg.de/biologie-vorklinische-medizin/forschen/arbeitsgruppen/ag-hartig/useful-informationen/joining-the-lab).
+Open positions are announced on the group's
+[news page](https://www.uni-regensburg.de/biologie-vorklinische-medizin/forschen/arbeitsgruppen/ag-hartig/news);
+candidates who have or plan to apply for their own funding are welcome
+to get in touch.
 
 ## Legal notice
 

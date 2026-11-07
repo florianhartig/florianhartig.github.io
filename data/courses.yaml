@@ -3,7 +3,7 @@
 # box and the homepage tile. offered: false = listed but not regularly taught.
 # materials kind: book (full online book) | notes | code.
 groups:
-  - heading: "Lectures for the BSc Biology (Grundvorlesungen)"
+  - heading: "Lectures for the BSc Biology (<span lang=\"de\">Grundvorlesungen</span>)"
     courses:
       - type: "Vorlesung"
         number: "54103"

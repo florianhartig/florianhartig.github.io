@@ -1,0 +1,26 @@
+{{- /* Projects from data/projects.yaml as one list (no current/past split),
+       sorted: current projects first (data order), then past ones by end
+       year, newest first (data order within a year), then those without
+       years; each name links to the project's page under /projects/
+       (content/projects/_content.gotmpl). Below the name: a
+       "years · role · funder" line once any of these is filled in, and the
+       first sentence of the summary. */ -}}
+{{- $cur := slice }}{{ $past := slice }}{{ $undated := slice }}
+{{- range hugo.Data.projects.projects }}
+  {{- if not .end }}{{ $undated = $undated | append . }}
+  {{- else if and (eq .status "current") (ge (int .end) now.Year) }}{{ $cur = $cur | append . }}
+  {{- else }}{{ $past = $past | append . }}{{ end }}
+{{- end }}
+<ul class="project-list">
+  {{- range $cur | append (sort $past "end" "desc") | append $undated }}
+  {{- $first := index (findRE `^.*?\.(?:\s+[A-Z]|$)` .summary 1) 0 | default .summary }}
+  {{- $first = replaceRE `\s+[A-Z]$` "" $first }}
+  <li>
+    <a href="{{ printf "/projects/%s/" (urlize .name) | relURL }}">{{ .name }}</a>
+    {{- if or .start .role .funder }}
+    <span class="project-meta">{{ with .start }}{{ . }}{{ end }}{{ with .end }}–{{ . }}{{ end }}{{ with .role }} · {{ . }}{{ end }}{{ with .funder }} · {{ . }}{{ end }}</span>
+    {{- end }}
+    <span class="project-teaser">{{ $first | strings.FirstUpper | markdownify }}</span>
+  </li>
+  {{- end }}
+</ul>

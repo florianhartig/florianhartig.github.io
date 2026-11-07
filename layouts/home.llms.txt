@@ -11,7 +11,7 @@
 
 {{ site.Params.description | plainify | chomp }}
 
-This site is the canonical homepage for {{ $a.name }} ({{ $a.rank }}, {{ $a.affiliation }}). It lists his full publication record, the software his group develops, and his teaching.
+This site is the canonical homepage for {{ $a.name }} ({{ $a.rank }}, {{ $a.affiliation }}). It lists his full publication record, the software his group develops, and his teaching and outreach.
 
 ## Identity
 
@@ -35,9 +35,10 @@ Group profiles (the Theoretical Ecology Group, not Florian Hartig personally):
 - [About]({{ site.BaseURL }}): biography, research interests, publication and software statistics
 - [Publications]({{ "publications/" | absURL }}): complete list of {{ len $pubs }} publications, newest first
 - [Software]({{ "software/" | absURL }}): DHARMa, BayesianTools and contributed packages
-- [Projects]({{ "projects/" | absURL }}): research projects and networks
-- [Teaching]({{ "teaching/" | absURL }}): courses, open lecture notes, thesis opportunities
-- [CV]({{ "cv/" | absURL }}): positions and education
+- [Research]({{ "research/" | absURL }}): research themes with key papers, software and related projects
+- [Teaching & Outreach]({{ "teaching/" | absURL }}): courses, open lecture notes, thesis opportunities; blog, videos, podcast and media
+- [CV]({{ "cv/" | absURL }}): positions and education; projects and third-party funding (project pages listed below)
+- [Co-authors]({{ "publications/coauthors/" | absURL }}): all co-authors by country and institution, with a map
 - [Contact]({{ "contact/" | absURL }}): postal address, links to the team page, Bluesky and LinkedIn
 {{- $s := hugo.Data.stats }}
 {{ if and $m.show $s.profile }}
@@ -51,6 +52,14 @@ Group profiles (the Theoretical Ecology Group, not Florian Hartig personally):
 
 {{ range (where site.RegularPages "Section" "software").ByTitle -}}
 - [{{ .Title }}]({{ .Permalink }}){{ with .Params.summary }}: {{ . | plainify | chomp }}{{ end }}
+{{ end }}
+## Projects
+
+{{ range hugo.Data.projects.projects -}}
+{{- $p := . -}}
+{{- $first := index (findRE `^.*?\.(?:\s+[A-Z]|$)` .summary 1) 0 | default .summary -}}
+{{- $first = replaceRE `\s+[A-Z]$` "" $first | strings.FirstUpper | markdownify | plainify | chomp }}
+- [{{ .name }}]({{ printf "projects/%s/" (urlize .name) | absURL }}){{ with .start }} ({{ . }}{{ with $p.end }}–{{ . }}{{ end }}){{ end }}: {{ $first }}
 {{ end }}
 ## Publications
 

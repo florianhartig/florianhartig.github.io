@@ -40,8 +40,8 @@ simple brms models, as well as `lm` and `glm` (including negative binomial
 models from MASS). Simulations created elsewhere, for example posterior
 predictive simulations from JAGS, Stan or BUGS, can be processed too.
 
-Since 2024 the package has been extended in a project funded by the DFG; see
-[Projects](/projects/).
+Since 2024 the package has been extended in a project funded by the DFG; see the
+[project page](https://www.uni-regensburg.de/biologie-vorklinische-medizin/forschen/arbeitsgruppen/ag-hartig/forschung/projects-and-networks/dharma).
 
 Questions, bug reports and feature requests: see the
 [CRAN page](https://cran.r-project.org/package=DHARMa) and use the

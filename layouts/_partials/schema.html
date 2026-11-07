@@ -163,7 +163,12 @@
       {{- with $.Params.publisher }}{{ $book = merge $book (dict "publisher" (dict "@type" "Organization" "name" .)) }}{{ end -}}
       {{- $article = merge $article (dict "isPartOf" $book) -}}
     {{- else -}}
+      {{- if $.Params.is_preprint -}}
+      {{- /* Preprint servers are repositories, not periodicals. */ -}}
+      {{- $article = merge $article (dict "publisher" (dict "@type" "Organization" "name" .)) -}}
+      {{- else -}}
       {{- $article = merge $article (dict "isPartOf" (dict "@type" "Periodical" "name" .)) -}}
+      {{- end -}}
     {{- end -}}
   {{- end -}}
   {{- /* The significance note as on the page; for a note in paragraphs

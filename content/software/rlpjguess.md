@@ -8,14 +8,14 @@ links:
   - name: "GitHub"
     url: "https://github.com/biometry/rLPJGUESS"
 # Entry in the publication list: title and first-release year
-# from the Crossref record of the CRAN DOI ; rLPJGUESS: title from its DESCRIPTION on GitHub, year of
-# the companion paper (bagnara2019r), authors from the credit line below.
+# rLPJGUESS (not on CRAN): title and author order from its DESCRIPTION on
+# GitHub, year of the first GitHub release (v0.1, 31 May 2016).
 pub_entry:
   title: "rLPJGUESS: A R package that wraps the LPJ-GUESS 3.1 model"
-  year: "2019"
+  year: "2016"
   authors:
-    - "Maurizio Bagnara"
     - "Florian Hartig"
+    - "Maurizio Bagnara"
     - "Ramiro Silveyra Gonzalez"
 ---
 

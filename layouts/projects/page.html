@@ -1,0 +1,38 @@
+{{ define "main" }}
+{{- /* Project page (content/projects/_content.gotmpl, one per entry in
+       data/projects.yaml): what the project is, its research themes, and the
+       links out — the group's page for the project (its own page there if
+       `url` is one, else the group's project overview) and the project's own
+       website. */ -}}
+{{- $p := .Params.project }}
+{{- $group := site.Params.author.groupURL }}
+{{- $onGroup := strings.HasPrefix ($p.url | default "") $group }}
+<div class="wrap wrap-narrow">
+  <article class="page">
+    <p class="breadcrumb"><a href="{{ "/cv/#projects" | relURL }}">← Projects and third-party funding</a></p>
+    <h1>{{ .Title }}</h1>
+    {{- if or $p.start $p.role $p.funder }}
+    <p class="project-meta">{{ with $p.start }}{{ . }}{{ end }}{{ with $p.end }}–{{ . }}{{ end }}{{ with $p.role }} · {{ . }}{{ end }}{{ with $p.funder }} · {{ . }}{{ end }}</p>
+    {{- end }}
+    <div class="prose">
+      <p>{{ $p.summary | strings.FirstUpper | markdownify }}</p>
+      {{- with $p.themes }}
+      <p><strong>Research {{ if gt (len .) 1 }}themes{{ else }}theme{{ end }}:</strong>
+        {{- range $i, $id := . }}{{ if $i }},{{ end }}
+        {{- range where hugo.Data.research.themes "id" $id }} <a href="{{ printf "/research/#%s" .id | relURL }}">{{ .short }}</a>{{ end }}
+        {{- end }}</p>
+      {{- end }}
+      <ul class="project-links">
+        {{- if $onGroup }}
+        <li><a href="{{ $p.url }}">Project page of the Theoretical Ecology group (University of Regensburg)</a></li>
+        {{- else }}
+        <li><a href="{{ printf "%s/forschung/projects-and-networks" $group }}">Projects and networks of the Theoretical Ecology group (University of Regensburg)</a></li>
+        {{- with $p.url }}
+        <li><a href="{{ . }}">Project website</a></li>
+        {{- end }}
+        {{- end }}
+      </ul>
+    </div>
+  </article>
+</div>
+{{ end }}

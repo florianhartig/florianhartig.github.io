@@ -1,0 +1,12 @@
+{{- /* {{< partner-projects >}} — projects led by others in which Florian is a
+       partner (data/projects.yaml `partner`), one line each. */ -}}
+{{- with hugo.Data.projects.partner }}
+<ul class="project-list">
+  {{- range . }}
+  <li>
+    {{ with .url }}<a href="{{ . }}" rel="noopener">{{ end }}{{ .title }}{{ if .url }}</a>{{ end }}
+    <span class="project-meta">Partner · led by {{ .lead }} · {{ .funder }}{{ with .start }} · since {{ . }}{{ end }}</span>
+  </li>
+  {{- end }}
+</ul>
+{{- end }}

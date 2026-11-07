@@ -79,16 +79,16 @@ markup:
 
 menus:
   main:
+    - name: "Research"
+      pageRef: "/research"
+      weight: 10
     - name: "Publications"
       pageRef: "/publications"
       weight: 20
     - name: "Software"
       pageRef: "/software"
       weight: 30
-    - name: "Projects"
-      pageRef: "/projects"
-      weight: 40
-    - name: "Teaching"
+    - name: "Teaching & Outreach"
       pageRef: "/teaching"
       weight: 50
     - name: "CV"

@@ -5,7 +5,8 @@
        clicking a stage shows a card with the CV entries (positions and
        education) that start within it — matched by year, so nothing is
        entered twice. Args (dict): cvlink — "Full CV →" link in the hint row
-       (homepage). */ -}}
+       (homepage); tracks — project and selected-publication rows under
+       the line (CV page). */ -}}
 {{- $cvEntries := slice -}}
 {{- range (hugo.Data.cv.positions | default slice) | append (hugo.Data.cv.education | default slice) -}}
   {{- $cvEntries = $cvEntries | append (merge . (dict "start" (float (trim (index (split .period "–") 0) " ")))) -}}
@@ -116,7 +117,72 @@
   });
 })();
 </script>
+{{- /* CV page only (tracks): two rows under the career line on the same time
+       axis — key projects (data/projects.yaml, those with start/end; bars
+       clipped at today, overlapping ones in separate thin lanes; name, years
+       and first sentence on hover or focus; the bars are smaller than 24px,
+       which WCAG 2.5.8 allows because the project list below has the same
+       links) and
+       selected publications (featured: true; one dot per paper at its year,
+       title on hover or focus). Hidden on phones, where the career line
+       becomes a list; plain links replace them there. */ -}}
+{{- if $.tracks }}
+{{- $proj := slice }}
+{{- range hugo.Data.projects.projects }}{{ if and .start .end }}
+  {{- $s := float .start }}{{ $e := float .end }}{{ if le $e $s }}{{ $e = add $s 1.0 }}{{ end }}
+  {{- $ce := math.Min $e $nowF }}
+  {{- $first := index (findRE `^.*?\.(?:\s+[A-Z]|$)` .summary 1) 0 | default .summary }}
+  {{- $first = replaceRE `\s+[A-Z]$` "" $first }}
+  {{- $proj = $proj | append (dict "name" .name "s" $s "ce" $ce "a" $s "b" (add $ce 0.3) "period" (printf "%v–%v" .start .end) "current" (gt $e $nowF) "teaser" ($first | strings.FirstUpper | markdownify | plainify)) }}
+{{- end }}{{ end }}
+{{- $lanes := slice }}{{ $placed := slice }}
+{{- range sort $proj "a" }}
+  {{- $it := . }}{{ $lane := -1 }}
+  {{- range $i, $free := $lanes }}{{ if and (lt $lane 0) (le $free $it.a) }}{{ $lane = $i }}{{ end }}{{ end }}
+  {{- if lt $lane 0 }}{{ $lane = len $lanes }}{{ $lanes = $lanes | append $it.b }}{{ else }}
+    {{- $new := slice }}{{ range $i, $f := $lanes }}{{ $new = $new | append (cond (eq $i $lane) $it.b $f) }}{{ end }}{{ $lanes = $new }}
+  {{- end }}
+  {{- $placed = $placed | append (merge . (dict "lane" $lane)) }}
+{{- end }}
+{{- $pubs := where (where site.RegularPages "Section" "publications") "Params.featured" true }}
+<div class="cv-tracks">
+  {{- with $placed }}
+  <div class="cvt-row cvt-projects" style="height: {{ mul (len $lanes) 0.7 }}rem">
+    <a class="cvt-label" href="#projects">Key projects ↓</a>
+    {{- range . }}
+    {{- $pos := div (mul 100.0 (sub .s $min)) $span }}
+    <a class="cvt-proj{{ if .current }} is-current{{ end }}{{ if gt $pos 70.0 }} is-right{{ end }}" href="{{ printf "/projects/%s/" (urlize .name) | relURL }}"
+       style="left: {{ printf "%.2f" $pos }}%; width: {{ printf "%.2f" (div (mul 100.0 (sub .ce .s)) $span) }}%; top: {{ mul .lane 0.7 }}rem"
+       aria-label="{{ .name }}, {{ .period }}">
+      <span class="cvt-bar"></span>
+      <span class="cvt-tip" aria-hidden="true"><strong>{{ .name }} · {{ .period }}</strong> {{ .teaser }}</span>
+    </a>
+    {{- end }}
+  </div>
+  {{- end }}
+  {{- with $pubs }}
+  {{- $seen := dict }}
+  <div class="cvt-row cvt-pubs">
+    <a class="cvt-label" href="{{ "/publications/#selected" | relURL }}">Selected publications →</a>
+    {{- range sort . "Params.year" }}
+    {{- $y := .Params.year | default "0" }}
+    {{- $k := index $seen $y | default 0 }}{{ $seen = merge $seen (dict $y (add $k 1)) }}
+    {{- $x := math.Min (add (float $y) 0.25 (mul (float $k) 0.45)) (sub $nowF 0.2) }}
+    {{- $first := index .Params.authors 0 }}
+    {{- $last := index (last 1 (split $first " ")) 0 }}
+    {{- $pos := div (mul 100.0 (sub $x $min)) $span }}
+    <a class="cvt-pub{{ if gt $pos 70.0 }} is-right{{ end }}" href="{{ .RelPermalink }}" style="left: {{ printf "%.2f" $pos }}%"
+       aria-label="{{ $last }}{{ if gt (len .Params.authors) 2 }} et al.{{ else if eq (len .Params.authors) 2 }} &amp; {{ index (last 1 (split (index .Params.authors 1) " ")) 0 }}{{ end }} {{ $y }}: {{ .Title }}">
+      <span class="cvt-dot"></span>
+      <span class="cvt-tip" aria-hidden="true"><strong>{{ $last }}{{ if gt (len .Params.authors) 2 }} et al.{{ else if eq (len .Params.authors) 2 }} &amp; {{ index (last 1 (split (index .Params.authors 1) " ")) 0 }}{{ end }} {{ $y }}</strong> {{ .Title }}</span>
+    </a>
+    {{- end }}
+  </div>
+  {{- end }}
+</div>
+<p class="cvt-narrow"><a href="#projects">Key projects ↓</a> <a href="{{ "/publications/#selected" | relURL }}">Selected publications →</a></p>
+{{- end }}
 {{- if $cvEntries }}
-<p class="career-hint"><span class="career-hint-wide">Hover over or click a stage for details.</span><span class="career-hint-narrow">Tap a stage for details.</span>
+<p class="career-hint"><span class="career-hint-wide">Hover over, click or tab to a stage for details.</span><span class="career-hint-narrow">Tap a stage for details.</span>
   {{- if $.cvlink }} <a href="{{ "/cv/" | relURL }}">Full CV →</a>{{ end }}</p>
 {{- end }}

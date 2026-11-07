@@ -1,0 +1,28 @@
+{{- /* Theme image on /research/: a figure, or a cropped part of one, from one
+       of our CC-licensed papers (data/research.yaml `figure`; image in
+       assets/images/research/<id>.jpg). Credit line and licence from the
+       paper's front matter, as for the figures on publication pages
+       (pub-figure.html); "Part of" when cropped. Args: id, fig. */ -}}
+{{- $fig := .fig -}}
+{{- $img := resources.Get (printf "images/research/%s.jpg" .id) -}}
+{{- with site.GetPage (printf "/publications/%s" $fig.paper) -}}
+{{- $p := . -}}
+{{- $lic := findRESubmatch `^CC ([A-Z-]+) ([0-9.]+)$` ($p.Params.license | default "") 1 -}}
+{{- if and $img $lic -}}
+  {{- $licURL := printf "https://creativecommons.org/licenses/%s/%s/" (lower (index (index $lic 0) 1)) (index (index $lic 0) 2) -}}
+  {{- $fam := slice -}}
+  {{- range first 2 $p.Params.authors }}{{ $fam = $fam | append (index (last 1 (split . " ")) 0) }}{{ end -}}
+  {{- $who := index $fam 0 -}}
+  {{- if gt (len $p.Params.authors) 2 }}{{ $who = printf "%s et al." $who }}{{ else if eq (len $p.Params.authors) 2 }}{{ $who = printf "%s & %s" (index $fam 0) (index $fam 1) }}{{ end -}}
+  {{- $small := $img.Resize (printf "%dx webp q82" (cond (ge $img.Width 480) 480 $img.Width)) -}}
+  {{- $large := $img.Resize (printf "%dx webp q82" (cond (ge $img.Width 960) 960 $img.Width)) -}}
+<figure class="theme-figure">
+  <img src="{{ $small.RelPermalink }}" srcset="{{ $small.RelPermalink }} {{ $small.Width }}w, {{ $large.RelPermalink }} {{ $large.Width }}w" sizes="(max-width: 40rem) 100vw, 15rem" width="{{ $small.Width }}" height="{{ $small.Height }}" alt="{{ $fig.alt }}" loading="lazy" decoding="async">
+  <figcaption>{{ if $fig.cropped }}Part of {{ else }}{{ end }}{{ $fig.label }} from <a href="{{ $p.RelPermalink }}">{{ $who }} ({{ $p.Params.year }})</a>{{ with $p.Params.journal }}, <em>{{ . }}</em>{{ end }}, <a href="{{ $licURL }}" rel="license noopener">{{ $p.Params.license }}</a>.</figcaption>
+</figure>
+{{- else -}}
+  {{- warnf "research: no image or no CC licence for theme %q (%s)" $.id $fig.paper -}}
+{{- end -}}
+{{- else -}}
+  {{- warnf "research: no publication page for figure paper %q" $fig.paper -}}
+{{- end -}}

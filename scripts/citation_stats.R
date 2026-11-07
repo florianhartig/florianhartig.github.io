@@ -31,7 +31,7 @@
 #                          counts and histories, software data), from one run,
 #                          written only if the consistency checks in section 7
 #                          pass.
-# Output for research, in citation_reports/ (gitignored, not part of the site):
+# Output for research, in .claude/citation_reports/ (gitignored, not part of the site):
 #   - papers_summary.csv   one row per paper: key, title, year, doi,
 #                          scholar_citations, scholar_pubid, openalex_citations, openalex_id
 #   - citing_papers.csv    one row per (paper, citing paper) pair, from
@@ -61,14 +61,14 @@ invisible(Sys.setlocale("LC_CTYPE", "en_US.UTF-8"))
 
 SCHOLAR_ID <- "AdcDit0AAAAJ"
 BIB_PATH <- "bibliography/publications.bib"
-OUT_DIR <- "citation_reports"
+OUT_DIR <- ".claude/citation_reports"
 
 # Optional: OpenAlex's "polite pool" gives faster, more reliable responses to
 # requests that identify a contact e-mail. Purely a courtesy to OpenAlex, not
 # required — leave blank to use the (slower, shared) anonymous pool.
 OPENALEX_MAILTO <- ""  # keep empty: no personal data in requests unless explicitly agreed
 
-dir.create(OUT_DIR, showWarnings = FALSE)
+dir.create(OUT_DIR, showWarnings = FALSE, recursive = TRUE)
 
 # Rolling Scholar histories (section 6). Scholar is used despite its robots.txt, gently — 5 history requests per run, 20 while the
 # file is first filled, at most one run per 20 hours.
@@ -317,7 +317,7 @@ openalex_citing_papers <- function(work_id, cited_key, cited_title) {
   bind_rows(out)
 }
 
-# The citing-paper lists (citation_reports/citing_papers.csv) are research data,
+# The citing-paper lists (.claude/citation_reports/citing_papers.csv) are research data,
 # not used by the site, capped at 200 per paper without an API key and costly
 # for the shared keyless OpenAlex budget: only with --citing.
 CITING <- "--citing" %in% commandArgs(trailingOnly = TRUE)

@@ -67,7 +67,7 @@
       {{- with where ($sw.top_citing | default slice) "cited_by" "gt" 0 }}
       <h3>Widely cited work citing {{ $.Title }}</h3>
       <p class="software-note">The most-cited articles that cite {{ $.Title }}{{ if $paper }} or its paper{{ end }},
-        ranked by their own citation count in OpenAlex; the group's own papers are left out.</p>
+        ranked by their own citation count in OpenAlex as of {{ time.Format "2 January 2006" hugo.Data.stats.as_of }}; the group's own papers are left out.</p>
       <ol class="cited-by-list">
         {{- range . }}
         <li>

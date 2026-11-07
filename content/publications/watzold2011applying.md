@@ -14,6 +14,7 @@ authors_display: "Frank Wätzold, Martin Drechsler, Florian Hartig, Silvia Wisse
 journal: "Permit Trading in Different Applications"
 pages: "157–173"
 publisher: "Routledge"
+publisher_url: "https://www.taylorfrancis.com/chapters/edit/10.4324/9780203814901-10/applying-tradable-permits-biodiversity-conservation-frank-w%C3%A4tzold-martin-drechsler-florian-hartig-silvia-wissel"
 note: "Book chapter, edited by B. Hansjürgens, R. Antes and M. Strunz."
 abstract: "Habitat loss and fragmentation caused by economic development are major threats to the conservation of biodiversity (Millennium Ecosystem Assessment 2005). Policy responses aimed at addressing this threat have so far been inadequate. The main policy response – the designation of areas as reserves where economic development is not allowed – has generated some protection. However, the selection of reserves may not have led to a cost-effective allocation of land between areas for conservation and areas for economic development (see Ando et al. 1998 for the general idea of cost-effective land allocation, and Polasky et al. 2008 for an empirical analysis where land allocation is not cost-effective)."
 abstract_kind: opening

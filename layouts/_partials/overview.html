@@ -1,8 +1,8 @@
-{{- /* Homepage overview: four tiles linking the main sections. Texts are in
+{{- /* Homepage overview: three tiles linking the main sections. Texts are in
        the `overview` front matter of content/_index.md. Figures come from the
        same sources as the boxes on the section pages: data/stats.yaml for
-       Publications and Software, data/projects.yaml and data/courses.yaml
-       (via activity-stats.html) for Projects and Teaching. */ -}}
+       Publications and Software, data/courses.yaml (via activity-stats.html)
+       for Teaching & Outreach (title from the page). */ -}}
 {{- $o := .Params.overview -}}
 {{- $s := hugo.Data.stats -}}
 {{- $p := $s.profile -}}
@@ -43,11 +43,12 @@
     {{- end }}
   </article>
 
-  {{- range slice "projects" "teaching" }}
+  {{- range slice "teaching" }}
   {{- $t := index $o . }}
   {{- $a := partial "activity-stats.html" . }}
-  <article class="tile">
-    <h3><a href="{{ printf "/%s/" . | relURL }}">{{ strings.FirstUpper . }}</a></h3>
+  {{- /* Third tile: spans the row so the grid stays even. */}}
+  <article class="tile tile-wide">
+    <h3><a href="{{ printf "/%s/" . | relURL }}">{{ (site.GetPage (printf "/%s" .)).LinkTitle }}</a></h3>
     <p>{{ $a.text | default $t.text }}</p>
     {{- with $a.stats }}
     <dl class="tile-stats">

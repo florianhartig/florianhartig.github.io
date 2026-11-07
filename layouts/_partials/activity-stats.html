@@ -1,6 +1,6 @@
 {{- /* Counts for the Projects and Teaching boxes and homepage tiles, computed
        from data/projects.yaml and data/courses.yaml (the same data that
-       renders the lists on /projects/ and /teaching/). Context: "projects" or
+       renders the lists on /cv/ and /teaching/). Context: "projects" or
        "teaching". Returns dict: stats (label/value list), note, text (tile). */ -}}
 {{- $out := dict -}}
 {{- if eq . "projects" -}}
@@ -12,7 +12,7 @@
   {{- range $i, $n := $cur }}{{ $names = printf "%s%s%s" $names (cond (eq $i 0) "" (cond (eq $i (sub (len $cur) 1)) " and " ", ")) $n }}{{ end -}}
   {{- $out = dict
       "stats" (slice (dict "label" "Current projects" "value" (len $cur)) (dict "label" "Completed" "value" (len $past)))
-      "note" "Counted from the project list on this page."
+      "note" "Counted from the project list below."
       "text" (printf "Current projects: %s, plus past networks and working groups." $names) -}}
 {{- else if eq . "teaching" -}}
   {{- $n := 0 }}{{ $off := 0 }}{{ $books := 0 -}}

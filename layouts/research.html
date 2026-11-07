@@ -1,0 +1,57 @@
+{{ define "main" }}
+{{- /* /research/ (content/research.md, layout "research"): intro, the
+       research ring (links to the theme sections), then one section per theme
+       (image, `long` or else `text`, key papers, software, projects).
+       Themes: data/research.yaml; projects: data/projects.yaml (`themes`);
+       project names link to their pages under /projects/. */ -}}
+{{- $themes := hugo.Data.research.themes }}
+{{- $projects := hugo.Data.projects.projects }}
+<div class="wrap wrap-narrow">
+  <article class="page">
+    <h1>{{ .Title }}</h1>
+    <div class="prose">
+      {{ .Content }}
+    </div>
+
+    {{ partial "research-ring.html" "nav" }}
+
+    {{- range $themes }}
+    {{- $id := .id }}
+    <section class="theme" id="{{ $id }}">
+      <h2>{{ .title }}</h2>
+      {{- with .figure }}{{ partial "theme-figure.html" (dict "id" $id "fig" .) }}{{ end }}
+      {{- with .long }}
+      {{ $.RenderString (dict "display" "block") . }}
+      {{- else }}
+      <p>{{ .text | markdownify }}</p>
+      {{- end }}
+      {{- /* Key papers, software and projects as one short paragraph (Florian,
+             6 Nov: no list); papers as author–year citations, the title on
+             hover and on the paper page. */}}
+      {{- $tp := slice }}{{ range $projects }}{{ if in .themes $id }}{{ $tp = $tp | append . }}{{ end }}{{ end }}
+      <p class="theme-refs">
+        {{- with .papers }}
+        <span class="theme-refs-label">Key papers:</span>
+        {{- range $i, $k := . }}{{ if $i }};{{ end }}
+        {{- with site.GetPage (printf "/publications/%s" $k) }}
+        {{- $last := index (last 1 (split (index .Params.authors 0) " ")) 0 }}
+        <a href="{{ .RelPermalink }}" title="{{ .Title }}">{{ $last }}{{ if gt (len .Params.authors) 2 }} et al.{{ else if eq (len .Params.authors) 2 }} &amp; {{ index (last 1 (split (index .Params.authors 1) " ")) 0 }}{{ end }} {{ .Params.year }}</a>{{ with .Params.journal }}, <em>{{ . }}</em>{{ end }}
+        {{- else }}{{ warnf "research: no publication page for key %q" $k }}{{ end }}
+        {{- end }}.
+        {{- end }}
+        {{- with .software }}
+        <span class="theme-refs-label">Software:</span>
+        {{- range $i, $s := . }}{{ if $i }},{{ end }}
+        {{- with site.GetPage (printf "/software/%s" $s) }} <a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ else }}{{ warnf "research: no software page %q" $s }}{{ end }}
+        {{- end }}.
+        {{- end }}
+        {{- with $tp }}
+        <span class="theme-refs-label">Projects:</span>
+        {{- range $i, $p := . }}{{ if $i }},{{ end }} <a href="{{ printf "/projects/%s/" (urlize $p.name) | relURL }}">{{ $p.name }}</a>{{ end }}.
+        {{- end }}
+      </p>
+    </section>
+    {{- end }}
+  </article>
+</div>
+{{ end }}

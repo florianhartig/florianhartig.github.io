@@ -2,7 +2,10 @@
 <div class="wrap wrap-narrow">
   <article class="page publication">
     <p class="breadcrumb"><a href="{{ "/publications/" | relURL }}">← Publications</a></p>
-    <h1>{{ with .Params.content_lang }}<span lang="{{ . }}">{{ $.Title }}</span>{{ else }}{{ .Title }}{{ end }}{{ if .Params.is_preprint }} <span class="pub-badge">Preprint</span>{{ end }}</h1>
+    <h1>{{ with .Params.content_lang }}<span lang="{{ . }}">{{ $.Title }}</span>{{ else }}{{ .Title }}{{ end }}</h1>
+    {{- if .Params.is_preprint }}
+    <p class="pub-badge-line"><span class="pub-badge">Preprint</span></p>
+    {{- end }}
     {{ partial "authors.html" (dict "page" . "class" "pub-authors") }}
     <div class="citation-meta">
       {{- with .Params.journal }}<em class="citation-journal">{{ . }}</em>{{ else }}{{ with .Params.school }}<em class="citation-journal">PhD thesis, {{ . }}</em>{{ end }}{{ end }}
@@ -90,7 +93,7 @@
         , as of {{ time.Format "2 January 2006" $s.as_of }}
         {{- if $spark }}
         <div class="spark-pop" id="spark-pop">
-          <p class="chart-label">Google Scholar citations per year, as of {{ time.Format "2 January 2006" (.history_as_of | default $s.as_of) }} (Scholar’s yearly counts are fetched separately and can add up to less than the total)</p>
+          <p class="chart-label">Google Scholar citations per year, as of {{ time.Format "2 January 2006" (.history_as_of | default $s.as_of) }} (yearly counts are fetched separately from the total)</p>
           {{ partial "bars.html" (dict "years" $years "values" $vals "label" "citations" "class" "bars-pop" "labelall" true "yearsall" true "asof" $asof) }}
         </div>
         <script>
@@ -98,6 +101,7 @@
           var box = document.currentScript.parentElement, t = box.querySelector('.spark-hover');
           function toggle() { var on = box.classList.toggle('is-open'); t.setAttribute('aria-expanded', on ? 'true' : 'false'); }
           t.addEventListener('click', toggle);
+          document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && box.classList.contains('is-open')) toggle(); });
         })();
         </script>
         {{- end }}
@@ -149,7 +153,8 @@
     {{- $paras := .Params.significance_paras }}
     {{- with .Params.significance }}
     <div class="prose pub-significance">
-      <h2>What the paper shows and why it matters <span class="pub-ai-label">(AI-generated)</span></h2>
+      <h2>What the paper shows and why it matters</h2>
+      <p class="pub-ai-label">(AI-generated)</p>
       {{- with $paras }}
       {{- range $i, $p := . }}
       <p>{{ $p }}</p>
