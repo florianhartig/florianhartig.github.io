@@ -3,7 +3,7 @@
 title: "Inferring species interactions using Granger causality and convergent cross mapping"
 date: 2020-11-16
 year: "2021"
-weight: 48
+weight: 49
 slug: "barraquand2021inferring"
 authors:
   - "Frédéric Barraquand"

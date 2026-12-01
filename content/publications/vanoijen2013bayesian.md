@@ -3,7 +3,7 @@
 title: "Bayesian calibration, comparison and averaging of six forest models, using data from Scots pine stands across Europe"
 date: 2012-11-28
 year: "2013"
-weight: 112
+weight: 113
 slug: "vanoijen2013bayesian"
 authors:
   - "M. van Oijen"

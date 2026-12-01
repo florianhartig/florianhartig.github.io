@@ -3,7 +3,7 @@
 title: "The Latitudinal Diversity Gradient: Novel Understanding through Mechanistic Eco-evolutionary Models"
 date: 2018-12-24
 year: "2019"
-weight: 74
+weight: 75
 slug: "pontarp2019latitudinal"
 featured: true
 authors:

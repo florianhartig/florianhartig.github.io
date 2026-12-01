@@ -3,7 +3,7 @@
 title: "The road to integrate climate change projections with regional land-use–biodiversity models"
 date: 2023-05-24
 year: "2024"
-weight: 28
+weight: 29
 slug: "cabral2024road"
 authors:
   - "Juliano Sarmento Cabral"

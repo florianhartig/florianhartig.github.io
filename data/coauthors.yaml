@@ -3,9 +3,9 @@
 # institution … y: last known institution (mapped people only). Sources, notes and
 # ORCIDs are kept privately in .claude/maintenance/coauthors.json (not in the repo).
 # Values in JSON notation; hand edits must keep it.
-count: 683
-located: 665
-locations_as_of: "2026-10-23"
+count: 715
+located: 684
+locations_as_of: "2026-11-19"
 merge: {"minnuno-f": "minunno-f", "efiom-e": "effiom-e", "schupp-g": "schupp-e", "lasch-p": "lasch-born-p", "strickland-w": "strickland-c"}
 people:
   - id: "dormann-c"
@@ -116,6 +116,18 @@ people:
     lon: 8.6842
     x: 519.9
     y: 69.1
+  - id: "heurich-m"
+    name: "Marco Heurich"
+    aliases: []
+    n: 5
+    papers: ["cuentasromero2026multi", "lwin2025human", "henrich2022deer", "henrich2020influence", "latifi2015assessing"]
+    institution: "University of Freiburg"
+    city: "Freiburg im Breisgau"
+    country: "Germany"
+    lat: 47.9959
+    lon: 7.8522
+    x: 518.3
+    y: 75.3
   - id: "pontarp-m"
     name: "Mikael Pontarp"
     aliases: []
@@ -284,18 +296,6 @@ people:
     lon: 8.4426
     x: 519.8
     y: 77.3
-  - id: "heurich-m"
-    name: "Marco Heurich"
-    aliases: []
-    n: 4
-    papers: ["lwin2025human", "henrich2022deer", "henrich2020influence", "latifi2015assessing"]
-    institution: "University of Freiburg"
-    city: "Freiburg im Breisgau"
-    country: "Germany"
-    lat: 47.9959
-    lon: 7.8522
-    x: 518.3
-    y: 75.3
   - id: "cailleret-m"
     name: "Maxime Cailleret"
     aliases: []
@@ -2389,6 +2389,11 @@ people:
     lon: 5.9241
     x: 513.6
     y: 70.9
+  - id: "anile-s"
+    name: "Stefano Anile"
+    aliases: []
+    n: 1
+    papers: ["cuentasromero2026multi"]
   - id: "artola-j"
     name: "Jordi Artola"
     aliases: []
@@ -2413,6 +2418,18 @@ people:
     lon: 12.1016
     x: 527.9
     y: 72.3
+  - id: "bastianelli-m"
+    name: "Matteo Luca Bastianelli"
+    aliases: []
+    n: 1
+    papers: ["cuentasromero2026multi"]
+    institution: "University of Freiburg"
+    city: "Freiburg im Breisgau"
+    country: "Germany"
+    lat: 47.9959
+    lon: 7.8522
+    x: 518.3
+    y: 75.3
   - id: "behr-m"
     name: "Merle Behr"
     aliases: []
@@ -2437,6 +2454,23 @@ people:
     lon: -2.6614
     x: 493.6
     y: 91.2
+  - id: "cuentas-romero-m"
+    name: "María Alejandra Cuentas-Romero"
+    aliases: []
+    n: 1
+    papers: ["cuentasromero2026multi"]
+    institution: "University of Freiburg"
+    city: "Freiburg im Breisgau"
+    country: "Germany"
+    lat: 47.9959
+    lon: 7.8522
+    x: 518.3
+    y: 75.3
+  - id: "dekker-j"
+    name: "Jasja Dekker"
+    aliases: []
+    n: 1
+    papers: ["cuentasromero2026multi"]
   - id: "devalez-j"
     name: "Jelle Devalez"
     aliases: []
@@ -2449,6 +2483,11 @@ people:
     lon: 26.7251
     x: 556.8
     y: 46.4
+  - id: "dietz-m"
+    name: "Markus Dietz"
+    aliases: []
+    n: 1
+    papers: ["cuentasromero2026multi"]
   - id: "drumm-j"
     name: "Jakob Drumm"
     aliases: []
@@ -2473,6 +2512,11 @@ people:
     lon: 13.4105
     x: 530.1
     y: 62.2
+  - id: "gerngross-p"
+    name: "Peter Gerngross"
+    aliases: []
+    n: 1
+    papers: ["cuentasromero2026multi"]
   - id: "giralt-d"
     name: "David Giralt"
     aliases: []
@@ -2497,6 +2541,11 @@ people:
     lon: 11.744
     x: 527.3
     y: 74.1
+  - id: "gotz-m"
+    name: "Malte Götz"
+    aliases: []
+    n: 1
+    papers: ["cuentasromero2026multi"]
   - id: "grabow-m"
     name: "Marius Grabow"
     aliases: []
@@ -2557,6 +2606,23 @@ people:
     lon: 26.7251
     x: 556.8
     y: 46.4
+  - id: "herrmann-m"
+    name: "Mathias Herrmann"
+    aliases: []
+    n: 1
+    papers: ["cuentasromero2026multi"]
+  - id: "hocevar-l"
+    name: "Lan Hočevar"
+    aliases: []
+    n: 1
+    papers: ["cuentasromero2026multi"]
+    institution: "University of Ljubljana"
+    city: "Ljubljana"
+    country: "Slovenia"
+    lat: 46.0511
+    lon: 14.5051
+    x: 534.3
+    y: 81.2
   - id: "jacquemyn-h"
     name: "Hans Jacquemyn"
     aliases: []
@@ -2581,6 +2647,11 @@ people:
     lon: 13.1932
     x: 528.8
     y: 53.4
+  - id: "janssen-r"
+    name: "René Janssen"
+    aliases: []
+    n: 1
+    papers: ["cuentasromero2026multi"]
   - id: "janzen-t"
     name: "Thijs Janzen"
     aliases: []
@@ -2605,6 +2676,23 @@ people:
     lon: 11.744
     x: 527.3
     y: 74.1
+  - id: "jerosch-s"
+    name: "Saskia Jerosch"
+    aliases: []
+    n: 1
+    papers: ["cuentasromero2026multi"]
+    institution: "Technische Universität Dresden"
+    city: "Dresden"
+    country: "Germany"
+    lat: 51.0509
+    lon: 13.7383
+    x: 531.2
+    y: 66.4
+  - id: "jubete-f"
+    name: "Fernando Jubete"
+    aliases: []
+    n: 1
+    papers: ["cuentasromero2026multi"]
   - id: "keller-a"
     name: "Alexander Keller"
     aliases: []
@@ -2617,6 +2705,47 @@ people:
     lon: 11.5755
     x: 526.9
     y: 74.9
+  - id: "krannich-a"
+    name: "Axel Krannich"
+    aliases: []
+    n: 1
+    papers: ["cuentasromero2026multi"]
+  - id: "krofel-m"
+    name: "Miha Krofel"
+    aliases: []
+    n: 1
+    papers: ["cuentasromero2026multi"]
+    institution: "University of Ljubljana"
+    city: "Ljubljana"
+    country: "Slovenia"
+    lat: 46.0511
+    lon: 14.5051
+    x: 534.3
+    y: 81.2
+  - id: "kuemmerle-t"
+    name: "Tobias Kuemmerle"
+    aliases: []
+    n: 1
+    papers: ["cuentasromero2026multi"]
+    institution: "Humboldt-Universität zu Berlin"
+    city: "Berlin"
+    country: "Germany"
+    lat: 52.5244
+    lon: 13.4105
+    x: 530.1
+    y: 62.2
+  - id: "lang-j"
+    name: "Johannes Lang"
+    aliases: []
+    n: 1
+    papers: ["cuentasromero2026multi"]
+    institution: "Justus-Liebig-Universität Gießen"
+    city: "Giessen"
+    country: "Germany"
+    lat: 50.5873
+    lon: 8.6755
+    x: 519.8
+    y: 67.7
   - id: "libran-embid-f"
     name: "Felipe Librán-Embid"
     aliases: []
@@ -2629,6 +2758,23 @@ people:
     lon: 8.6755
     x: 519.8
     y: 67.7
+  - id: "lopez-martin-j"
+    name: "José María López-Martín"
+    aliases: []
+    n: 1
+    papers: ["cuentasromero2026multi"]
+    institution: "Generalitat de Catalunya"
+    city: "Barcelona"
+    country: "Spain"
+    lat: 41.3888
+    lon: 2.159
+    x: 505.3
+    y: 95.8
+  - id: "maronde-l"
+    name: "Lea Maronde"
+    aliases: []
+    n: 1
+    papers: ["cuentasromero2026multi"]
   - id: "maskova-t"
     name: "Tereza Mašková"
     aliases: []
@@ -2653,6 +2799,30 @@ people:
     lon: 10.5267
     x: 523.7
     y: 62.9
+  - id: "migli-d"
+    name: "Despina Migli"
+    aliases: []
+    n: 1
+    papers: ["cuentasromero2026multi"]
+    institution: "Aristotle University of Thessaloniki"
+    city: "Thessaloniki"
+    country: "Greece"
+    lat: 40.6436
+    lon: 22.9309
+    x: 556.2
+    y: 98.2
+  - id: "monterroso-p"
+    name: "Pedro Monterroso"
+    aliases: []
+    n: 1
+    papers: ["cuentasromero2026multi"]
+    institution: "Universidade do Porto"
+    city: "Porto"
+    country: "Portugal"
+    lat: 41.1485
+    lon: -8.611
+    x: 479.0
+    y: 96.6
   - id: "naagel-l"
     name: "Laura Naagel"
     aliases: []
@@ -2665,6 +2835,42 @@ people:
     lon: 26.7251
     x: 556.8
     y: 46.4
+  - id: "nava-t"
+    name: "Teresa Fee Nava"
+    aliases: []
+    n: 1
+    papers: ["cuentasromero2026multi"]
+    institution: "Justus-Liebig-Universität Gießen"
+    city: "Giessen"
+    country: "Germany"
+    lat: 50.5873
+    lon: 8.6755
+    x: 519.8
+    y: 67.7
+  - id: "oeser-j"
+    name: "Julian Oeser"
+    aliases: []
+    n: 1
+    papers: ["cuentasromero2026multi"]
+    institution: "Helmholtz Centre for Environmental Research"
+    city: "Leipzig"
+    country: "Germany"
+    lat: 51.3396
+    lon: 12.3713
+    x: 528.0
+    y: 65.6
+  - id: "oliveira-t"
+    name: "Teresa Oliveira"
+    aliases: []
+    n: 1
+    papers: ["cuentasromero2026multi"]
+    institution: "University of Ljubljana"
+    city: "Ljubljana"
+    country: "Slovenia"
+    lat: 46.0511
+    lon: 14.5051
+    x: 534.3
+    y: 81.2
   - id: "osterman-j"
     name: "Julia Osterman"
     aliases: []
@@ -2677,6 +2883,18 @@ people:
     lon: 11.9668
     x: 525.6
     y: 48.1
+  - id: "palomares-f"
+    name: "Francisco Palomares"
+    aliases: []
+    n: 1
+    papers: ["cuentasromero2026multi"]
+    institution: "Estación Biológica de Doñana"
+    city: "Seville"
+    country: "Spain"
+    lat: 37.3828
+    lon: -5.9732
+    x: 485.1
+    y: 108.8
   - id: "peters-a"
     name: "Annette Peters"
     aliases: []
@@ -2689,6 +2907,18 @@ people:
     lon: 11.5755
     x: 526.9
     y: 74.9
+  - id: "premier-j"
+    name: "Joe Premier"
+    aliases: []
+    n: 1
+    papers: ["cuentasromero2026multi"]
+    institution: "Bavarian Forest National Park"
+    city: "Grafenau"
+    country: "Germany"
+    lat: 48.9595
+    lon: 13.3948
+    x: 530.9
+    y: 72.5
   - id: "reiss-m"
     name: "Mona Reiss"
     aliases: []
@@ -2713,6 +2943,30 @@ people:
     lon: 26.7251
     x: 556.8
     y: 46.4
+  - id: "ruiz-villar-h"
+    name: "Héctor Ruiz-Villar"
+    aliases: []
+    n: 1
+    papers: ["cuentasromero2026multi"]
+    institution: "Universidad de León"
+    city: "León"
+    country: "Spain"
+    lat: 42.6
+    lon: -5.5703
+    x: 486.5
+    y: 91.9
+  - id: "sanchez-arribas-e"
+    name: "Eva Sánchez Arribas"
+    aliases: []
+    n: 1
+    papers: ["cuentasromero2026multi"]
+    institution: "Leibniz Institute for Zoo and Wildlife Research"
+    city: "Berlin"
+    country: "Germany"
+    lat: 52.5244
+    lon: 13.4105
+    x: 530.1
+    y: 62.2
   - id: "santos-neves-p"
     name: "Pedro Santos Neves"
     aliases: []
@@ -2749,6 +3003,11 @@ people:
     lon: 9.177
     x: 521.2
     y: 73.0
+  - id: "severon-a"
+    name: "Analena Severon"
+    aliases: []
+    n: 1
+    papers: ["cuentasromero2026multi"]
   - id: "signer-j"
     name: "Johannes Signer"
     aliases: []
@@ -2761,6 +3020,23 @@ people:
     lon: 9.9323
     x: 522.5
     y: 65.0
+  - id: "simon-o"
+    name: "Olaf Simon"
+    aliases: []
+    n: 1
+    papers: ["cuentasromero2026multi"]
+  - id: "streif-s"
+    name: "Sabrina Streif"
+    aliases: []
+    n: 1
+    papers: ["cuentasromero2026multi"]
+    institution: "Forstliche Versuchs- und Forschungsanstalt Baden-Württemberg"
+    city: "Freiburg im Breisgau"
+    country: "Germany"
+    lat: 47.9959
+    lon: 7.8522
+    x: 518.3
+    y: 75.3
   - id: "traba-j"
     name: "Juan Traba"
     aliases: []
@@ -2773,6 +3049,23 @@ people:
     lon: -3.7026
     x: 490.9
     y: 98.9
+  - id: "trinzen-m"
+    name: "Manfred Trinzen"
+    aliases: []
+    n: 1
+    papers: ["cuentasromero2026multi"]
+  - id: "urra-f"
+    name: "Fermín Urra"
+    aliases: []
+    n: 1
+    papers: ["cuentasromero2026multi"]
+    institution: "Orekan - Gestión Ambiental de Navarra"
+    city: "Pamplona"
+    country: "Spain"
+    lat: 42.8169
+    lon: -1.6432
+    x: 496.0
+    y: 91.3
   - id: "velado-alonso-e"
     name: "Elena Velado-Alonso"
     aliases: []

@@ -3,7 +3,7 @@
 title: "Analyzing longitudinal trait trajectories using GWAS identifies genetic variants for kidney function decline"
 date: 2024-11-20
 year: "2024"
-weight: 27
+weight: 28
 slug: "wiegrebe2024analyzing"
 authors:
   - "Simon Wiegrebe"

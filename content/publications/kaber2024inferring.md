@@ -3,7 +3,7 @@
 title: "Inferring the tree regeneration niche from inventory data using a dynamic forest model"
 date: 2024-04-12
 year: "2024"
-weight: 26
+weight: 27
 slug: "kaber2024inferring"
 authors:
   - "Yannek Käber"

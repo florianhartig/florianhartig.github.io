@@ -3,7 +3,7 @@
 title: "Advancing general ecosystem models (GEMs): Towards a mechanistic understanding of the biosphere in the light of the Anthropocene"
 date: 2025-06-21
 year: "2025"
-weight: 17
+weight: 18
 slug: "topper2025advancing"
 authors:
   - "Joachim Paul Töpper"

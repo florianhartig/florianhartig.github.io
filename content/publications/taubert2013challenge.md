@@ -3,7 +3,7 @@
 title: "On the Challenge of Fitting Tree Size Distributions in Ecology"
 date: 2013-02-28
 year: "2013"
-weight: 110
+weight: 111
 slug: "taubert2013challenge"
 authors:
   - "Franziska Taubert"

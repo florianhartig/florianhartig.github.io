@@ -3,7 +3,7 @@
 title: "Using the ODD protocol and NetLogo to replicate agent-based models"
 date: 2024-12-06
 year: "2025"
-weight: 19
+weight: 20
 slug: "grimm2025using"
 authors:
   - "Volker Grimm"

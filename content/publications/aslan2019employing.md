@@ -3,7 +3,7 @@
 title: "Employing plant functional groups to advance seed dispersal ecology and conservation"
 date: 2019-02-07
 year: "2019"
-weight: 73
+weight: 74
 slug: "aslan2019employing"
 authors:
   - "Clare Aslan"

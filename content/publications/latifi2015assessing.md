@@ -3,7 +3,7 @@
 title: "Estimating over- and understorey canopy density of temperate mixed stands by airborne LiDAR data"
 date: 2015-08-25
 year: "2016"
-weight: 99
+weight: 100
 slug: "latifi2015assessing"
 authors:
   - "Hooman Latifi"

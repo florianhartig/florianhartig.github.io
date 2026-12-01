@@ -3,7 +3,7 @@
 title: "The total dispersal kernel: a review and future directions"
 date: 2019-09-03
 year: "2019"
-weight: 66
+weight: 67
 slug: "rogers2019total"
 authors:
   - "Haldre S Rogers"

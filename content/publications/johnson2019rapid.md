@@ -3,7 +3,7 @@
 title: "Rapid changes in seed dispersal traits may modify plant responses to global change"
 date: 2019-03-28
 year: "2019"
-weight: 71
+weight: 72
 slug: "johnson2019rapid"
 authors:
   - "Jeremy S Johnson"

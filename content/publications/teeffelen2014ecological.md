@@ -3,7 +3,7 @@
 title: "Ecological and economic conditions and associated institutional challenges for conservation banking in dynamic landscapes"
 date: 2014-07-19
 year: "2014"
-weight: 106
+weight: 107
 slug: "teeffelen2014ecological"
 authors:
   - "Astrid J. A. van Teeffelen"

@@ -3,7 +3,7 @@
 title: "Learning from fungicide resistance: Evolutionary insights to guide RNAi-based control of fungal crop pathogens"
 date: 2025-08-11
 year: "2025"
-weight: 14
+weight: 15
 slug: "alkemade2025learning"
 authors:
   - "Joris A. Alkemade"

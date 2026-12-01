@@ -3,7 +3,7 @@
 title: "Consequences of Local Conspecific Density Effects for Plant Diversity and Community Dynamics"
 date: 2024-10-02
 year: "2024"
-weight: 23
+weight: 24
 slug: "lamanna2024consequences"
 authors:
   - "Joseph A. LaManna"

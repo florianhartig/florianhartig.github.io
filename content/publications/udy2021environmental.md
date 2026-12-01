@@ -3,7 +3,7 @@
 title: "Environmental heterogeneity predicts global species richness patterns better than area"
 date: 2021-01-24
 year: "2021"
-weight: 50
+weight: 51
 slug: "udy2021environmental"
 authors:
   - "Kristy Udy"

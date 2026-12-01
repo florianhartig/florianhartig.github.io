@@ -3,7 +3,7 @@
 title: "Comment on “Plant diversity increases with the strength of negative density dependence at the global scale”"
 date: 2018-05-25
 year: "2018"
-weight: 80
+weight: 81
 slug: "hulsmann2018comment"
 authors:
   - "Lisa Hülsmann"

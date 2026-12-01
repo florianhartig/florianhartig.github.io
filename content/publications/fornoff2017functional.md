@@ -3,7 +3,7 @@
 title: "Functional flower traits and their diversity drive pollinator visitation"
 date: 2016-11-29
 year: "2017"
-weight: 94
+weight: 95
 slug: "fornoff2017functional"
 authors:
   - "Felix Fornoff"

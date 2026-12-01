@@ -3,7 +3,7 @@
 title: "Importance of sample size, data type and prediction method for remote sensing-based estimations of aboveground forest biomass"
 date: 2014-09-15
 year: "2014"
-weight: 104
+weight: 105
 slug: "fassnacht2014importance"
 authors:
   - "F. E. Fassnacht"

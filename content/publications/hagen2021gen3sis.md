@@ -3,7 +3,7 @@
 title: "gen3sis: A general engine for eco-evolutionary simulations of the processes that shape Earth’s biodiversity"
 date: 2021-07-12
 year: "2021"
-weight: 46
+weight: 47
 slug: "hagen2021gen3sis"
 authors:
   - "Oskar Hagen"

@@ -26,4 +26,6 @@ that file, then run:
 python3 scripts/bib2content.py
 ```
 
+(On Windows the command is `python`.)
+
 This regenerates `content/publications/` — do not edit those files by hand.

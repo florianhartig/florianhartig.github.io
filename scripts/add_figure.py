@@ -2,12 +2,16 @@
 """Add (or replace) the one figure shown on a publication page.
 
 Only for .bib entries with a Creative Commons `license`. The image is scaled
-to at most 1600 px on its longest side (macOS `sips`, JPEG quality 85),
-EXIF/IPTC segments (APP1/APP13) are stripped, and the result is written to
+to at most 1600 px on its longest side (Pillow, JPEG quality 85; turned
+upright by its EXIF orientation, transparency flattened onto white, 16-bit
+greyscale scaled to 8 bit; first frame only), saved without metadata or colour
+profile (publisher figures are sRGB), and written to
 assets/images/publications/<key>.jpg. The entry in data/figures.yaml gets the
 figure label, the caption title (copied verbatim from the publisher — pass it
 from a file or JSON, never retype it) and the source URL. Hugo makes the
 760/1520 px WebP versions and the social card at build time.
+
+Requires Pillow (`python -m pip install Pillow`); runs on any platform.
 
 Usage:
   python3 scripts/add_figure.py KEY IMAGE --label "Figure 2" --caption-json FILE [--source URL]
@@ -19,8 +23,6 @@ from __future__ import annotations
 
 import json
 import re
-import struct
-import subprocess
 import sys
 import tempfile
 from pathlib import Path
@@ -34,6 +36,24 @@ IMGDIR = ROOT / "assets" / "images" / "publications"
 MAX_PX = 1600
 
 
+def to_jpeg(src: Path, dest: Path) -> None:
+    """Scale to MAX_PX on the longest side (never up) and save as JPEG quality 85."""
+    try:
+        from PIL import Image, ImageOps
+    except ImportError:
+        sys.exit("add_figure.py needs Pillow: python -m pip install Pillow")
+    with Image.open(src) as im:
+        im = ImageOps.exif_transpose(im)
+        if im.mode.startswith("I"):  # 16/32-bit greyscale: convert() would clip at 255
+            im = im.point(lambda v: v / 256).convert("L")
+        im.thumbnail((MAX_PX, MAX_PX), Image.LANCZOS)
+        if im.mode != "RGB":
+            rgba = im.convert("RGBA")
+            im = Image.new("RGB", rgba.size, "white")
+            im.paste(rgba, mask=rgba)
+        im.save(dest, "JPEG", quality=85, comment=b"")  # Pillow writes no EXIF/XMP/ICC unless passed
+
+
 def bib_license(key: str) -> str:
     text = fa.BIB.read_text(encoding="utf-8")
     for k, start, end in fa.entries(text):
@@ -41,22 +61,6 @@ def bib_license(key: str) -> str:
             span = fa.field_span(text[start:end], "license")
             return text[start:end][span[0]:span[1]].strip() if span else ""
     sys.exit(f"{key}: not in the .bib")
-
-
-def strip_metadata(path: Path) -> None:
-    d = path.read_bytes()
-    assert d[:2] == b"\xff\xd8", "not a JPEG"
-    out, i = bytearray(b"\xff\xd8"), 2
-    while i < len(d):
-        marker = d[i + 1]
-        if marker == 0xDA:  # start of scan: copy the rest unchanged
-            out += d[i:]
-            break
-        length = struct.unpack(">H", d[i + 2:i + 4])[0]
-        if marker not in (0xE1, 0xED):  # drop APP1 (EXIF/XMP) and APP13 (IPTC)
-            out += d[i:i + 2 + length]
-        i += 2 + length
-    path.write_bytes(bytes(out))
 
 
 def load_entries() -> list[tuple[str, list[str]]]:
@@ -100,7 +104,7 @@ def main(argv: list[str]) -> int:
         sys.exit(f"{key}: licence is {lic!r}, not Creative Commons — no figure")
     image = Path(argv[1])
     opt = lambda f: argv[argv.index(f) + 1] if f in argv else None  # noqa: E731
-    info = json.loads(Path(opt("--caption-json")).read_text(encoding="utf-8"))
+    info = json.loads(Path(opt("--caption-json")).read_text(encoding="utf-8-sig"))
     caption = info["caption"].strip()
     label = opt("--label") or info.get("label")
     source = opt("--source") or info.get("page_url") or info.get("image_url")
@@ -111,10 +115,7 @@ def main(argv: list[str]) -> int:
     dest = IMGDIR / f"{key}.jpg"
     with tempfile.TemporaryDirectory() as tmp:
         tmpout = Path(tmp) / "out.jpg"
-        subprocess.run(["sips", "-s", "format", "jpeg", "-s", "formatOptions", "85",
-                        "-Z", str(MAX_PX), str(image), "--out", str(tmpout)],
-                       check=True, capture_output=True)
-        strip_metadata(tmpout)
+        to_jpeg(image, tmpout)
         dest.write_bytes(tmpout.read_bytes())
 
     blocks.append((key, [f"  label: {json.dumps(label, ensure_ascii=False)}",

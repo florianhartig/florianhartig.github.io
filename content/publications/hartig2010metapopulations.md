@@ -3,7 +3,7 @@
 title: "Metapopulations, Markets and the Individual: Refining incentive-based approaches for biodiversity conservation on private lands"
 date: 2009-01-01
 year: "2009"
-weight: 124
+weight: 125
 slug: "hartig2010metapopulations"
 authors:
   - "Florian Hartig"

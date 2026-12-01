@@ -3,7 +3,7 @@
 title: "The internal structure of metacommunities"
 date: 2021-10-19
 year: "2022"
-weight: 40
+weight: 41
 slug: "leibold2022internal"
 authors:
   - "Mathew A. Leibold"

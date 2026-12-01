@@ -3,7 +3,7 @@
 title: "Dispersion tests in generalized linear mixed-effects models: a methods comparison and practical guide for ecologists"
 date: 2025-11-14
 year: "2025"
-weight: 12
+weight: 13
 slug: "leite2025dispersion"
 authors:
   - "Melina de Souza Leite"

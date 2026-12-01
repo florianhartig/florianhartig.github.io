@@ -3,7 +3,7 @@
 title: "On the Sympatric Evolution and Evolutionary Stability of Coexistence by Relative Nonlinearity of Competition"
 date: 2014-09-03
 year: "2014"
-weight: 105
+weight: 106
 slug: "hartig2014sympatric"
 authors:
   - "Florian Hartig"

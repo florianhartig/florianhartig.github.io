@@ -3,7 +3,7 @@
 title: "Evaluating the Robustness of Process-Pattern Links Using Phylogenies—Insights from a Comparison of Eight Simulation Models"
 date: 2026-07-10
 year: "2026"
-weight: 4
+weight: 5
 slug: "hurlbert2026evaluating"
 authors:
   - "Allen H. Hurlbert"

@@ -3,7 +3,7 @@
 title: "Bayesian calibration of a growth-dependent tree mortality model to simulate the dynamics of European temperate forests"
 date: 2019-12-02
 year: "2020"
-weight: 64
+weight: 65
 slug: "cailleret2020bayesian"
 authors:
   - "Maxime Cailleret"

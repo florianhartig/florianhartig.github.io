@@ -3,7 +3,7 @@
 title: "Equivalence testing in pesticide risk assessment: evaluation and practical guidance for design, analysis and interpretation"
 date: 2026-10-23
 year: "2026"
-weight: 1
+weight: 2
 slug: "wintermantel2026equivalence"
 authors:
   - "Dimitry Wintermantel"

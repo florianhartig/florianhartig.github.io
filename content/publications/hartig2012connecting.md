@@ -3,7 +3,7 @@
 title: "Connecting dynamic vegetation models to data – an inverse perspective"
 date: 2012-08-21
 year: "2012"
-weight: 113
+weight: 114
 slug: "hartig2012connecting"
 authors:
   - "Florian Hartig"

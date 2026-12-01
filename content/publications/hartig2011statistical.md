@@ -3,7 +3,7 @@
 title: "Statistical inference for stochastic simulation models – theory and application"
 date: 2011-06-17
 year: "2011"
-weight: 118
+weight: 119
 slug: "hartig2011statistical"
 featured: true
 authors:

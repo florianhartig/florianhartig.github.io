@@ -3,7 +3,7 @@
 title: "Offsetting Policies for Biodiversity Conservation: The Need for Compensating Habitat Relocation"
 date: 2012-10-16
 year: "2012"
-weight: 117
+weight: 118
 slug: "johst2012offsetting"
 authors:
   - "Karin Johst"

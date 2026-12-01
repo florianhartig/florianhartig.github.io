@@ -3,7 +3,7 @@
 title: "Linking functional traits and demography to model species-rich communities"
 date: 2021-05-11
 year: "2021"
-weight: 45
+weight: 46
 slug: "chalmandrier2021linking"
 authors:
   - "Loïc Chalmandrier"

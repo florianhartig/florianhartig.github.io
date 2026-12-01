@@ -3,7 +3,7 @@
 title: "Defaunation of large-bodied frugivores reduces carbon storage in a tropical forest of Southeast Asia"
 date: 2019-07-10
 year: "2019"
-weight: 69
+weight: 70
 slug: "chanthorn2019defaunation"
 authors:
   - "Wirong Chanthorn"

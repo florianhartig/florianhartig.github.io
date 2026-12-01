@@ -3,7 +3,7 @@
 title: "EcoTRADE – A multi-player network game of a tradable permit market for biodiversity credits"
 date: 2009-01-21
 year: "2010"
-weight: 122
+weight: 123
 slug: "hartig2010ecotrade"
 authors:
   - "Florian Hartig"

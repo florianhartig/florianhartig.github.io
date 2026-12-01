@@ -3,7 +3,7 @@
 title: "An R package facilitating sensitivity analysis, calibration and forward simulations with the LPJ-GUESS dynamic vegetation model"
 date: 2018-10-01
 year: "2019"
-weight: 79
+weight: 80
 slug: "bagnara2019r"
 authors:
   - "Maurizio Bagnara"

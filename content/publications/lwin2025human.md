@@ -3,7 +3,7 @@
 title: "Human and apex predators shape lower trophic levels through top-down control"
 date: 2025-07-15
 year: "2025"
-weight: 13
+weight: 14
 slug: "lwin2025human"
 authors:
   - "Ye Htet Lwin"

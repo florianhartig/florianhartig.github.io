@@ -3,7 +3,7 @@
 title: "Can predictive models be used for causal inference?"
 date: 2023-01-01
 year: "2023"
-weight: 29
+weight: 30
 slug: "pichler2023can"
 authors:
   - "Maximilian Pichler"

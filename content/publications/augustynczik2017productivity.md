@@ -3,7 +3,7 @@
 title: "Productivity of Fagus sylvatica under climate change – A Bayesian analysis of risk and uncertainty using the model 3-PG"
 date: 2017-07-19
 year: "2017"
-weight: 88
+weight: 89
 slug: "augustynczik2017productivity"
 authors:
   - "Andrey L.D. Augustynczik"

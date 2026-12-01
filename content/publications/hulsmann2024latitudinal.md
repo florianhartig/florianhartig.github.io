@@ -3,7 +3,7 @@
 title: "Latitudinal patterns in stabilizing density dependence of forest communities"
 date: 2024-02-28
 year: "2024"
-weight: 21
+weight: 22
 slug: "hulsmann2024latitudinal"
 featured: true
 authors:

@@ -3,7 +3,7 @@
 title: "Using synthetic data to evaluate the benefits of large field plots for forest biomass estimation with LiDAR"
 date: 2018-05-15
 year: "2018"
-weight: 81
+weight: 82
 slug: "fassnacht2018using"
 authors:
   - "Fabian Ewald Fassnacht"

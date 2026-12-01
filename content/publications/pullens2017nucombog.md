@@ -3,7 +3,7 @@
 title: "The NUCOMBog R package for simulating vegetation, water, carbon and nitrogen dynamics in peatlands"
 date: 2017-05-15
 year: "2017"
-weight: 89
+weight: 90
 slug: "pullens2017nucombog"
 authors:
   - "J. W. M. Pullens"

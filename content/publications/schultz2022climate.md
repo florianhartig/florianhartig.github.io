@@ -3,7 +3,7 @@
 title: "Climate-driven, but dynamic and complex? A reconciliation of competing hypotheses for species’ distributions"
 date: 2021-10-27
 year: "2022"
-weight: 36
+weight: 37
 slug: "schultz2022climate"
 authors:
   - "Emily L. Schultz"

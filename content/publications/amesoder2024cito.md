@@ -3,7 +3,7 @@
 title: "‘cito’: an R package for training neural networks using ‘torch’"
 date: 2024-05-06
 year: "2024"
-weight: 25
+weight: 26
 slug: "amesoder2024cito"
 authors:
   - "Christian Amesöder"

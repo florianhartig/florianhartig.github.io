@@ -3,7 +3,7 @@
 title: "Dale & Fortin – the revised guide to spatial analysis"
 date: 2015-07-31
 year: "2015"
-weight: 103
+weight: 104
 slug: "hartig2015dale"
 authors:
   - "Florian Hartig"

@@ -45,6 +45,10 @@ chanthorn2019defaunation:
   label: "Figure 3"
   caption: "Maximum size and wood specific gravity: compared between trees species dispersed by all large-bodied frugivores (All large) versus the other agents (Others; left panels), and compared between primate-dispersed species (Primates) versus species dispersed by terrestrial mammals, birds and other large dispersers (TBO; right panels)."
   source: "https://www.nature.com/articles/s41598-019-46399-y"
+cuentasromero2026multi:
+  label: "Fig. 5"
+  caption: "Predicted wildcat habitat suitability map."
+  source: "https://link.springer.com/article/10.1007/s10980-026-02481-1"
 dormann2020plant:
   label: "Fig. 1"
   caption: "Effect of light availability on the number of vascular plant species (per 400 m²) in the forest understorey."

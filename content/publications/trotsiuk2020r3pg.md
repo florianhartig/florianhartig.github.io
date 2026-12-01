@@ -3,7 +3,7 @@
 title: "r3PG – An R package for simulating forest growth using the 3-PG process-based model"
 date: 2020-09-25
 year: "2020"
-weight: 55
+weight: 56
 slug: "trotsiuk2020r3pg"
 authors:
   - "Volodymyr Trotsiuk"

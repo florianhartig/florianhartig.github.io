@@ -3,7 +3,7 @@
 title: "Hydrological recruitment niches of wetland plants are associated with dormancy, alternating temperature, and oxygen requirements"
 date: 2026-04-19
 year: "2026"
-weight: 6
+weight: 7
 slug: "maskova2026hydrological"
 authors:
   - "Tereza Mašková"

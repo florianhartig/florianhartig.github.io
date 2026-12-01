@@ -3,7 +3,7 @@
 title: "Deer Behavior Affects Density Estimates With Camera Traps, but Is Outweighed by Spatial Variability"
 date: 2022-05-18
 year: "2022"
-weight: 38
+weight: 39
 slug: "henrich2022deer"
 authors:
   - "Maik Henrich"

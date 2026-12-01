@@ -3,7 +3,7 @@
 title: "Stratified aboveground forest biomass estimation by remote sensing data"
 date: 2015-02-05
 year: "2015"
-weight: 101
+weight: 102
 slug: "latifi2015stratified"
 authors:
   - "Hooman Latifi"

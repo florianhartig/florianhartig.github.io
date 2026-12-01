@@ -3,7 +3,7 @@
 title: "The Recruitment Niche Predicts Plant Community Assembly Across a Hydrological Gradient Along Plowed and Undisturbed Transects in a Former Agricultural Wetland"
 date: 2019-02-06
 year: "2019"
-weight: 76
+weight: 77
 slug: "valdez2019recruitment"
 authors:
   - "Jose W. Valdez"

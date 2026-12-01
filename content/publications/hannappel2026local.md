@@ -3,7 +3,7 @@
 title: "Local management at low- to moderate-intensity benefits wild bees in European calcareous grasslands while landscape conservation effects vary"
 date: 2026-09-28
 year: "2026"
-weight: 2
+weight: 3
 slug: "hannappel2026local"
 authors:
   - "Ira Hannappel"

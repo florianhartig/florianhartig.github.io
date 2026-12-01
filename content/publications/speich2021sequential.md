@@ -3,7 +3,7 @@
 title: "Sequential Monte-Carlo algorithms for Bayesian model calibration – A review and method comparison"
 date: 2021-06-05
 year: "2021"
-weight: 44
+weight: 45
 slug: "speich2021sequential"
 authors:
   - "Matthias Speich"

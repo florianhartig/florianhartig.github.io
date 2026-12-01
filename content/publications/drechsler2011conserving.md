@@ -3,7 +3,7 @@
 title: "Conserving biodiversity with tradable permits under changing conservation costs and habitat restoration time lags"
 date: 2010-11-09
 year: "2011"
-weight: 119
+weight: 120
 slug: "drechsler2011conserving"
 authors:
   - "Martin Drechsler"

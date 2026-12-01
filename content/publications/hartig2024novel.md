@@ -3,7 +3,7 @@
 title: "Novel community data in ecology-properties and prospects"
 date: 2023-11-08
 year: "2024"
-weight: 22
+weight: 23
 slug: "hartig2024novel"
 featured: true
 authors:

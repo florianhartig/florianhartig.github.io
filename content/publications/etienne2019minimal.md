@@ -3,7 +3,7 @@
 title: "A Minimal Model for the Latitudinal Diversity Gradient Suggests a Dominant Role for Ecological Limits"
 date: 2019-07-01
 year: "2019"
-weight: 65
+weight: 66
 slug: "etienne2019minimal"
 authors:
   - "Rampal S. Etienne"

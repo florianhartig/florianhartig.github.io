@@ -3,7 +3,7 @@
 title: "Fitting individual-based models of spatial population dynamics to long-term monitoring data"
 date: 2024-04-17
 year: "2024"
-weight: 24
+weight: 25
 slug: "malchow2024fitting"
 authors:
   - "Anne-Kathleen Malchow"

@@ -3,7 +3,7 @@
 title: "The evidence contained in the P-value is context dependent"
 date: 2022-03-21
 year: "2022"
-weight: 34
+weight: 35
 slug: "hartig2022evidence"
 authors:
   - "Florian Hartig"

@@ -3,7 +3,7 @@
 title: "Accuracy, realism and general applicability of European forest models"
 date: 2022-09-19
 year: "2022"
-weight: 35
+weight: 36
 slug: "mahnken2022accuracy"
 authors:
   - "Mats Mahnken"
