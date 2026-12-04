@@ -3,7 +3,7 @@
 title: "Identifying local drivers of a vector-pathogen-disease system using Bayesian modeling"
 date: 2016-12-14
 year: "2017"
-weight: 94
+weight: 9966
 slug: "panassiti2017identifying"
 authors:
   - "Bernd Panassiti"

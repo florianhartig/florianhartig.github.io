@@ -30,7 +30,7 @@
 <meta name="google-site-verification" content="{{ . }}">
 {{- end }}
 
-<meta property="og:type" content="{{ if .IsHome }}profile{{ else if .IsPage }}article{{ else }}website{{ end }}">
+<meta property="og:type" content="{{ if .IsHome }}profile{{ else if and .IsPage (in (slice "publications" "software") .Section) }}article{{ else }}website{{ end }}">
 <meta property="og:title" content="{{ $title }}">
 <meta property="og:description" content="{{ $desc }}">
 <meta property="og:url" content="{{ .Permalink }}">

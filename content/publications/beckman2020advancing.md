@@ -3,7 +3,7 @@
 title: "Advancing an interdisciplinary framework to study seed dispersal ecology"
 date: 2019-08-19
 year: "2020"
-weight: 61
+weight: 9933
 slug: "beckman2020advancing"
 authors:
   - "Noelle G Beckman"

@@ -3,7 +3,7 @@
 title: "Stay by thy neighbor? Social organization determines the efficiency of biodiversity markets with spatial incentives"
 date: 2009-08-04
 year: "2010"
-weight: 124
+weight: 9996
 slug: "hartig2010stay"
 authors:
   - "Florian Hartig"

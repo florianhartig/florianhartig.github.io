@@ -566,7 +566,7 @@ h1 .pub-badge { font-size: 0.8rem; vertical-align: 0.35em; }
 .ca-tip div { margin-top: 0.2rem; }
 .ca-tip em { font-style: normal; color: var(--text-muted); }
 .ca-bycountry { margin-top: 1.5rem; font-size: 0.85rem; }
-.ca-all-list summary, .ca-bycountry summary { cursor: pointer; font-weight: 600; }
+.ca-all-list summary, .ca-bycountry summary { cursor: pointer; font-weight: 600; min-height: 24px; }
 .ca-all-list summary { font-size: 0.85rem; }
 .ca-bycountry h3 { font-size: 0.95rem; margin: 1rem 0 0.3rem; }
 .ca-bycountry ul { margin: 0; padding-left: 1.2rem; color: var(--text-muted); }
@@ -921,7 +921,7 @@ h1 .pub-badge { font-size: 0.8rem; vertical-align: 0.35em; }
 
 .overview {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(17rem, 100%), 1fr));
   gap: 1rem;
 }
 .tile {

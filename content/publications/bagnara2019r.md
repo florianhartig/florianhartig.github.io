@@ -3,7 +3,7 @@
 title: "An R package facilitating sensitivity analysis, calibration and forward simulations with the LPJ-GUESS dynamic vegetation model"
 date: 2018-10-01
 year: "2019"
-weight: 80
+weight: 9952
 slug: "bagnara2019r"
 authors:
   - "Maurizio Bagnara"
@@ -15,6 +15,7 @@ authors:
   - "Carsten F. Dormann"
   - "Florian Hartig"
 authors_display: "Maurizio Bagnara, Ramiro Silveyra Gonzalez, Stefan Reifenberg, Jörg Steinkamp, Thomas Hickler, Christian Werner, Carsten F. Dormann, Florian Hartig"
+cite_author: "Bagnara, Maurizio and Silveyra Gonzalez, Ramiro and Reifenberg, Stefan and Steinkamp, Jörg and Hickler, Thomas and Werner, Christian and Dormann, Carsten F. and Hartig, Florian"
 journal: "Environmental Modelling & Software"
 volume: "111"
 pages: "55–60"

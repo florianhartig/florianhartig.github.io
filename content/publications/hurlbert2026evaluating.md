@@ -3,7 +3,7 @@
 title: "Evaluating the Robustness of Process-Pattern Links Using Phylogenies—Insights from a Comparison of Eight Simulation Models"
 date: 2026-07-10
 year: "2026"
-weight: 5
+weight: 9877
 slug: "hurlbert2026evaluating"
 authors:
   - "Allen H. Hurlbert"
@@ -20,6 +20,7 @@ authors:
   - "Liang Xu"
   - "Florian Hartig"
 authors_display: "Allen H. Hurlbert, Juliano Sarmento Cabral, Rampal S. Etienne, Oskar Hagen, Shan Huang, Yun-Ting Jang, Thijs Janzen, Antonin Machac, Pedro Santos Neves, Mikael Pontarp, David Storch, Liang Xu, Florian Hartig"
+cite_author: "Hurlbert, Allen H. and Cabral, Juliano Sarmento and Etienne, Rampal S. and Hagen, Oskar and Huang, Shan and Jang, Yun-Ting and Janzen, Thijs and Machac, Antonin and Santos Neves, Pedro and Pontarp, Mikael and Storch, David and Xu, Liang and Hartig, Florian"
 journal: "Systematic Biology"
 pages: "syag050"
 doi: "10.1093/sysbio/syag050"

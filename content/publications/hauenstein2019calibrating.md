@@ -3,7 +3,7 @@
 title: "Calibrating an individual-based movement model to predict functional connectivity for little owls"
 date: 2019-03-22
 year: "2019"
-weight: 73
+weight: 9945
 slug: "hauenstein2019calibrating"
 authors:
   - "Severin Hauenstein"

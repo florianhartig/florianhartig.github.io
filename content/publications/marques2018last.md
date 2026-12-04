@@ -3,7 +3,7 @@
 title: "Last-century forest productivity in a managed dry-edge Scots pine population: the two sides of climate warming"
 date: 2017-12-06
 year: "2018"
-weight: 87
+weight: 9959
 slug: "marques2018last"
 authors:
   - "Laura Marqués"

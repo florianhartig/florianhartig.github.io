@@ -3,7 +3,7 @@
 title: "Community dynamics under environmental change: How can next generation mechanistic models improve projections of species distributions?"
 date: 2015-12-18
 year: "2016"
-weight: 98
+weight: 9970
 slug: "singer2016community"
 authors:
   - "Alexander Singer"

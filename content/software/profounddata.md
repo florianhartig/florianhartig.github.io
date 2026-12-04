@@ -10,7 +10,7 @@ cran: "ProfoundData"
 cran_archived: "2025-06-13"
 links:
   - name: "GitHub"
-    url: "https://github.com/COST-FP1304-PROFOUND/ProfoundData"
+    url: "https://github.com/TheoreticalEcology/ProfoundData"
   - name: "Database (DOI)"
     url: "https://doi.org/10.5880/PIK.2020.006"
 # Entry in the publication list: title and first-release year

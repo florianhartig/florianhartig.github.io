@@ -3,7 +3,7 @@
 title: "A comparison of methods for estimating plant population size"
 date: 2018-03-08
 year: "2018"
-weight: 86
+weight: 9958
 slug: "reisch2018comparison"
 authors:
   - "Christoph Reisch"

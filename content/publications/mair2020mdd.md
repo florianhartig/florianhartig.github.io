@@ -3,7 +3,7 @@
 title: "The Minimum Detectable Difference (MDD) Concept for Establishing Trust in Nonsignificant Results: A Critical Review"
 date: 2020-08-12
 year: "2020"
-weight: 55
+weight: 9927
 slug: "mair2020mdd"
 authors:
   - "Magdalena M. Mair"

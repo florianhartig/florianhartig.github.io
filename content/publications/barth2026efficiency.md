@@ -3,7 +3,7 @@
 title: "Efficiency of RNAi-based gene silencing in fungi: a meta-analysis"
 date: 2026-09-02
 year: "2026"
-weight: 4
+weight: 9876
 slug: "barth2026efficiency"
 authors:
   - "Patrick Barth"

@@ -17,7 +17,7 @@
       <details class="pub-cite pub-cite-inline">
         <summary>Cite this</summary>
 <pre>@{{ $type }}{{"{"}}{{ $.Params.slug }},
-  author = {{"{"}}{{ delimit . " and " }}{{"}"}},
+  author = {{"{"}}{{ $.Params.cite_author | default (delimit . " and ") }}{{"}"}},
   title = {{"{"}}{{ replace $.Title "&" "\\&" }}{{"}"}},
   {{- with $.Params.journal }}
   {{ if in (slice "incollection" "inbook" "inproceedings") $type }}booktitle{{ else }}journal{{ end }} = {{"{"}}{{ replace . "&" "\\&" }}{{"}"}},

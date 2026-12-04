@@ -3,7 +3,7 @@
 title: "Heavy and frequent thinning promotes drought adaptation in Pinus sylvestris forests"
 date: 2016-09-23
 year: "2016"
-weight: 97
+weight: 9969
 slug: "sohn2016drought"
 authors:
   - "Julia A. Sohn"

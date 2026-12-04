@@ -3,7 +3,7 @@
 title: "Structure and community composition in a tropical forest suggest a change of ecological processes during stand development"
 date: 2017-09-20
 year: "2017"
-weight: 88
+weight: 9960
 slug: "chanthorn2017structure"
 authors:
   - "Wirong Chanthorn"

@@ -3,7 +3,7 @@
 title: "Biodiversity conservation in dynamic landscapes: trade-offs between number, connectivity and turnover of habitat patches"
 date: 2011-05-31
 year: "2011"
-weight: 121
+weight: 9993
 slug: "johst2011biodiversity"
 authors:
   - "Karin Johst"
@@ -15,6 +15,7 @@ authors:
   - "Frank Wätzold"
   - "Paul Opdam"
 authors_display: "Karin Johst, Martin Drechsler, Astrid J. A. van Teeffelen, Florian Hartig, Claire C. Vos, Silvia Wissel, Frank Wätzold, Paul Opdam"
+cite_author: "Johst, Karin and Drechsler, Martin and van Teeffelen, Astrid J. A. and Hartig, Florian and Vos, Claire C. and Wissel, Silvia and Wätzold, Frank and Opdam, Paul"
 journal: "Journal of Applied Ecology"
 volume: "48"
 issue: "5"

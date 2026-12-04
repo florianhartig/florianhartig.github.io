@@ -3,7 +3,7 @@
 title: "Predicting interaction frequency in plant-pollinator networks"
 date: 2025-03-17
 year: "2025"
-weight: 19
+weight: 9891
 slug: "dormann2025predicting"
 authors:
   - "Carsten F. Dormann"
@@ -26,6 +26,7 @@ authors:
   - "Guadalupe Peralta"
   - "Diego P. Vázquez"
 authors_display: "Carsten F. Dormann, William Joel Castillo, María P. Pascual Tudanca, Paul CaraDonna, Laura A. Burkle, Demetra Rakosy, Rachael Winfree, Leana Zoller, Gita Benadi, Christopher N. Kaiser-Bunbury, Jochen Fründ, Florian Hartig, Tiffany M. Knight, Konstantinos Minachilis, Maximilian Pichler, Julian Resasco, Theodora Petanidou, Guadalupe Peralta, Diego P. Vázquez"
+cite_author: "Dormann, Carsten F. and Castillo, William Joel and Pascual Tudanca, María P. and CaraDonna, Paul and Burkle, Laura A. and Rakosy, Demetra and Winfree, Rachael and Zoller, Leana and Benadi, Gita and Kaiser-Bunbury, Christopher N. and Fründ, Jochen and Hartig, Florian and Knight, Tiffany M. and Minachilis, Konstantinos and Pichler, Maximilian and Resasco, Julian and Petanidou, Theodora and Peralta, Guadalupe and Vázquez, Diego P."
 journal: "EcoEvoRxiv"
 doi: "10.32942/X2S63Z"
 license: "CC BY-ND 4.0"

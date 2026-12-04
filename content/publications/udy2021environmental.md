@@ -3,7 +3,7 @@
 title: "Environmental heterogeneity predicts global species richness patterns better than area"
 date: 2021-01-24
 year: "2021"
-weight: 51
+weight: 9923
 slug: "udy2021environmental"
 authors:
   - "Kristy Udy"
@@ -22,6 +22,7 @@ authors:
   - "Clara-Sophie van Waveren"
   - "Kerstin Wiegand"
 authors_display: "Kristy Udy, Matthias Fritsch, Katrin M. Meyer, Ingo Grass, Sebastian Hanß, Florian Hartig, Thomas Kneib, Holger Kreft, Collins B. Kukunda, Guy Pe'er, Hannah Reininghaus, Britta Tietjen, Teja Tscharntke, Clara-Sophie van Waveren, Kerstin Wiegand"
+cite_author: "Udy, Kristy and Fritsch, Matthias and Meyer, Katrin M. and Grass, Ingo and Hanß, Sebastian and Hartig, Florian and Kneib, Thomas and Kreft, Holger and Kukunda, Collins B. and Pe'er, Guy and Reininghaus, Hannah and Tietjen, Britta and Tscharntke, Teja and van Waveren, Clara-Sophie and Wiegand, Kerstin"
 journal: "Global Ecology and Biogeography"
 volume: "30"
 issue: "4"

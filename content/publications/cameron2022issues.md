@@ -3,7 +3,7 @@
 title: "Issues in calibrating models with multiple unbalanced constraints: the significance of systematic model and data errors"
 date: 2022-11-03
 year: "2022"
-weight: 40
+weight: 9912
 slug: "cameron2022issues"
 authors:
   - "David Cameron"
@@ -14,6 +14,7 @@ authors:
   - "Marcel Van Oijen"
   - "Michael Dietze"
 authors_display: "David Cameron, Florian Hartig, Francesco Minnuno, Johannes Oberpriller, Björn Reineking, Marcel Van Oijen, Michael Dietze"
+cite_author: "Cameron, David and Hartig, Florian and Minnuno, Francesco and Oberpriller, Johannes and Reineking, Björn and Van Oijen, Marcel and Dietze, Michael"
 journal: "Methods in Ecology and Evolution"
 volume: "13"
 issue: "12"

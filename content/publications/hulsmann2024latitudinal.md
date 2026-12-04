@@ -3,7 +3,7 @@
 title: "Latitudinal patterns in stabilizing density dependence of forest communities"
 date: 2024-02-28
 year: "2024"
-weight: 22
+weight: 9894
 slug: "hulsmann2024latitudinal"
 featured: true
 authors:
@@ -60,6 +60,7 @@ authors:
   - "Daniel Zuleta"
   - "Florian Hartig"
 authors_display: "Lisa Hülsmann, Ryan A. Chisholm, Liza Comita, Marco D. Visser, Melina de Souza Leite, Salomon Aguilar, Kristina J. Anderson-Teixeira, Norman A. Bourg, Warren Y. Brockelman, Sarayudh Bunyavejchewin, Nicolas Castaño, Chia-Hao Chang-Yang, George B. Chuyong, Keith Clay, Stuart J. Davies, Alvaro Duque, Sisira Ediriweera, Corneille Ewango, Gregory S. Gilbert, Jan Holík, Robert W. Howe, Stephen P. Hubbell, Akira Itoh, Daniel J. Johnson, David Kenfack, Kamil Král, Andrew J. Larson, James A. Lutz, Jean-Remy Makana, Yadvinder Malhi, Sean M. McMahon, William J. McShea, Mohizah Mohamad, Musalmah Nasardin, Anuttara Nathalang, Natalia Norden, Alexandre A. Oliveira, Renan Parmigiani, Rolando Perez, Richard P. Phillips, Nantachai Pongpattananurak, I-Fang Sun, Mark E. Swanson, Sylvester Tan, Duncan Thomas, Jill Thompson, Maria Uriarte, Amy T. Wolf, Tze Leong Yao, Jess K. Zimmerman, Daniel Zuleta, Florian Hartig"
+cite_author: "Hülsmann, Lisa and Chisholm, Ryan A. and Comita, Liza and Visser, Marco D. and de Souza Leite, Melina and Aguilar, Salomon and Anderson-Teixeira, Kristina J. and Bourg, Norman A. and Brockelman, Warren Y. and Bunyavejchewin, Sarayudh and Castaño, Nicolas and Chang-Yang, Chia-Hao and Chuyong, George B. and Clay, Keith and Davies, Stuart J. and Duque, Alvaro and Ediriweera, Sisira and Ewango, Corneille and Gilbert, Gregory S. and Holík, Jan and Howe, Robert W. and Hubbell, Stephen P. and Itoh, Akira and Johnson, Daniel J. and Kenfack, David and Král, Kamil and Larson, Andrew J. and Lutz, James A. and Makana, Jean-Remy and Malhi, Yadvinder and McMahon, Sean M. and McShea, William J. and Mohamad, Mohizah and Nasardin, Musalmah and Nathalang, Anuttara and Norden, Natalia and Oliveira, Alexandre A. and Parmigiani, Renan and Perez, Rolando and Phillips, Richard P. and Pongpattananurak, Nantachai and Sun, I-Fang and Swanson, Mark E. and Tan, Sylvester and Thomas, Duncan and Thompson, Jill and Uriarte, Maria and Wolf, Amy T. and Yao, Tze Leong and Zimmerman, Jess K. and Zuleta, Daniel and Hartig, Florian"
 journal: "Nature"
 volume: "627"
 issue: "8004"

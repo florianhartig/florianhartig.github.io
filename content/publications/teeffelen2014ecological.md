@@ -3,7 +3,7 @@
 title: "Ecological and economic conditions and associated institutional challenges for conservation banking in dynamic landscapes"
 date: 2014-07-19
 year: "2014"
-weight: 107
+weight: 9979
 slug: "teeffelen2014ecological"
 authors:
   - "Astrid J. A. van Teeffelen"
@@ -16,6 +16,7 @@ authors:
   - "Silvia Wissel"
   - "Fabien Quétier"
 authors_display: "Astrid J. A. van Teeffelen, Paul Opdam, Frank Wätzold, Florian Hartig, Karin Johst, Martin Drechsler, Claire C. Vos, Silvia Wissel, Fabien Quétier"
+cite_author: "van Teeffelen, Astrid J. A. and Opdam, Paul and Wätzold, Frank and Hartig, Florian and Johst, Karin and Drechsler, Martin and Vos, Claire C. and Wissel, Silvia and Quétier, Fabien"
 journal: "Landscape and Urban Planning"
 volume: "130"
 pages: "64–72"

@@ -8,10 +8,9 @@
 
     {{ partial "metrics.html" . }}
 
-    {{- /* ByWeight, not ByDate: every entry in a year shares 1 January, so
-           date sorting alone would leave within-year order undefined. The
-           weight comes from each entry's position in the .bib, which preserves
-           the ordering of the source list. */ -}}
+    {{- /* ByWeight, not ByDate: the weight follows each entry's position in
+           the .bib (bib2content.py), so the list keeps the source order;
+           many entries have no exact online date. */ -}}
     {{- /* Preprints sit in the year they were posted and are marked by a
            badge in citation.html — a separate group at the top filled up
            with old preprints that were never published elsewhere. */ -}}

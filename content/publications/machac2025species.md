@@ -3,7 +3,7 @@
 title: "Species Richness Gradients Vary Across Phylogenetic Scales"
 date: 2025-12-10
 year: "2025"
-weight: 12
+weight: 9884
 slug: "machac2025species"
 authors:
   - "Antonin Machac"

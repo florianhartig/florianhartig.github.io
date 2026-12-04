@@ -3,7 +3,7 @@
 title: "Intraspecific trait variation across scales: implications for understanding global change responses"
 date: 2015-06-30
 year: "2016"
-weight: 99
+weight: 9971
 slug: "moran2016intraspecific"
 authors:
   - "Emily V. Moran"

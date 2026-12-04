@@ -3,7 +3,7 @@
 title: "A Comparison of Deep Learning Architectures for Inferring Parameters of Diversification Models from Extant Phylogenies"
 date: 2023-03-06
 year: "2023"
-weight: 31
+weight: 9903
 slug: "lajaaiti2023comparison"
 authors:
   - "Ismaël Lajaaiti"

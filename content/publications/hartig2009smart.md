@@ -3,7 +3,7 @@
 title: "Smart spatial incentives for market-based conservation"
 date: 2009-01-30
 year: "2009"
-weight: 126
+weight: 9998
 slug: "hartig2009smart"
 authors:
   - "Florian Hartig"

@@ -3,13 +3,14 @@
 title: "Dispersion tests in generalized linear mixed-effects models: a methods comparison and practical guide for ecologists"
 date: 2025-11-14
 year: "2025"
-weight: 13
+weight: 9885
 slug: "leite2025dispersion"
 authors:
   - "Melina de Souza Leite"
   - "Daniel Rettelbach"
   - "Florian Hartig"
 authors_display: "Melina de Souza Leite, Daniel Rettelbach, Florian Hartig"
+cite_author: "de Souza Leite, Melina and Rettelbach, Daniel and Hartig, Florian"
 journal: "EcoEvoRxiv"
 doi: "10.32942/X23M14"
 license: "CC BY 4.0"

@@ -3,7 +3,7 @@
 title: "Is Variation in Conspecific Negative Density Dependence Driving Tree Diversity Patterns at Large Scales?"
 date: 2020-10-21
 year: "2021"
-weight: 42
+weight: 9914
 slug: "hulsmann2021variation"
 featured: true
 authors:

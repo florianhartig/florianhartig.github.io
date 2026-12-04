@@ -12,7 +12,7 @@ Angaben gemäß § 5 DDG (Digitale-Dienste-Gesetz)
 
 ## Datenschutzhinweis
 
-Diese Website wird über GitHub Pages gehostet. GitHub Inc. protokolliert dabei
+Diese Website wird über GitHub Pages gehostet. GitHub, Inc. protokolliert dabei
 nach eigenen Angaben bei jedem Aufruf die IP-Adresse und speichert sie aus
 Sicherheitsgründen (Server-Logs), unabhängig von einer Interaktion mit der
 Seite. Diese

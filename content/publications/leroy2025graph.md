@@ -3,7 +3,7 @@
 title: "Graph Neural Networks for Likelihood-Free Inference in Diversification Models"
 date: 2025-08-19
 year: "2025"
-weight: 16
+weight: 9888
 slug: "leroy2025graph"
 authors:
   - "Amélie Leroy"

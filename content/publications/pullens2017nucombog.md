@@ -3,7 +3,7 @@
 title: "The NUCOMBog R package for simulating vegetation, water, carbon and nitrogen dynamics in peatlands"
 date: 2017-05-15
 year: "2017"
-weight: 90
+weight: 9962
 slug: "pullens2017nucombog"
 authors:
   - "J. W. M. Pullens"
@@ -15,6 +15,7 @@ authors:
   - "G. Kiely"
   - "F. Hartig"
 authors_display: "J. W. M. Pullens, M. Bagnara, R. Silveyra González, D. Gianelle, M. Sottocornola, M. M. P. D. Heijmans, G. Kiely, F. Hartig"
+cite_author: "Pullens, J. W. M. and Bagnara, M. and Silveyra González, R. and Gianelle, D. and Sottocornola, M. and Heijmans, M. M. P. D. and Kiely, G. and Hartig, F."
 journal: "Ecological Informatics"
 volume: "40"
 pages: "35–39"

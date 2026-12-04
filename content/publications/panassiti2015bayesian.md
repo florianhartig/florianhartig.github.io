@@ -3,7 +3,7 @@
 title: "Bayesian inference of environmental and biotic factors determining the occurrence of the grapevine disease ‘bois noir’"
 date: 2015-08-28
 year: "2015"
-weight: 103
+weight: 9975
 slug: "panassiti2015bayesian"
 authors:
   - "Bernd Panassiti"

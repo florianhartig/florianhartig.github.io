@@ -3,7 +3,7 @@
 title: "Available and missing data to model impact of climate change on European forests"
 date: 2019-12-23
 year: "2020"
-weight: 63
+weight: 9935
 slug: "ruizbenito2020available"
 authors:
   - "Paloma Ruiz-Benito"

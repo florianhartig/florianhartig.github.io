@@ -3,7 +3,7 @@
 title: "Accuracy, realism and general applicability of European forest models"
 date: 2022-09-19
 year: "2022"
-weight: 36
+weight: 9908
 slug: "mahnken2022accuracy"
 authors:
   - "Mats Mahnken"
@@ -46,6 +46,7 @@ authors:
   - "Ernst van der Maaten"
   - "Christopher P. O. Reyer"
 authors_display: "Mats Mahnken, Maxime Cailleret, Alessio Collalti, Carlo Trotta, Corrado Biondo, Ettore D'Andrea, Daniela Dalmonech, Gina Marano, Annikki Mäkelä, Francesco Minunno, Mikko Peltoniemi, Volodymyr Trotsiuk, Daniel Nadal-Sala, Santiago Sabaté, Patrick Vallet, Raphaël Aussenac, David R. Cameron, Friedrich J. Bohn, Rüdiger Grote, Andrey L. D. Augustynczik, Rasoul Yousefpour, Nica Huber, Harald Bugmann, Katarina Merganičová, Jan Merganic, Peter Valent, Petra Lasch-Born, Florian Hartig, Iliusi D. Vega del Valle, Jan Volkholz, Martin Gutsch, Giorgio Matteucci, Jan Krejza, Andreas Ibrom, Henning Meesenburg, Thomas Rötzer, Marieke van der Maaten-Theunissen, Ernst van der Maaten, Christopher P. O. Reyer"
+cite_author: "Mahnken, Mats and Cailleret, Maxime and Collalti, Alessio and Trotta, Carlo and Biondo, Corrado and D'Andrea, Ettore and Dalmonech, Daniela and Marano, Gina and Mäkelä, Annikki and Minunno, Francesco and Peltoniemi, Mikko and Trotsiuk, Volodymyr and Nadal-Sala, Daniel and Sabaté, Santiago and Vallet, Patrick and Aussenac, Raphaël and Cameron, David R. and Bohn, Friedrich J. and Grote, Rüdiger and Augustynczik, Andrey L. D. and Yousefpour, Rasoul and Huber, Nica and Bugmann, Harald and Merganičová, Katarina and Merganic, Jan and Valent, Peter and Lasch-Born, Petra and Hartig, Florian and Vega del Valle, Iliusi D. and Volkholz, Jan and Gutsch, Martin and Matteucci, Giorgio and Krejza, Jan and Ibrom, Andreas and Meesenburg, Henning and Rötzer, Thomas and van der Maaten-Theunissen, Marieke and van der Maaten, Ernst and Reyer, Christopher P. O."
 journal: "Global Change Biology"
 volume: "28"
 issue: "23"

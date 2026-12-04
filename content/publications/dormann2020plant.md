@@ -3,7 +3,7 @@
 title: "Plant species richness increases with light availability, but not variability, in temperate forests understorey"
 date: 2020-07-29
 year: "2020"
-weight: 58
+weight: 9930
 slug: "dormann2020plant"
 authors:
   - "Carsten F. Dormann"

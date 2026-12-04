@@ -3,7 +3,7 @@
 title: "Chilling and forcing temperatures interact to predict the onset of wood formation in Northern Hemisphere conifers"
 date: 2019-01-06
 year: "2019"
-weight: 76
+weight: 9948
 slug: "delpierre2019chilling"
 authors:
   - "Nicolas Delpierre"
@@ -32,6 +32,7 @@ authors:
   - "Hanus Vavrick"
   - "Cyrille B. K. Rathgeber"
 authors_display: "Nicolas Delpierre, Ségolène Lireux, Florian Hartig, Jesus Julio Camarero, Alissar Cheaib, Katarina Čufar, Henri Cuny, Annie Deslauriers, Patrick Fonti, Jožica Gričar, Jian-Guo Huang, Cornelia Krause, Guohua Liu, Martin de Luis, Harri Mäkinen, Edurne Martinez del Castillo, Hubert Morin, Pekka Nöjd, Walter Oberhuber, Peter Prislan, Sergio Rossi, Seyedeh Masoumeh Saderi, Vaclav Treml, Hanus Vavrick, Cyrille B. K. Rathgeber"
+cite_author: "Delpierre, Nicolas and Lireux, Ségolène and Hartig, Florian and Camarero, Jesus Julio and Cheaib, Alissar and Čufar, Katarina and Cuny, Henri and Deslauriers, Annie and Fonti, Patrick and Gričar, Jožica and Huang, Jian-Guo and Krause, Cornelia and Liu, Guohua and de Luis, Martin and Mäkinen, Harri and del Castillo, Edurne Martinez and Morin, Hubert and Nöjd, Pekka and Oberhuber, Walter and Prislan, Peter and Rossi, Sergio and Saderi, Seyedeh Masoumeh and Treml, Vaclav and Vavrick, Hanus and Rathgeber, Cyrille B. K."
 journal: "Global Change Biology"
 volume: "25"
 issue: "3"

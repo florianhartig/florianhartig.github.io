@@ -3,7 +3,7 @@
 title: "The road to integrate climate change projections with regional land-use–biodiversity models"
 date: 2023-05-24
 year: "2024"
-weight: 29
+weight: 9901
 slug: "cabral2024road"
 authors:
   - "Juliano Sarmento Cabral"
@@ -34,6 +34,7 @@ authors:
   - "Peter H. Verburg"
   - "Damaris Zurell"
 authors_display: "Juliano Sarmento Cabral, Alma Mendoza-Ponce, André Pinto da Silva, Johannes Oberpriller, Anne Mimet, Julia Kieslinger, Thomas Berger, Jana Blechschmidt, Maximilian Brönner, Alice Classen, Stefan Fallert, Florian Hartig, Christian Hof, Markus Hoffmann, Thomas Knoke, Andreas Krause, Anne Lewerentz, Perdita Pohle, Uta Raeder, Anja Rammig, Sarah Redlich, Sven Rubanschi, Christian Stetter, Wolfgang Weisser, Daniel Vedder, Peter H. Verburg, Damaris Zurell"
+cite_author: "Cabral, Juliano Sarmento and Mendoza-Ponce, Alma and da Silva, André Pinto and Oberpriller, Johannes and Mimet, Anne and Kieslinger, Julia and Berger, Thomas and Blechschmidt, Jana and Brönner, Maximilian and Classen, Alice and Fallert, Stefan and Hartig, Florian and Hof, Christian and Hoffmann, Markus and Knoke, Thomas and Krause, Andreas and Lewerentz, Anne and Pohle, Perdita and Raeder, Uta and Rammig, Anja and Redlich, Sarah and Rubanschi, Sven and Stetter, Christian and Weisser, Wolfgang and Vedder, Daniel and Verburg, Peter H. and Zurell, Damaris"
 journal: "People and Nature"
 volume: "6"
 issue: "5"

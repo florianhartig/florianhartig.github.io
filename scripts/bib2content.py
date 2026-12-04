@@ -309,15 +309,20 @@ def main() -> int:
     # and group on the `year` param (the print year). `date` is the online
     # publication date from `published` (scripts/published_dates.py), used by
     # the RSS feed; entries without one get 1 January of their year.
-    for weight, (entry_type, body) in enumerate(split_entries(text), start=1):
+    # Weights count from the end of the .bib, so a new entry at the top does
+    # not renumber (and change the git date of) every existing page.
+    entries = list(split_entries(text))
+    for pos, (entry_type, body) in enumerate(entries):
+        weight = 10000 - (len(entries) - pos)
         key, fields = parse_fields(body)
         title = detex(fields.get("title", "")) or key
         year = re.sub(r"\D", "", fields.get("year", ""))[:4]
         names, display = parse_authors(fields.get("author", ""))
         published = fields.get("published", "").strip()
         date = published if re.fullmatch(r"\d{4}-\d{2}-\d{2}", published) else f"{year or '1970'}-01-01"
-        for tok in re.split(r"\s+and\s+", fields.get("author", "")):
-            if tok.strip() and tok.strip().lower() != "others":
+        tokens = [t.strip() for t in re.split(r"\s+and\s+", fields.get("author", "")) if t.strip()]
+        for tok in tokens:
+            if tok.lower() != "others":
                 shown, pkey = person_key(tok)
                 if not ME.match(shown):
                     people[pkey]["names"][shown] += 1
@@ -340,6 +345,12 @@ def main() -> int:
             lines.append("authors:")
             lines += [f"  - {yaml_quote(n)}" for n in names]
             lines.append(f"authors_display: {yaml_quote(display)}")
+            # BibTeX reads "Given Family" with a multi-word family name as
+            # family = last word; such entries keep the .bib's "Family, Given"
+            # form for the Cite-this block.
+            plain = [detex(t).strip() for t in tokens]
+            if any(" " in t.partition(",")[0].strip() for t in plain if "," in t):
+                lines.append(f"cite_author: {yaml_quote(' and '.join(plain))}")
         for bib_field, fm_field in (
             ("journal", "journal"),
             ("booktitle", "journal"),

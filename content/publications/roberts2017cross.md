@@ -3,7 +3,7 @@
 title: "Cross-validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure"
 date: 2017-03-03
 year: "2017"
-weight: 93
+weight: 9965
 slug: "roberts2017cross"
 featured: true
 authors:

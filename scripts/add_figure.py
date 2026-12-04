@@ -46,11 +46,11 @@ def to_jpeg(src: Path, dest: Path) -> None:
         im = ImageOps.exif_transpose(im)
         if im.mode.startswith("I"):  # 16/32-bit greyscale: convert() would clip at 255
             im = im.point(lambda v: v / 256).convert("L")
-        im.thumbnail((MAX_PX, MAX_PX), Image.LANCZOS)
-        if im.mode != "RGB":
+        if im.mode != "RGB":  # flatten first: Pillow resizes palette images with nearest neighbour
             rgba = im.convert("RGBA")
             im = Image.new("RGB", rgba.size, "white")
             im.paste(rgba, mask=rgba)
+        im.thumbnail((MAX_PX, MAX_PX), Image.LANCZOS)
         im.save(dest, "JPEG", quality=85, comment=b"")  # Pillow writes no EXIF/XMP/ICC unless passed
 
 
@@ -63,7 +63,7 @@ def bib_license(key: str) -> str:
     sys.exit(f"{key}: not in the .bib")
 
 
-def load_entries() -> list[tuple[str, list[str]]]:
+def load_entries() -> tuple[list[str], list[tuple[str, list[str]]]]:
     """data/figures.yaml as (key, lines) blocks plus the header comment."""
     lines = FIGS.read_text(encoding="utf-8").splitlines() if FIGS.exists() else []
     blocks, header, cur = [], [], None
@@ -99,11 +99,13 @@ def main(argv: list[str]) -> int:
         print(f"{key}: figure removed")
         return 0
 
+    opt = lambda f: argv[argv.index(f) + 1] if f in argv[:-1] else None  # noqa: E731
+    if len(argv) < 2 or argv[1].startswith("--") or not opt("--caption-json"):
+        sys.exit(__doc__)
     lic = bib_license(key)
     if not lic.startswith("CC"):
         sys.exit(f"{key}: licence is {lic!r}, not Creative Commons — no figure")
     image = Path(argv[1])
-    opt = lambda f: argv[argv.index(f) + 1] if f in argv else None  # noqa: E731
     info = json.loads(Path(opt("--caption-json")).read_text(encoding="utf-8-sig"))
     caption = info["caption"].strip()
     label = opt("--label") or info.get("label")
@@ -122,7 +124,7 @@ def main(argv: list[str]) -> int:
                          f"  caption: {json.dumps(caption, ensure_ascii=False)}",
                          f"  source: {json.dumps(source, ensure_ascii=False)}"]))
     save_entries(header, blocks)
-    print(f"{key}: {label} → {dest.relative_to(ROOT)} ({dest.stat().st_size // 1024} KB)")
+    print(f"{key}: {label} -> {dest.relative_to(ROOT)} ({dest.stat().st_size // 1024} KB)")
     return 0
 
 

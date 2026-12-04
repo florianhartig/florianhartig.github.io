@@ -3,7 +3,7 @@
 title: "Model averaging in ecology: a review of Bayesian, information-theoretic, and tactical approaches for predictive inference"
 date: 2018-06-11
 year: "2018"
-weight: 83
+weight: 9955
 slug: "dormann2018model"
 featured: true
 authors:

@@ -58,7 +58,7 @@ Group profiles (the Theoretical Ecology Group, not Florian Hartig personally):
 {{ range hugo.Data.projects.projects -}}
 {{- $p := . -}}
 {{- $first := index (findRE `^.*?\.(?:\s+[A-Z]|$)` .summary 1) 0 | default .summary -}}
-{{- $first = replaceRE `\s+[A-Z]$` "" $first | strings.FirstUpper | markdownify | plainify | chomp }}
+{{- $first = replaceRE `\s+[A-Z]$` "" $first | strings.FirstUpper | markdownify | plainify | htmlUnescape | chomp -}}
 - [{{ .name }}]({{ printf "projects/%s/" (urlize .name) | absURL }}){{ with .start }} ({{ . }}{{ with $p.end }}–{{ . }}{{ end }}){{ end }}: {{ $first }}
 {{ end }}
 ## Publications

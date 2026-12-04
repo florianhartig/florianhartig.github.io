@@ -3,7 +3,7 @@
 title: "Towards a New Generation of Trait-Flexible Vegetation Models"
 date: 2019-12-24
 year: "2020"
-weight: 62
+weight: 9934
 slug: "berzaghi2020towards"
 authors:
   - "Fabio Berzaghi"

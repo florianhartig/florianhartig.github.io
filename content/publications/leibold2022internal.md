@@ -3,7 +3,7 @@
 title: "The internal structure of metacommunities"
 date: 2021-10-19
 year: "2022"
-weight: 41
+weight: 9913
 slug: "leibold2022internal"
 authors:
   - "Mathew A. Leibold"
@@ -16,6 +16,7 @@ authors:
   - "Lauren Shoemaker"
   - "Jonathan M. Chase"
 authors_display: "Mathew A. Leibold, F. Javiera Rudolph, F. Guillaume Blanchet, Luc De Meester, Dominique Gravel, Florian Hartig, Pedro Peres-Neto, Lauren Shoemaker, Jonathan M. Chase"
+cite_author: "Leibold, Mathew A. and Rudolph, F. Javiera and Blanchet, F. Guillaume and De Meester, Luc and Gravel, Dominique and Hartig, Florian and Peres-Neto, Pedro and Shoemaker, Lauren and Chase, Jonathan M."
 journal: "Oikos"
 volume: "2022"
 issue: "1"

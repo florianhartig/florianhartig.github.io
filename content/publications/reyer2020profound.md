@@ -3,7 +3,7 @@
 title: "The PROFOUND Database for evaluating vegetation models and simulating climate impacts on European forests"
 date: 2020-06-12
 year: "2020"
-weight: 59
+weight: 9931
 slug: "reyer2020profound"
 authors:
   - "Christopher P. O. Reyer"
@@ -64,6 +64,7 @@ authors:
   - "Martin Gutsch"
   - "Katja Frieler"
 authors_display: "Christopher P. O. Reyer, Ramiro Silveyra Gonzalez, Klara Dolos, Florian Hartig, Ylva Hauf, Matthias Noack, Petra Lasch-Born, Thomas Rötzer, Hans Pretzsch, Henning Meesenburg, Stefan Fleck, Markus Wagner, Andreas Bolte, Tanja G. M. Sanders, Pasi Kolari, Annikki Mäkelä, Timo Vesala, Ivan Mammarella, Jukka Pumpanen, Alessio Collalti, Carlo Trotta, Giorgio Matteucci, Ettore D'Andrea, Lenka Foltýnová, Jan Krejza, Andreas Ibrom, Kim Pilegaard, Denis Loustau, Jean-Marc Bonnefond, Paul Berbigier, Delphine Picart, Sébastien Lafont, Michael Dietze, David Cameron, Massimo Vieno, Hanqin Tian, Alicia Palacios-Orueta, Victor Cicuendez, Laura Recuero, Klaus Wiese, Matthias Büchner, Stefan Lange, Jan Volkholz, Hyungjun Kim, Joanna A. Horemans, Friedrich Bohn, Jörg Steinkamp, Alexander Chikalanov, Graham P. Weedon, Justin Sheffield, Flurin Babst, Iliusi Vega del Valle, Felicitas Suckow, Simon Martel, Mats Mahnken, Martin Gutsch, Katja Frieler"
+cite_author: "Reyer, Christopher P. O. and Silveyra Gonzalez, Ramiro and Dolos, Klara and Hartig, Florian and Hauf, Ylva and Noack, Matthias and Lasch-Born, Petra and Rötzer, Thomas and Pretzsch, Hans and Meesenburg, Henning and Fleck, Stefan and Wagner, Markus and Bolte, Andreas and Sanders, Tanja G. M. and Kolari, Pasi and Mäkelä, Annikki and Vesala, Timo and Mammarella, Ivan and Pumpanen, Jukka and Collalti, Alessio and Trotta, Carlo and Matteucci, Giorgio and D'Andrea, Ettore and Foltýnová, Lenka and Krejza, Jan and Ibrom, Andreas and Pilegaard, Kim and Loustau, Denis and Bonnefond, Jean-Marc and Berbigier, Paul and Picart, Delphine and Lafont, Sébastien and Dietze, Michael and Cameron, David and Vieno, Massimo and Tian, Hanqin and Palacios-Orueta, Alicia and Cicuendez, Victor and Recuero, Laura and Wiese, Klaus and Büchner, Matthias and Lange, Stefan and Volkholz, Jan and Kim, Hyungjun and Horemans, Joanna A. and Bohn, Friedrich and Steinkamp, Jörg and Chikalanov, Alexander and Weedon, Graham P. and Sheffield, Justin and Babst, Flurin and Vega del Valle, Iliusi and Suckow, Felicitas and Martel, Simon and Mahnken, Mats and Gutsch, Martin and Frieler, Katja"
 journal: "Earth System Science Data"
 volume: "12"
 issue: "2"

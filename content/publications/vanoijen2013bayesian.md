@@ -3,7 +3,7 @@
 title: "Bayesian calibration, comparison and averaging of six forest models, using data from Scots pine stands across Europe"
 date: 2012-11-28
 year: "2013"
-weight: 113
+weight: 9985
 slug: "vanoijen2013bayesian"
 authors:
   - "M. van Oijen"
@@ -22,6 +22,7 @@ authors:
   - "F. Minunno"
   - "W. Rammer"
 authors_display: "M. van Oijen, C. Reyer, F. J. Bohn, D. R. Cameron, G. Deckmyn, M. Flechsig, S. Härkönen, F. Hartig, A. Huth, A. Kiviste, P. Lasch, A. Mäkelä, T. Mette, F. Minunno, W. Rammer"
+cite_author: "van Oijen, M. and Reyer, C. and Bohn, F. J. and Cameron, D. R. and Deckmyn, G. and Flechsig, M. and Härkönen, S. and Hartig, F. and Huth, A. and Kiviste, A. and Lasch, P. and Mäkelä, A. and Mette, T. and Minunno, F. and Rammer, W."
 journal: "Forest Ecology and Management"
 volume: "289"
 pages: "255–268"
