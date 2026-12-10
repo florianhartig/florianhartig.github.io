@@ -4,7 +4,7 @@
 # ORCIDs are kept privately in .claude/maintenance/coauthors.json (not in the repo).
 # Values in JSON notation; hand edits must keep it.
 count: 715
-located: 684
+located: 697
 locations_as_of: "2026-11-19"
 merge: {"minnuno-f": "minunno-f", "efiom-e": "effiom-e", "schupp-g": "schupp-e", "lasch-p": "lasch-born-p", "strickland-w": "strickland-c"}
 people:
@@ -2394,6 +2394,13 @@ people:
     aliases: []
     n: 1
     papers: ["cuentasromero2026multi"]
+    institution: "Wildlife Initiative Italy"
+    city: "Verona"
+    country: "Italy"
+    lat: 45.4425
+    lon: 10.9857
+    x: 526.1
+    y: 83.1
   - id: "artola-j"
     name: "Jordi Artola"
     aliases: []
@@ -2471,6 +2478,13 @@ people:
     aliases: []
     n: 1
     papers: ["cuentasromero2026multi"]
+    institution: "Jasja Dekker Dierecologie"
+    city: "Arnhem"
+    country: "The Netherlands"
+    lat: 52.0057
+    lon: 5.8762
+    x: 513.2
+    y: 63.7
   - id: "devalez-j"
     name: "Jelle Devalez"
     aliases: []
@@ -2488,6 +2502,13 @@ people:
     aliases: []
     n: 1
     papers: ["cuentasromero2026multi"]
+    institution: "Institute of Animal Ecology and Nature Education"
+    city: "Gonterskirchen"
+    country: "Germany"
+    lat: 50.5156
+    lon: 9.0222
+    x: 520.6
+    y: 67.9
   - id: "drumm-j"
     name: "Jakob Drumm"
     aliases: []
@@ -2517,6 +2538,13 @@ people:
     aliases: []
     n: 1
     papers: ["cuentasromero2026multi"]
+    institution: "Silvestris e.U."
+    city: "Vienna"
+    country: "Austria"
+    lat: 48.2085
+    lon: 16.3721
+    x: 538.1
+    y: 74.7
   - id: "giralt-d"
     name: "David Giralt"
     aliases: []
@@ -2546,6 +2574,13 @@ people:
     aliases: []
     n: 1
     papers: ["cuentasromero2026multi"]
+    institution: "German Wildlife Foundation"
+    city: "Hamburg"
+    country: "Germany"
+    lat: 53.5507
+    lon: 9.993
+    x: 522.2
+    y: 59.3
   - id: "grabow-m"
     name: "Marius Grabow"
     aliases: []
@@ -2611,6 +2646,13 @@ people:
     aliases: []
     n: 1
     papers: ["cuentasromero2026multi"]
+    institution: "OEKO-LOG.COM Field Research"
+    city: "Parlow"
+    country: "Germany"
+    lat: 53.0251
+    lon: 13.7624
+    x: 530.7
+    y: 60.8
   - id: "hocevar-l"
     name: "Lan Hočevar"
     aliases: []
@@ -2652,6 +2694,13 @@ people:
     aliases: []
     n: 1
     papers: ["cuentasromero2026multi"]
+    institution: "Bionet Natuuronderzoek"
+    city: "Stein"
+    country: "The Netherlands"
+    lat: 50.9732
+    lon: 5.7607
+    x: 513.1
+    y: 66.6
   - id: "janzen-t"
     name: "Thijs Janzen"
     aliases: []
@@ -2693,6 +2742,13 @@ people:
     aliases: []
     n: 1
     papers: ["cuentasromero2026multi"]
+    institution: "Asociación de Naturalistas Palentinos"
+    city: "Fuentes de Nava"
+    country: "Spain"
+    lat: 42.0826
+    lon: -4.7826
+    x: 488.4
+    y: 93.6
   - id: "keller-a"
     name: "Alexander Keller"
     aliases: []
@@ -2710,6 +2766,13 @@ people:
     aliases: []
     n: 1
     papers: ["cuentasromero2026multi"]
+    institution: "Institute of Animal Ecology and Nature Education"
+    city: "Gonterskirchen"
+    country: "Germany"
+    lat: 50.5156
+    lon: 9.0222
+    x: 520.6
+    y: 67.9
   - id: "krofel-m"
     name: "Miha Krofel"
     aliases: []
@@ -2775,6 +2838,13 @@ people:
     aliases: []
     n: 1
     papers: ["cuentasromero2026multi"]
+    institution: "Stiftung KORA"
+    city: "Ittigen"
+    country: "Switzerland"
+    lat: 46.9791
+    lon: 7.4815
+    x: 517.6
+    y: 78.4
   - id: "maskova-t"
     name: "Tereza Mašková"
     aliases: []
@@ -3008,6 +3078,13 @@ people:
     aliases: []
     n: 1
     papers: ["cuentasromero2026multi"]
+    institution: "OEKO-LOG.COM Field Research"
+    city: "Parlow"
+    country: "Germany"
+    lat: 53.0251
+    lon: 13.7624
+    x: 530.7
+    y: 60.8
   - id: "signer-j"
     name: "Johannes Signer"
     aliases: []
@@ -3025,6 +3102,13 @@ people:
     aliases: []
     n: 1
     papers: ["cuentasromero2026multi"]
+    institution: "Institute of Animal Ecology and Nature Education"
+    city: "Gonterskirchen"
+    country: "Germany"
+    lat: 50.5156
+    lon: 9.0222
+    x: 520.6
+    y: 67.9
   - id: "streif-s"
     name: "Sabrina Streif"
     aliases: []
@@ -3054,6 +3138,13 @@ people:
     aliases: []
     n: 1
     papers: ["cuentasromero2026multi"]
+    institution: "Dokumentation-Forschung-Gutachten"
+    city: "Buchet"
+    country: "Germany"
+    lat: 50.2447
+    lon: 6.3171
+    x: 514.4
+    y: 68.7
   - id: "urra-f"
     name: "Fermín Urra"
     aliases: []

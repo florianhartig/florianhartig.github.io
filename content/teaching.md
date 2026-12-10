@@ -3,9 +3,9 @@ title: "Teaching & Outreach"
 description: "Courses taught by Florian Hartig at Regensburg (ecology, statistics, data science and machine learning), thesis opportunities, and outreach: blog, videos, podcast and media."
 ---
 
-Our teaching activities focus on ecological theory as well as statistics,
+My teaching focuses on ecological theory as well as statistics,
 data science, machine learning and simulation models in ecology and
-evolution. The following is a list of our courses and lectures (one is currently not
+evolution. The following is a list of my courses and lectures (one is currently not
 offered);
 [outreach](#outreach) (blog, videos, podcast and media) is at the end of the page.
 
@@ -13,7 +13,7 @@ offered);
 
 {{< courses >}}
 
-Dates for the courses taught in a given semester are in our
+Dates for the courses taught in a given semester are in my entry in the university's
 [course catalogue](https://spur.uni-regensburg.de/qisserver/a/cs.psv.frontend/person/view/266108). Course materials on GRIPS, the university's learning platform, require a University of Regensburg login.
 
 ## Open teaching materials
@@ -27,7 +27,7 @@ beyond the courses themselves:
 
 ## Internships and qualification theses
 
-Offered by our group — follow the links for details:
+Offered by my group — follow the links for details:
 
 - [BSc <span lang="de">Projektpraktikum / Forschungspraktikum</span>](https://www.uni-regensburg.de/biologie-vorklinische-medizin/forschen/arbeitsgruppen/ag-hartig/teaching/bsc-praktika)
 - [<span lang="de">BSc-Arbeit</span>](https://www.uni-regensburg.de/biologie-vorklinische-medizin/forschen/arbeitsgruppen/ag-hartig/teaching/bsc-abschlussarbeit)
