@@ -1,6 +1,6 @@
 ---
 title: "Impressum / Legal notice"
-description: "Impressum (legal notice) and privacy notice for florianhartig.github.io and the R package documentation sites under it."
+description: "Impressum (legal notice) and privacy notice for florianhartig.github.io and the documentation sites of the R packages I maintain."
 ---
 
 <div lang="de">
@@ -23,10 +23,11 @@ in der
 und im
 [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
-Dieser Hinweis gilt auch für die Dokumentationsseiten meiner R-Pakete unter
-florianhartig.github.io (z. B. BayesianTools, DHARMa). Diese Seiten binden Grafiken
-(Status-Badges) von Drittanbietern ein, etwa von img.shields.io, r-pkg.org,
-repostatus.org oder github.com. Beim Laden erhalten diese Anbieter technisch
+Dieser Hinweis gilt auch für die Dokumentationsseiten der R-Pakete, die ich
+betreue (BayesianTools, DHARMa, EcoPhyloSim, ProfoundData). Diese Seiten binden
+Grafiken (Status-Badges) oder Skripte von Drittanbietern ein, etwa von
+img.shields.io, r-pkg.org, repostatus.org, github.com oder
+cdnjs.cloudflare.com. Beim Laden erhalten diese Anbieter technisch
 bedingt Ihre IP-Adresse.
 
 Die Seite [Co-authors](/publications/coauthors/) nennt die Ko-Autorinnen und
@@ -46,7 +47,7 @@ und die dabei entstehenden Server-Logs ist Art. 6 Abs. 1 lit. f DSGVO; das
 berechtigte Interesse liegt in einer sicheren und zuverlässigen Bereitstellung
 der Website. Wie lange die Logdaten gespeichert werden, legt GitHub fest; eine
 konkrete Frist nennt GitHub nicht. Dasselbe gilt für die auf den
-Paketseiten eingebundenen Grafiken von Drittanbietern.
+Paketseiten eingebundenen Grafiken und Skripte von Drittanbietern.
 
 GitHub, Inc. hat ihren Sitz in den USA. Nach eigenen Angaben stützt GitHub
 Übermittlungen in der Regel auf die Standardvertragsklauseln der EU-Kommission
@@ -83,10 +84,10 @@ on data protection at GitHub Pages is given in the
 and in the
 [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
-This notice also applies to the documentation sites of my R packages under
-florianhartig.github.io (e.g. BayesianTools, DHARMa). These sites embed images (status badges) from third
-parties, for example from img.shields.io, r-pkg.org, repostatus.org or
-github.com. When these load, the providers receive your IP address for
+This notice also applies to the documentation sites of the R packages I
+maintain (BayesianTools, DHARMa, EcoPhyloSim, ProfoundData). These sites embed
+images (status badges) or scripts from third parties, for example from
+img.shields.io, r-pkg.org, repostatus.org, github.com or cdnjs.cloudflare.com. When these load, the providers receive your IP address for
 technical reasons.
 
 The [Co-authors](/publications/coauthors/) page lists the co-authors of my
@@ -105,7 +106,7 @@ named above. The legal basis for providing the website through GitHub Pages
 and for the server logs this involves is Art. 6(1)(f) GDPR; the legitimate
 interest is the secure and reliable provision of the website. How long the log
 data are kept is determined by GitHub; GitHub does not state a specific period. The same applies to the third-party
-images embedded on the package sites.
+images and scripts embedded on the package sites.
 
 GitHub, Inc. is based in the USA. According to GitHub, it generally relies on
 the European Commission's standard contractual clauses for transfers and is
