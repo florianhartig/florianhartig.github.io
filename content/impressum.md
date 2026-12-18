@@ -1,12 +1,12 @@
 ---
-title: "Impressum"
-description: "Impressum and privacy notice for florianhartig.github.io, per § 5 Digitale-Dienste-Gesetz (DDG)."
+title: "Impressum / Legal notice"
+description: "Impressum (legal notice) and privacy notice for florianhartig.github.io and the R package documentation sites under it."
 ---
 
 <div lang="de">
 
 
-Angaben gemäß § 5 DDG (Digitale-Dienste-Gesetz)
+Anbieter dieser Website:
 
 {{< impressum >}}
 
@@ -22,6 +22,12 @@ in der
 [GitHub-Pages-Dokumentation (Abschnitt „Data collection“)](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection)
 und im
 [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+
+Dieser Hinweis gilt auch für die Dokumentationsseiten meiner R-Pakete unter
+florianhartig.github.io (z. B. BayesianTools, DHARMa). Diese Seiten binden Grafiken
+(Status-Badges) von Drittanbietern ein, etwa von img.shields.io, r-pkg.org,
+repostatus.org oder github.com. Beim Laden erhalten diese Anbieter technisch
+bedingt Ihre IP-Adresse.
 
 Die Seite [Co-authors](/publications/coauthors/) nennt die Ko-Autorinnen und
 Ko-Autoren meiner Publikationen mit ihrer zuletzt bekannten Institution
@@ -39,7 +45,8 @@ Website. Rechtsgrundlage für die Bereitstellung der Website über GitHub Pages
 und die dabei entstehenden Server-Logs ist Art. 6 Abs. 1 lit. f DSGVO; das
 berechtigte Interesse liegt in einer sicheren und zuverlässigen Bereitstellung
 der Website. Wie lange die Logdaten gespeichert werden, legt GitHub fest; eine
-konkrete Frist nennt GitHub nicht.
+konkrete Frist nennt GitHub nicht. Dasselbe gilt für die auf den
+Paketseiten eingebundenen Grafiken von Drittanbietern.
 
 GitHub, Inc. hat ihren Sitz in den USA. Nach eigenen Angaben stützt GitHub
 Übermittlungen in der Regel auf die Standardvertragsklauseln der EU-Kommission
@@ -60,9 +67,12 @@ Situation ergeben, jederzeit widersprechen (Art. 21 Abs. 1 DSGVO).
 
 </div>
 
-## Privacy notice (English)
+## Legal notice and privacy notice (English)
 
 *Translation for convenience; the German text above is authoritative.*
+
+Provider of this website: Florian Hartig, at the postal address given above.
+To get in touch, please use the team page linked above.
 
 This website is hosted on GitHub Pages. According to GitHub, the IP address
 of every visit is logged and stored for security purposes (server logs),
@@ -72,6 +82,12 @@ on data protection at GitHub Pages is given in the
 [GitHub Pages documentation (section “Data collection”)](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection)
 and in the
 [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+
+This notice also applies to the documentation sites of my R packages under
+florianhartig.github.io (e.g. BayesianTools, DHARMa). These sites embed images (status badges) from third
+parties, for example from img.shields.io, r-pkg.org, repostatus.org or
+github.com. When these load, the providers receive your IP address for
+technical reasons.
 
 The [Co-authors](/publications/coauthors/) page lists the co-authors of my
 publications with their last known institution (institution, city and
@@ -88,7 +104,8 @@ The controller within the meaning of the GDPR is the operator of this website
 named above. The legal basis for providing the website through GitHub Pages
 and for the server logs this involves is Art. 6(1)(f) GDPR; the legitimate
 interest is the secure and reliable provision of the website. How long the log
-data are kept is determined by GitHub; GitHub does not state a specific period.
+data are kept is determined by GitHub; GitHub does not state a specific period. The same applies to the third-party
+images embedded on the package sites.
 
 GitHub, Inc. is based in the USA. According to GitHub, it generally relies on
 the European Commission's standard contractual clauses for transfers and is
