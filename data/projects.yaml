@@ -39,6 +39,7 @@ projects:
     summary: >-
       an iDiv/sDiv working group on advancing statistical inference for eDNA and other novel, high-throughput community data.
   - name: "BLIZ"
+    description: "A bayklif research network studying interactions between society, land use, ecosystem services and biodiversity in Bavaria through to 2100."
     themes: ["process-models", "model-data"]
     status: past
     start: 
@@ -60,6 +61,7 @@ projects:
     summary: >-
       an iDiv/sDiv working group synthesising explanations for the latitudinal diversity gradient through data-driven, mechanistic eco-evolutionary modelling; see [Pontarp et al. (2019)](/publications/pontarp2019latitudinal/).
   - name: "REFORCE"
+    description: "An EU ERA-NET project on the mechanisms underlying forest resilience to climate change and on evaluating regionally adapted management."
     themes: ["process-models"]
     status: past
     # years from public sources, to be confirmed by Florian: Mar 2017 to Feb 2020 per project flyer, https://archives.irstea.fr/www.reforce-project.eu/wp-content/uploads/2018/01/Flyer-Reforce-F.pdf
@@ -82,6 +84,7 @@ projects:
     summary: >-
       EU COST Action FP1304, which produced the PROFOUND database for benchmarking European forest models; Florian Hartig led working group 3 and was a Management Committee member for Germany; see [ProfoundData](/software/profounddata/) and [Reyer et al. (2020)](/publications/reyer2020profound/).
   - name: "FORMASAM"
+    description: "A European Forest Institute network developing forest-management scenarios for climate mitigation and adaptation across Europe."
     themes: ["process-models"]
     status: past
     # years from https://www.isimip.org/about/forest-management-scenarios-for-adaptation-and-mitigation/ ("runs from 2018 to 2020")

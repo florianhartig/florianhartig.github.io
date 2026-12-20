@@ -5,10 +5,15 @@
   {{- /* Meta description: the first sentence of the summary (the whole text was up to 700 characters). */ -}}
   {{- $first := index (findRE `^.*?\.(?:\s+[A-Z]|$)` .summary 1) 0 | default .summary }}
   {{- $first = replaceRE `\s+[A-Z]$` "" $first | replaceRE `\[([^\]]+)\]\([^)]*\)` "$1" | replaceRE `[*_]` "" | strings.FirstUpper }}
+  {{- /* An optional `description` in data/projects.yaml replaces this.
+         Search engines show about 155 characters: keep the part before a
+         ";" and, if still longer, cut at a word boundary. */ -}}
+  {{- $first = index (split $first ";") 0 | strings.TrimRight ". " | truncate 155 "…" }}
+  {{- if not (findRE `[.…]$` $first) }}{{ $first = print $first "." }}{{ end }}
   {{- $.AddPage (dict
       "path" (urlize .name)
       "title" .name
-      "description" $first
+      "description" (.description | default $first)
       "kind" "page"
       "content" (dict "mediaType" "text/markdown" "value" (strings.FirstUpper .summary))
       "params" (dict "project" .)

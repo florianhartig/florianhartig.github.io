@@ -1179,11 +1179,6 @@ button.career-stage:focus-visible { box-shadow: 0 0 0 2px var(--accent); }
 /* Placeholder text with enough contrast in both themes. */
 ::placeholder { color: var(--text-faint); opacity: 1; }
 
-/* Text that names the research ring on wide screens and the list on phones,
-   where the ring is replaced by expandable panels. */
-.only-narrow { display: none; }
-@media (max-width: 40rem) { .only-wide { display: none; } .only-narrow { display: inline; } }
-
 /* Keep keyboard focus and anchor targets clear of the sticky header (WCAG 2.4.11). */
 @media (min-width: 40.01rem) { html { scroll-padding-top: 4.5rem; } }
 /* Just above the phone layout the header can still wrap (91 px at 645 px

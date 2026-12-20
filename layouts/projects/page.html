@@ -24,9 +24,9 @@
       {{- end }}
       <ul class="project-links">
         {{- if $onGroup }}
-        <li><a href="{{ $p.url }}">Project page of the Theoretical Ecology group (University of Regensburg)</a></li>
+        <li><a href="{{ $p.url }}">Project page of the Theoretical Ecology Group (University of Regensburg)</a></li>
         {{- else }}
-        <li><a href="{{ printf "%s/forschung/projects-and-networks" $group }}">Projects and networks of the Theoretical Ecology group (University of Regensburg)</a></li>
+        <li><a href="{{ printf "%s/forschung/projects-and-networks" $group }}">Projects and networks of the Theoretical Ecology Group (University of Regensburg)</a></li>
         {{- with $p.url }}
         <li><a href="{{ . }}">Project website</a></li>
         {{- end }}

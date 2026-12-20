@@ -5,7 +5,7 @@
 # Values in JSON notation; hand edits must keep it.
 count: 715
 located: 697
-locations_as_of: "2026-11-19"
+locations_as_of: "2026-12-10"
 merge: {"minnuno-f": "minunno-f", "efiom-e": "effiom-e", "schupp-g": "schupp-e", "lasch-p": "lasch-born-p", "strickland-w": "strickland-c"}
 people:
   - id: "dormann-c"

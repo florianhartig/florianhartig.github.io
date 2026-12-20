@@ -1,6 +1,6 @@
 ---
 title: "Teaching & Outreach"
-description: "Courses taught by Florian Hartig at Regensburg (ecology, statistics, data science and machine learning), thesis opportunities, and outreach: blog, videos, podcast and media."
+description: "Florian Hartig's courses at Regensburg (ecology, statistics, data science, machine learning), thesis opportunities, and outreach: blog, videos, podcast."
 ---
 
 My teaching focuses on ecological theory as well as statistics,
@@ -43,7 +43,7 @@ I also coordinate the MSc programme **Ecology, Evolution & Conservation
 - **Blog:** [theoretical ecology](https://theoreticalecology.wordpress.com/) —
   notes from ecology, evolution and statistics, with guest posts.
 - **Videos:** my [YouTube channel](https://www.youtube.com/@prof.dr.florianhartig2357)
-  and that of the [Theoretical Ecology group](https://www.youtube.com/channel/UCHbAgGxkGjIN_WYcOkB5EvQ) (channel “Theoretical Ecology Lab”).
+  and that of the [Theoretical Ecology Group](https://www.youtube.com/channel/UCHbAgGxkGjIN_WYcOkB5EvQ) (channel “Theoretical Ecology Lab”).
 - **Podcast:** [Bayes in theoretical ecology](https://learnbayesstats.com/episode/54-bayes-in-theoretical-ecology-florian-hartig),
   episode 54 of *Learning Bayesian Statistics* with Alexandre Andorra (2022).
 - **In the media** (in German):
