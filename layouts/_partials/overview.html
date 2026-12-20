@@ -61,9 +61,3 @@
   {{- end }}
 
 </section>
-{{- with $s }}
-<p class="overview-note">
-  Citations and h-index per Google Scholar, as of {{ time.Format "2 January 2006" .as_of }};
-  downloads from the Posit (RStudio) CRAN mirror, through {{ time.Format "2 January 2006" $sw.through }}.
-</p>
-{{- end }}

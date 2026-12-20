@@ -24,7 +24,7 @@ groups:
           - name: "GRIPS"
             url: "https://elearning.uni-regensburg.de/course/view.php?id=491"
           - name: "lecture notes"
-            url: "https://www.dropbox.com/s/nefr3bteve5lym7/GrundlagenDerStatistik.pdf?dl=0"
+            url: "https://theoreticalecology.github.io/BScStatistikUndBioinformatik/"
       - type: "Praktikum"
         number: "54128"
         title: "Evolutionsbiologie und Molekulare Ökologie"
@@ -109,10 +109,10 @@ materials:
     url: "https://florianhartig.github.io/LearningBayes/"
     kind: book
   - name: "Grundlagen der Statistik"
-    url: "https://www.dropbox.com/s/nefr3bteve5lym7/GrundlagenDerStatistik.pdf?dl=0"
+    url: "https://theoreticalecology.github.io/BScStatistikUndBioinformatik/"
     kind: notes
     lang: de
-    note: "lecture notes for the BSc statistics course (PDF, German)"
+    note: "lecture notes for the BSc statistics course (online, German)"
   - name: "ResearchSkills"
     url: "https://github.com/florianhartig/ResearchSkills"
     kind: notes

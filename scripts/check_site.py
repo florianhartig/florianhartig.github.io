@@ -24,7 +24,7 @@ Usage:
       (.claude/maintenance/note-pipeline/README.md). Refused unless the full
       text (.claude/fulltexts/KEY.md), the dossier (dossiers/KEY.md), the core
       message (cores/KEY.md) and the reports reports/KEY/facts*.json and
-      reader*.json exist and the note passes the lint below (rules v4). There is no separate per-note approval:
+      reader*.json exist and the note passes the lint below (rules v5). There is no separate per-note approval:
       the procedure is the rule.
 
 Checks: licence present for every DOI; abstract recorded and unchanged since
@@ -58,7 +58,7 @@ STALE = re.compile(r"\b(today|to date|still being|so far|now widely|widely (?:ci
                    r"standard reference|most cited|highly cited|citations?)\b", re.I)
 PIPE = ROOT / ".claude" / "maintenance" / "note-pipeline"
 FULLTEXTS = ROOT / ".claude" / "fulltexts"
-RULES_VERSION = "v4"
+RULES_VERSION = "v5"
 
 
 def note_refs() -> dict:
@@ -116,7 +116,7 @@ def lint_note(key: str, f: dict, refs_db: dict) -> tuple[list[str], list[str]]:
     # Surnames may carry particles ("Van Kleunen", "de Vries"); the lookbehind stops a match starting mid-name.
     part = r"(?:(?:[Vv]an|[Vv]on|[Dd]e|[Dd]er|[Dd]en|[Dd]i|[Dd]u|[Ll]a|[Ll]e) )*[A-Z][\w'-]+"
     for m in re.finditer(rf"(?<![\w'-] )(?<![\w'-])({part}(?: et al\.| and {part})?) \(?((?:19|20)\d\d[a-z]?)\b", text):
-        if m.group(1) in {"In", "By", "Since", "From", "Until", "Before", "After", "During", "Around", "Between"}:
+        if m.group(1) in {"The", "In", "By", "Since", "From", "Until", "Before", "After", "During", "Around", "Between"}:
             continue
         if f"{m.group(1)} {m.group(2)}" not in labels:
             problems.append(f"{key}: citation \"{m.group(1)} {m.group(2)}\" has no matching reference")

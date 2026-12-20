@@ -26,9 +26,13 @@ I am a theoretical ecologist and ecological data scientist. I combine
 process-based simulation models, Bayesian statistics and machine learning to
 understand the **mechanisms behind biodiversity patterns**: how communities
 assemble, what drives diversity in macroecology and macroevolution, and how
-ecological systems behave. Several of the methods my group develops are
+ecological systems behave. Many of the methods my group develops are
 released as open-source R packages, such as
-[DHARMa](/software/dharma/) for residual diagnostics of regression models.
+[DHARMa](/software/dharma/) for residual diagnostics of regression models. My research centres on five themes:
+
+## Research interests {.visually-hidden}
+
+{{< research-wheel >}}
 
 At the University of Regensburg I head the
 [Theoretical Ecology Group](https://www.uni-regensburg.de/biologie-vorklinische-medizin/forschen/arbeitsgruppen/ag-hartig)
@@ -38,10 +42,4 @@ Leipzig and taught in Freiburg before coming to Regensburg.
 
 {{< career-tile >}}
 
-## Research interests {.visually-hidden}
-
 <p class="home-news">News from the group, such as new papers and new team members: <a href="https://www.uni-regensburg.de/biologie-vorklinische-medizin/forschen/arbeitsgruppen/ag-hartig/news" rel="noopener">group news page&nbsp;→</a></p>
-
-My research centres on five themes:
-
-{{< research-wheel >}}

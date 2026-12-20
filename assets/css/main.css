@@ -964,7 +964,6 @@ h1 .pub-badge { font-size: 0.8rem; vertical-align: 0.35em; }
 }
 .tile-spark .spark { height: 1.6rem; margin: 0; gap: 2px; }
 .tile-spark .spark-bar { width: 6px; }
-.overview-note { margin-top: 0.6rem; font-size: 0.8rem; color: var(--text-faint); }
 .overview-lead { grid-column: 1 / -1; margin: 0; }
 .tile-wide { grid-column: 1 / -1; }
 @media (min-width: 40.01rem) {

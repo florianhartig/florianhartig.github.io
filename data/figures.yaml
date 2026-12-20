@@ -53,6 +53,10 @@ dormann2020plant:
   label: "Fig. 1"
   caption: "Effect of light availability on the number of vascular plant species (per 400 m²) in the forest understorey."
   source: "https://link.springer.com/article/10.1186/s12898-020-00311-9"
+dormann2025predicting:
+  label: "Figure 1"
+  caption: "Predictive performance of three methods (ranger as implementation of randomForest, tapnet and XGboost) and two baseline models in temporal (left) and spatial (right) cross-validation."
+  source: "https://ecoevorxiv.org/repository/view/8767/"
 grimm2025using:
   label: "Figure 1"
   caption: "Output of replicated models that matched the output of four of the original models."
@@ -93,6 +97,18 @@ kaber2024inferring:
   label: "Figure 2"
   caption: "Mean posterior estimate, including the 80 % CI, of the species-specific parameters for the complex model (red) and the simple model (blue)."
   source: "https://gmd.copernicus.org/articles/17/2727/2024/"
+lajaaiti2023comparison:
+  label: "Figure 3"
+  caption: "Prediction error of deep learning methods and MLE for the CRBD (a-b) and the BiSSE (c-d) model."
+  source: "https://www.biorxiv.org/content/10.1101/2023.03.03.530992v1"
+leite2025dispersion:
+  label: "Figure 6"
+  caption: "Performance comparisons of the dispersion tests evaluated for each \"dimension\" for Poisson and binomial models."
+  source: "https://ecoevorxiv.org/repository/view/10807/"
+leroy2025graph:
+  label: "Figure 3"
+  caption: "Distribution of Absolute and Relative Errors for the CRBD Model."
+  source: "https://www.biorxiv.org/content/10.1101/2025.08.14.670341v1"
 lwin2025human:
   label: "Figure 3"
   caption: "The multigroup piecewise structural equation model of trophic association in Htamanthi wildlife sanctuary (Fisher’s C = 4.561, df = 2, p = 0.102, AIC = 98.561)."
