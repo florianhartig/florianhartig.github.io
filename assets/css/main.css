@@ -6,21 +6,21 @@
   /* Native controls (scrollbars, the search field's clear button) follow the
      scheme too. */
   color-scheme: light dark;
-  --bg: #fdfdfb;
-  --bg-soft: #f4f3ef;
+  --bg: #fcfcfd;
+  --bg-soft: #f1f4f8;
   --bg-card: #ffffff;
-  --text: #1c1c19;
-  --text-muted: #5d5c55;
-  --text-faint: #6b6a63;
-  --accent: #2f6b4f;
-  --accent-hover: #24543e;
+  --text: #1b1d21;
+  --text-muted: #565b63;
+  --text-faint: #646a72;
+  --accent: #1f4e79;
+  --accent-hover: #173b5c;
   /* Text drawn on top of an --accent fill. Flips in dark mode, where --accent
      becomes light and white text would fall to ~1.9:1 contrast. */
   --on-accent: #ffffff;
-  --border: #e2e0d8;
-  --map-land: #e9e7df;
-  --map-coast: #d3d0c5;
-  --border-strong: #95938b;
+  --border: #dde3ea;
+  --map-land: #e6e9ee;
+  --map-coast: #cdd3db;
+  --border-strong: #8f959d;
 
   --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
@@ -36,12 +36,12 @@
     --bg: #15171a;
     --bg-soft: #1c1f23;
     --bg-card: #1e2126;
-    --text: #e7e5df;
-    --text-muted: #a9a79f;
-    --text-faint: #8a8880;
-    --accent: #7ec39b;
-    --accent-hover: #9ad4b3;
-    --on-accent: #12241b;
+    --text: #e5e7eb;
+    --text-muted: #a5abb3;
+    --text-faint: #878d95;
+    --accent: #8db8e3;
+    --accent-hover: #abcbec;
+    --on-accent: #0f1f30;
     --border: #2c3036;
     --map-land: #2a2e34;
     --map-coast: #3a3f46;
