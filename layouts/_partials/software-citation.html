@@ -7,8 +7,9 @@
 {{- $s := hugo.Data.stats }}
 {{- $sw := index ($s.software | default dict) $slug }}
 {{- $own := 0 }}
-{{- with $sw }}{{ $own = .scholar | default 0 }}{{ end }}
-{{- with .Params.paper }}{{ with index ($s.papers | default dict) . }}{{ $own = sub $own (.scholar | default 0) }}{{ end }}{{ end }}
+{{- with $sw }}{{ $own = int (.scholar | default 0) }}{{ end }}
+{{- /* int: YAML counts can be unsigned, and 0 minus the paper's count must go negative (then 0), not wrap around. */}}
+{{- with .Params.paper }}{{ with index ($s.papers | default dict) . }}{{ $own = sub $own (int (.scholar | default 0)) }}{{ end }}{{ end }}
 {{- if lt $own 0 }}{{ $own = 0 }}{{ end }}
 {{- $search := delimit (slice $e.title (delimit $e.authors " ") ($e.contributor | default "") "software R package" $e.year (.Params.summary | default "")) " " }}
 <article class="citation citation-software" data-type="software" data-key="software-{{ $slug }}" data-cites="{{ $own }}" data-search="{{ $search }}">
