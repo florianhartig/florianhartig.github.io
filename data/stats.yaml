@@ -2,14 +2,14 @@
 # scripts/citation_stats.R from Google Scholar, OpenAlex and cranlogs in one
 # run, checked for consistency before writing — do not hand-edit. Figures for
 # the current year are partial.
-as_of: '2026-12-14'
+as_of: '2026-12-21'
 scholar:
   user: AdcDit0AAAAJ
   profile_url: https://scholar.google.de/citations?user=AdcDit0AAAAJ
 profile:
-  citations: 34920
+  citations: 35608
   h_index: 58
-  i10_index: 111
+  i10_index: 112
   years:
   - 2012
   - 2013
@@ -29,24 +29,24 @@ profile:
   cites:
   - 92
   - 137
-  - 218
+  - 219
   - 299
-  - 364
+  - 365
   - 472
-  - 631
-  - 984
-  - 1449
-  - 2241
-  - 2898
-  - 3349
-  - 4250
-  - 5740
-  - 11200
+  - 629
+  - 986
+  - 1453
+  - 2252
+  - 2917
+  - 3353
+  - 4258
+  - 5679
+  - 11811
 papers:
   roberts2017cross:
-    scholar: 6833
+    scholar: 7271
     scholar_id: VjBpw8Hezy4C
-    openalex: 6302
+    openalex: 6934
     openalex_id: W2560136348
     years:
     - 2017
@@ -72,9 +72,9 @@ papers:
     - 2158
     history_as_of: '2026-10-19'
   peer2014eu:
-    scholar: 935
+    scholar: 939
     scholar_id: Nnq8S6OXqDYC
-    openalex: 832
+    openalex: 841
     openalex_id: W1999205818
     years:
     - 2014
@@ -106,9 +106,9 @@ papers:
     - 49
     history_as_of: '2026-10-19'
   dormann2012correlation:
-    scholar: 932
+    scholar: 936
     scholar_id: 9yKSN-GCB0IC
-    openalex: 884
+    openalex: 895
     openalex_id: W1960914988
     years:
     - 2012
@@ -144,9 +144,9 @@ papers:
     - 75
     history_as_of: '2026-10-19'
   pichler2023machine:
-    scholar: 680
+    scholar: 683
     scholar_id: puFLaqDw8dcC
-    openalex: 693
+    openalex: 713
     openalex_id: W4320733708
     years:
     - 2022
@@ -162,9 +162,9 @@ papers:
     - 229
     history_as_of: '2026-10-22'
   fassnacht2014importance:
-    scholar: 551
+    scholar: 552
     scholar_id: zdX0sdgBH_kC
-    openalex: 502
+    openalex: 507
     openalex_id: W2020520344
     years:
     - 2014
@@ -196,9 +196,9 @@ papers:
     - 52
     history_as_of: '2026-10-19'
   dormann2018model:
-    scholar: 505
+    scholar: 507
     scholar_id: pxXbYLTb8EgC
-    openalex: 469
+    openalex: 475
     openalex_id: W2808363984
     years:
     - 2018
@@ -224,7 +224,7 @@ papers:
   hartig2011statistical:
     scholar: 502
     scholar_id: u-x6o8ySG0sC
-    openalex: 445
+    openalex: 450
     openalex_id: W2136133754
     years:
     - 2011
@@ -262,9 +262,9 @@ papers:
     - 27
     history_as_of: '2026-10-19'
   moran2016intraspecific:
-    scholar: 441
+    scholar: 440
     scholar_id: iKswqCX-FLkC
-    openalex: 412
+    openalex: 418
     openalex_id: W2171922452
     years:
     - 2015
@@ -296,7 +296,7 @@ papers:
   schurr2012how:
     scholar: 388
     scholar_id: d1gkVwhDpl0C
-    openalex: 349
+    openalex: 352
     openalex_id: W1670013296
     years:
     - 2011
@@ -334,9 +334,9 @@ papers:
     - 12
     history_as_of: '2026-10-19'
   dormann2018biotic:
-    scholar: 369
+    scholar: 370
     scholar_id: 1wZ_wKGpLuwC
-    openalex: 365
+    openalex: 371
     openalex_id: W2884378407
     years:
     - 2018
@@ -362,7 +362,7 @@ papers:
   pontarp2019latitudinal:
     scholar: 295
     scholar_id: oH8HCDhqVGsC
-    openalex: 275
+    openalex: 277
     openalex_id: W2906409355
     years:
     - 2019
@@ -383,32 +383,10 @@ papers:
     - 38
     - 30
     history_as_of: '2026-10-19'
-  dormann2020plant:
-    scholar: 265
-    scholar_id: ZqLB7dQ1iF4C
-    openalex: 230
-    openalex_id: W3045536146
-    years:
-    - 2020
-    - 2021
-    - 2022
-    - 2023
-    - 2024
-    - 2025
-    - 2026
-    cites:
-    - 1
-    - 16
-    - 20
-    - 31
-    - 61
-    - 59
-    - 60
-    history_as_of: '2026-10-22'
   ryo2021explainable:
-    scholar: 264
+    scholar: 267
     scholar_id: JqN3CTdJtl0C
-    openalex: 248
+    openalex: 253
     openalex_id: W3105821597
     years:
     - 2020
@@ -427,10 +405,32 @@ papers:
     - 51
     - 67
     history_as_of: '2026-10-22'
+  dormann2020plant:
+    scholar: 265
+    scholar_id: ZqLB7dQ1iF4C
+    openalex: 233
+    openalex_id: W3045536146
+    years:
+    - 2020
+    - 2021
+    - 2022
+    - 2023
+    - 2024
+    - 2025
+    - 2026
+    cites:
+    - 1
+    - 16
+    - 20
+    - 31
+    - 61
+    - 59
+    - 60
+    history_as_of: '2026-10-22'
   hartig2012connecting:
-    scholar: 237
+    scholar: 239
     scholar_id: qjMakFHDy7sC
-    openalex: 224
+    openalex: 226
     openalex_id: W1930140904
     years:
     - 2012
@@ -466,9 +466,9 @@ papers:
     - 11
     history_as_of: '2026-10-19'
   pichler2020machine:
-    scholar: 230
+    scholar: 231
     scholar_id: KqW5X_olkfQC
-    openalex: 213
+    openalex: 216
     openalex_id: W2970584612
     years:
     - 2020
@@ -488,9 +488,9 @@ papers:
     - 33
     history_as_of: '2026-10-22'
   maliet2019model:
-    scholar: 225
+    scholar: 226
     scholar_id: 5F1dSjz1ScoC
-    openalex: 210
+    openalex: 212
     openalex_id: W2947175105
     years:
     - 2019
@@ -512,9 +512,9 @@ papers:
     - 39
     history_as_of: '2026-10-22'
   cabral2017mechanistic:
-    scholar: 215
+    scholar: 216
     scholar_id: rpSJNIKeXWsC
-    openalex: 200
+    openalex: 206
     openalex_id: W2555115569
     years:
     - 2017
@@ -570,7 +570,7 @@ papers:
   sohn2016drought:
     scholar: 184
     scholar_id: u_mOZUIutIEC
-    openalex: 164
+    openalex: 169
     openalex_id: W2346751391
     years:
     - 2016
@@ -600,7 +600,7 @@ papers:
   bugmann2019tree:
     scholar: 177
     scholar_id: g30IDTdgJMgC
-    openalex: 199
+    openalex: 200
     openalex_id: W2917072448
     years:
     - 2019
@@ -621,30 +621,8 @@ papers:
     - 26
     - 24
     history_as_of: '2026-10-20'
-  pichler2021new:
-    scholar: 148
-    scholar_id: bkKuixW_xMkC
-    openalex: 146
-    openalex_id: W3183965237
-    years:
-    - 2020
-    - 2021
-    - 2022
-    - 2023
-    - 2024
-    - 2025
-    - 2026
-    cites:
-    - 1
-    - 11
-    - 13
-    - 11
-    - 36
-    - 32
-    - 33
-    history_as_of: '2026-10-20'
   delpierre2019chilling:
-    scholar: 148
+    scholar: 149
     scholar_id: YGhAHpnIhDoC
     openalex: 140
     openalex_id: W2904396542
@@ -667,10 +645,32 @@ papers:
     - 21
     - 25
     history_as_of: '2026-10-20'
+  pichler2021new:
+    scholar: 148
+    scholar_id: bkKuixW_xMkC
+    openalex: 150
+    openalex_id: W3183965237
+    years:
+    - 2020
+    - 2021
+    - 2022
+    - 2023
+    - 2024
+    - 2025
+    - 2026
+    cites:
+    - 1
+    - 11
+    - 13
+    - 11
+    - 36
+    - 32
+    - 33
+    history_as_of: '2026-10-20'
   hagen2021gen3sis:
-    scholar: 133
+    scholar: 134
     scholar_id: aNch6Af-aFkC
-    openalex: 110
+    openalex: 111
     openalex_id: W3182635651
     years:
     - 2021
@@ -688,7 +688,7 @@ papers:
     - 15
     history_as_of: '2026-10-20'
   vanoijen2013bayesian:
-    scholar: 133
+    scholar: 134
     scholar_id: UebtZRa9Y70C
     openalex: 115
     openalex_id: W2028162143
@@ -752,7 +752,7 @@ papers:
   rosbakh2021siberian:
     scholar: 126
     scholar_id: R6EwkKsDylYC
-    openalex: 95
+    openalex: 96
     openalex_id: W3172211496
     years:
     - 2021
@@ -770,9 +770,9 @@ papers:
     - 18
     history_as_of: '2026-10-22'
   leibold2022internal:
-    scholar: 122
+    scholar: 124
     scholar_id: 8JTMrWI6FdcC
-    openalex: 118
+    openalex: 122
     openalex_id: W3205431618
     years:
     - 2021
@@ -824,7 +824,7 @@ papers:
   trotsiuk2020assessing:
     scholar: 119
     scholar_id: dMpQl7XwOw4C
-    openalex: 128
+    openalex: 129
     openalex_id: W3002252943
     years:
     - 2020
@@ -846,7 +846,7 @@ papers:
   hartig2024novel:
     scholar: 118
     scholar_id: yaBp1wUtcLsC
-    openalex: 117
+    openalex: 120
     openalex_id: W4388484568
     years:
     - 2024
@@ -860,7 +860,7 @@ papers:
   berzaghi2020towards:
     scholar: 115
     scholar_id: RgznTc0nqo4C
-    openalex: 132
+    openalex: 133
     openalex_id: W2998097417
     years:
     - 2019
@@ -884,7 +884,7 @@ papers:
   singer2016community:
     scholar: 113
     scholar_id: vD2iS2Kej30C
-    openalex: 116
+    openalex: 117
     openalex_id: W2199677616
     years:
     - 2016
@@ -976,7 +976,7 @@ papers:
   johst2011biodiversity:
     scholar: 99
     scholar_id: Tyk-4Ss8FVUC
-    openalex: 96
+    openalex: 97
     openalex_id: W1674916454
     years:
     - 2012
@@ -1011,10 +1011,30 @@ papers:
     - 6
     - 4
     history_as_of: '2026-10-20'
+  morlon2022studying:
+    scholar: 97
+    scholar_id: oE_QS-WwsdAC
+    openalex: 96
+    openalex_id: W4214753734
+    years:
+    - 2021
+    - 2022
+    - 2023
+    - 2024
+    - 2025
+    - 2026
+    cites:
+    - 1
+    - 10
+    - 18
+    - 15
+    - 27
+    - 20
+    history_as_of: '2026-10-23'
   latifi2015assessing:
     scholar: 97
     scholar_id: oAywNP-vUhwC
-    openalex: 84
+    openalex: 86
     openalex_id: W2299266285
     years:
     - 2016
@@ -1041,26 +1061,6 @@ papers:
     - 3
     - 5
     history_as_of: '2026-10-20'
-  morlon2022studying:
-    scholar: 94
-    scholar_id: oE_QS-WwsdAC
-    openalex: 93
-    openalex_id: W4214753734
-    years:
-    - 2021
-    - 2022
-    - 2023
-    - 2024
-    - 2025
-    - 2026
-    cites:
-    - 1
-    - 10
-    - 18
-    - 15
-    - 27
-    - 20
-    history_as_of: '2026-10-23'
   hulsmann2024latitudinal:
     scholar: 90
     scholar_id: xm1hsP5ya-EC
@@ -1076,7 +1076,7 @@ papers:
     - 32
     history_as_of: '2026-10-23'
   mahnken2022accuracy:
-    scholar: 83
+    scholar: 84
     scholar_id: HoDPlbN_d1QC
     openalex: 83
     openalex_id: W4295180709
@@ -1138,7 +1138,7 @@ papers:
   teeffelen2014ecological:
     scholar: 80
     scholar_id: NZNkWSpQBv0C
-    openalex: 91
+    openalex: 92
     openalex_id: W1982798453
     years:
     - 2014
@@ -1196,7 +1196,7 @@ papers:
   barraquand2021inferring:
     scholar: 77
     scholar_id: nroGzMJTTpEC
-    openalex: 72
+    openalex: 73
     openalex_id: W2972201545
     years:
     - 2020
@@ -1240,7 +1240,7 @@ papers:
     - 5
     history_as_of: '2026-10-23'
   beckman2020advancing:
-    scholar: 74
+    scholar: 75
     scholar_id: 9tXw7Op4-u0C
     openalex: 76
     openalex_id: W2968066977
@@ -1326,7 +1326,7 @@ papers:
   chanthorn2019defaunation:
     scholar: 62
     scholar_id: oFn-K-OQSCAC
-    openalex: 60
+    openalex: 62
     openalex_id: W2961380020
     years:
     - 2019
@@ -1348,9 +1348,9 @@ papers:
     - 6
     history_as_of: '2026-10-29'
   trotsiuk2020r3pg:
-    scholar: 60
+    scholar: 61
     scholar_id: bbjcffOLshcC
-    openalex: 52
+    openalex: 53
     openalex_id: W3082770116
     years:
     - 2021
@@ -1370,7 +1370,7 @@ papers:
   aslan2019employing:
     scholar: 58
     scholar_id: uPCvBZYD9qUC
-    openalex: 48
+    openalex: 50
     openalex_id: W2911871874
     years:
     - 2019
@@ -1394,7 +1394,7 @@ papers:
   augustynczik2017productivity:
     scholar: 58
     scholar_id: IyxfXMz2bNAC
-    openalex: 69
+    openalex: 70
     openalex_id: W2738045003
     years:
     - 2018
@@ -1417,30 +1417,10 @@ papers:
     - 7
     - 6
     history_as_of: '2026-10-21'
-  chalmandrier2021linking:
-    scholar: 56
-    scholar_id: v6PuF9mNY3oC
-    openalex: 72
-    openalex_id: W3160206953
-    years:
-    - 2021
-    - 2022
-    - 2023
-    - 2024
-    - 2025
-    - 2026
-    cites:
-    - 1
-    - 11
-    - 9
-    - 10
-    - 14
-    - 8
-    history_as_of: '2026-10-29'
   czaczkes2019multi:
-    scholar: 56
+    scholar: 57
     scholar_id: 3_f9JqYsqVQC
-    openalex: 44
+    openalex: 46
     openalex_id: W2969230145
     years:
     - 2019
@@ -1460,6 +1440,26 @@ papers:
     - 7
     - 5
     - 4
+    history_as_of: '2026-10-29'
+  chalmandrier2021linking:
+    scholar: 56
+    scholar_id: v6PuF9mNY3oC
+    openalex: 74
+    openalex_id: W3160206953
+    years:
+    - 2021
+    - 2022
+    - 2023
+    - 2024
+    - 2025
+    - 2026
+    cites:
+    - 1
+    - 11
+    - 9
+    - 10
+    - 14
+    - 8
     history_as_of: '2026-10-29'
   johnson2019rapid:
     scholar: 56
@@ -1488,7 +1488,7 @@ papers:
   drechsler2011conserving:
     scholar: 56
     scholar_id: W7OEmFMy1HYC
-    openalex: 66
+    openalex: 67
     openalex_id: W2018006071
     years:
     - 2011
@@ -1596,7 +1596,7 @@ papers:
   fasiolo2018extended:
     scholar: 51
     scholar_id: XtJa11BXPS4C
-    openalex: 46
+    openalex: 48
     openalex_id: W2227981903
     years:
     - 2017
@@ -1621,12 +1621,13 @@ papers:
     - 5
     - 3
     history_as_of: '2026-10-21'
-  oberpriller2021towards:
-    scholar: 49
-    scholar_id: 09LM3QYkMKUC
-    openalex: 52
-    openalex_id: W3142679295
+  mair2020mdd:
+    scholar: 50
+    scholar_id: SgM-ki2adj0C
+    openalex: 48
+    openalex_id: W3048833663
     years:
+    - 2020
     - 2021
     - 2022
     - 2023
@@ -1634,12 +1635,13 @@ papers:
     - 2025
     - 2026
     cites:
-    - 4
-    - 11
-    - 8
-    - 8
-    - 10
-    - 7
+    - 1
+    - 5
+    - 9
+    - 5
+    - 5
+    - 5
+    - 15
     history_as_of: '2026-10-17'
   speich2021sequential:
     scholar: 49
@@ -1661,13 +1663,12 @@ papers:
     - 14
     - 14
     history_as_of: '2026-10-17'
-  mair2020mdd:
-    scholar: 49
-    scholar_id: SgM-ki2adj0C
-    openalex: 47
-    openalex_id: W3048833663
+  oberpriller2021towards:
+    scholar: 48
+    scholar_id: 09LM3QYkMKUC
+    openalex: 53
+    openalex_id: W3142679295
     years:
-    - 2020
     - 2021
     - 2022
     - 2023
@@ -1675,13 +1676,12 @@ papers:
     - 2025
     - 2026
     cites:
-    - 1
-    - 5
-    - 9
-    - 5
-    - 5
-    - 5
-    - 15
+    - 4
+    - 11
+    - 8
+    - 8
+    - 10
+    - 7
     history_as_of: '2026-10-17'
   hauenstein2019calibrating:
     scholar: 48
@@ -1778,9 +1778,9 @@ papers:
     - 2
     history_as_of: '2026-10-21'
   henrich2020influence:
-    scholar: 41
+    scholar: 42
     scholar_id: 6pF0wJmtdfAC
-    openalex: 36
+    openalex: 37
     openalex_id: W3007416977
     years:
     - 2019
@@ -1827,6 +1827,18 @@ papers:
     - 4
     - 3
     history_as_of: '2026-10-21'
+  grimm2025using:
+    scholar: 37
+    scholar_id: h-xndbdg2koC
+    openalex: 30
+    openalex_id: W4405100247
+    years:
+    - 2025
+    - 2026
+    cites:
+    - 12
+    - 20
+    history_as_of: '2026-10-17'
   brieger2017roe:
     scholar: 37
     scholar_id: KqnX2w3egDsC
@@ -1855,18 +1867,6 @@ papers:
     - 5
     - 1
     history_as_of: '2026-10-21'
-  grimm2025using:
-    scholar: 36
-    scholar_id: h-xndbdg2koC
-    openalex: 28
-    openalex_id: W4405100247
-    years:
-    - 2025
-    - 2026
-    cites:
-    - 12
-    - 20
-    history_as_of: '2026-10-17'
   cameron2022issues:
     scholar: 35
     scholar_id: RdUpO4xyVKMC
@@ -2042,7 +2042,7 @@ papers:
   oberpriller2022climate:
     scholar: 26
     scholar_id: 5p9vMBpPSXYC
-    openalex: 27
+    openalex: 29
     openalex_id: W4293567685
     years:
     - 2022
@@ -2175,7 +2175,7 @@ papers:
   malchow2023demography:
     scholar: 22
     scholar_id: nj26e0utjpAC
-    openalex: 21
+    openalex: 22
     openalex_id: W4378619993
     years:
     - 2022
@@ -2208,6 +2208,18 @@ papers:
     - 5
     - 5
     history_as_of: '2026-10-17'
+  wiegrebe2024analyzing:
+    scholar: 20
+    scholar_id: tfDI-GPdlUQC
+    openalex: 19
+    openalex_id: W4404558371
+    years:
+    - 2025
+    - 2026
+    cites:
+    - 6
+    - 10
+    history_as_of: '2026-10-17'
   panassiti2015bayesian:
     scholar: 20
     scholar_id: v_xunPV0uK0C
@@ -2236,22 +2248,10 @@ papers:
     - 1
     - 1
     history_as_of: '2026-10-21'
-  wiegrebe2024analyzing:
-    scholar: 19
-    scholar_id: tfDI-GPdlUQC
-    openalex: 18
-    openalex_id: W4404558371
-    years:
-    - 2025
-    - 2026
-    cites:
-    - 6
-    - 10
-    history_as_of: '2026-10-17'
   bagnara2019r:
     scholar: 19
     scholar_id: jRIwE-1ttnoC
-    openalex: 20
+    openalex: 22
     openalex_id: W2895108681
     years:
     - 2019
@@ -2287,7 +2287,7 @@ papers:
   schymanski2013process:
     scholar: 18
     scholar_id: 0EnyYjriUFMC
-    openalex: 15
+    openalex: 16
     openalex_id: W2079525999
     years:
     - 2013
@@ -2455,7 +2455,7 @@ papers:
   malchow2026calibration:
     scholar: 10
     scholar_id: OqYjx1B7R3oC
-    openalex: 19
+    openalex: 21
     openalex_id: W7155698550
     years:
     - 2026
@@ -2465,7 +2465,7 @@ papers:
   amesoder2024cito:
     scholar: 10
     scholar_id: J-ba04ztB30C
-    openalex: 16
+    openalex: 17
     openalex_id: W4396677700
     years:
     - 2024
@@ -2479,7 +2479,7 @@ papers:
   kaber2024inferring:
     scholar: 10
     scholar_id: ZpgFv6i7Z4gC
-    openalex: 10
+    openalex: 11
     openalex_id: W4394751584
     years:
     - 2025
@@ -2535,7 +2535,7 @@ papers:
   johst2012offsetting:
     scholar: 6
     scholar_id: ufrVoPGSRksC
-    openalex: 1
+    openalex: 2
     openalex_id: W11868421
     years:
     - 2012
@@ -2569,7 +2569,7 @@ papers:
   lwin2025human:
     scholar: 5
     scholar_id: Sf6vrWCRp3YC
-    openalex: 4
+    openalex: 5
     openalex_id: W4412419751
     years:
     - 2025
@@ -2793,14 +2793,14 @@ software:
       year: 2018
       venue: Biogeosciences
       doi: 10.5194/bg-15-5801-2018
-      cited_by: 192
+      cited_by: 196
     - title: Warming may extend tree growing seasons and compensate for reduced carbon
         uptake during dry periods
       authors: Charlotte Grossiord et al.
       year: 2022
       venue: Journal of Ecology
       doi: 10.1111/1365-2745.13892
-      cited_by: 80
+      cited_by: 82
     - title: Bayesian calibration of a carbon balance model PREBAS using data from
         permanent growth experiments and national forest inventory
       authors: Francesco Minunno et al.
@@ -2822,7 +2822,7 @@ software:
       doi: 10.1016/j.agrformet.2020.108023
       cited_by: 69
     downloads:
-      total: 117713
+      total: 118252
       years:
       - 2017
       - 2018
@@ -2844,8 +2844,8 @@ software:
       - 8195
       - 9383
       - 23087
-      - 17221
-      through: '2026-12-12'
+      - 17760
+      through: '2026-12-19'
     scholar_history:
       years:
       - 2018
@@ -2877,20 +2877,20 @@ software:
       authors: Christian Amesöder, Maximilian Pichler
       doi: 10.32614/CRAN.package.cito
     top_citing:
-    - title: 'Artificial Intelligence for Climate Change Biology: From Data Collection
-        to Predictions'
-      authors: Ofir Levy & Shimon Shahar
-      year: 2024
-      venue: Integrative and Comparative Biology
-      doi: 10.1093/icb/icae127
-      cited_by: 22
     - title: Inferring the extinction risk of marine fish to inform global conservation
         priorities
       authors: Nicolas Loiseau et al.
       year: 2024
       venue: PLoS Biology
       doi: 10.1371/journal.pbio.3002773
-      cited_by: 21
+      cited_by: 23
+    - title: 'Artificial Intelligence for Climate Change Biology: From Data Collection
+        to Predictions'
+      authors: Ofir Levy & Shimon Shahar
+      year: 2024
+      venue: Integrative and Comparative Biology
+      doi: 10.1093/icb/icae127
+      cited_by: 23
     - title: Prediction of the volume of shallow landslides due to rainfall using
         data-driven models
       authors: Jérémie Tuganishuri et al.
@@ -2911,7 +2911,7 @@ software:
       doi: 10.56536/jicet.v5i1.212
       cited_by: 2
     downloads:
-      total: 46888
+      total: 47500
       years:
       - 2022
       - 2023
@@ -2923,8 +2923,8 @@ software:
       - 3910
       - 4074
       - 4611
-      - 33107
-      through: '2026-12-12'
+      - 33719
+      through: '2026-12-19'
     scholar_history:
       years:
       - 2024
@@ -2935,10 +2935,14 @@ software:
       - 2
       - 4
       as_of: '2026-10-21'
+  citomove:
+    scholar: 1
+    scholar_entries: 1
+    scholar_cites_url: https://scholar.google.com/scholar?cites=4555807098829790057
   dharma:
-    scholar: 15465
+    scholar: 15627
     scholar_entries: 9
-    scholar_cites_url: https://scholar.google.com/scholar?cites=8215736615087129185,14848163357545660895,12959044664978358039,15452276934462432902,4569553696270332711,9086523624036610483,11290900028529183341,285970941187753064,10658861746690851390,18143674280824572744,10719509620722236951,7850767428029134253,16161486347014654432,13499330822724612273,2211680867744965602,10460263425021759778,13426927147401312656,2662040477883961354,11764306295592764547,16906287194141666434,16984049869852319568,2748019739190455341,8264605584777647235,9103761439173581417,10091832547678073819,3590944651039557964,6574101760933924056,17112359824642585772,7059561218184812983,13757737811005542974,5264352846308168105,330076552988395435,5076913709302688553,11897513368536680115,795418685397406077,429269760298301904
+    scholar_cites_url: https://scholar.google.com/scholar?cites=8215736615087129185,14848163357545660895,12959044664978358039,15452276934462432902,4569553696270332711,9086523624036610483,11290900028529183341,285970941187753064,18143674280824572744,10658861746690851390,10719509620722236951,7850767428029134253,16161486347014654432,13499330822724612273,2211680867744965602,10460263425021759778,13426927147401312656,2662040477883961354,11764306295592764547,16906287194141666434,16984049869852319568,2748019739190455341,8264605584777647235,9103761439173581417,10091832547678073819,3590944651039557964,6574101760933924056,17112359824642585772,7059561218184812983,13757737811005542974,5264352846308168105,330076552988395435,5076913709302688553,11897513368536680115,795418685397406077,429269760298301904
     cran_ref:
       title: 'DHARMa: Residual Diagnostics for Hierarchical (Multi-Level / Mixed)
         Regression Models'
@@ -2951,36 +2955,36 @@ software:
       year: 2019
       venue: Ecology Letters
       doi: 10.1111/ele.13344
-      cited_by: 510
+      cited_by: 519
     - title: Ecological memory modifies the cumulative impact of recurrent climate
         extremes
       authors: Terry P. Hughes et al.
       year: 2018
       venue: Nature Climate Change
       doi: 10.1038/s41558-018-0351-2
-      cited_by: 486
+      cited_by: 494
     - title: 'sdmTMB: An R Package for Fast, Flexible, and User-Friendly Generalized
         Linear Mixed Effects Models with Spatial and Spatiotemporal Random Fields'
       authors: Sean C. Anderson et al.
       year: 2025
       venue: Journal of Statistical Software
       doi: 10.18637/jss.v115.i02
-      cited_by: 285
+      cited_by: 299
     - title: Measuring biodiversity from DNA in the air
       authors: Elizabeth L. Clare et al.
       year: 2022
       venue: Current Biology
       doi: 10.1016/j.cub.2021.11.064
-      cited_by: 232
-    - title: Shape, size, and polymer dependent effects of microplastics on Daphnia
-        magna
-      authors: Michael Schwarzer et al.
-      year: 2021
-      venue: Journal of Hazardous Materials
-      doi: 10.1016/j.jhazmat.2021.128136
-      cited_by: 210
+      cited_by: 236
+    - title: 'Assumption-checking rather than (just) testing: The importance of visualization
+        and effect size in statistical diagnostics'
+      authors: Itamar Shatz
+      year: 2023
+      venue: Behavior Research Methods
+      doi: 10.3758/s13428-023-02072-x
+      cited_by: 216
     downloads:
-      total: 1108487
+      total: 1115785
       years:
       - 2016
       - 2017
@@ -3004,8 +3008,8 @@ software:
       - 82390
       - 121736
       - 295746
-      - 319708
-      through: '2026-12-12'
+      - 327006
+      through: '2026-12-19'
     scholar_history:
       years:
       - 2018
@@ -3029,7 +3033,7 @@ software:
       - 3967
       as_of: '2026-10-19'
   gen3sis:
-    scholar: 133
+    scholar: 134
     scholar_entries: 1
     scholar_cites_url: https://scholar.google.com/scholar?cites=6839008587235619391,6962424506333646879
     cran_ref:
@@ -3050,30 +3054,30 @@ software:
       year: 2022
       venue: Ecology Letters
       doi: 10.1111/ele.14089
-      cited_by: 133
+      cited_by: 134
     - title: 'Geodiversity: a significant, multi-faceted and evolving, geoscientific
         paradigm rather than a redundant term'
       authors: Murray Gray
       year: 2021
-      venue: Proceedings of the Geologists Association
+      venue: Proceedings of the Geologists' Association
       doi: 10.1016/j.pgeola.2021.09.001
-      cited_by: 114
+      cited_by: 115
     - title: Resolution in species distribution models shapes spatial patterns of
         plant multifaceted diversity
       authors: Yohann Chauvier et al.
       year: 2022
       venue: Ecography
       doi: 10.1111/ecog.05973
-      cited_by: 103
+      cited_by: 105
     - title: Process-explicit models reveal the structure and dynamics of biodiversity
         patterns
       authors: Julia Pilowsky et al.
       year: 2022
       venue: Science Advances
       doi: 10.1126/sciadv.abj2271
-      cited_by: 91
+      cited_by: 92
     downloads:
-      total: 54324
+      total: 54560
       years:
       - 2020
       - 2021
@@ -3089,8 +3093,8 @@ software:
       - 6706
       - 9983
       - 10102
-      - 8329
-      through: '2026-12-12'
+      - 8565
+      through: '2026-12-19'
     scholar_history:
       years:
       - 2021
@@ -3133,7 +3137,7 @@ software:
       doi: 10.21124/tes.2026.50.68
       cited_by: 0
     downloads:
-      total: 36294
+      total: 36486
       years:
       - 2016
       - 2017
@@ -3157,8 +3161,8 @@ software:
       - 2250
       - 2452
       - 2355
-      - 2729
-      through: '2026-12-12'
+      - 2921
+      through: '2026-12-19'
     scholar_history:
       years:
       - 2019
@@ -3184,21 +3188,21 @@ software:
       year: 2024
       venue: Geoscientific model development
       doi: 10.5194/gmd-17-1-2024
-      cited_by: 216
+      cited_by: 220
     - title: 'CHELSA-W5E5: daily 1 km meteorological forcing data for climate impact
         studies'
       authors: Dirk Nikolaus Karger et al.
       year: 2023
       venue: Earth system science data
       doi: 10.5194/essd-15-2445-2023
-      cited_by: 160
+      cited_by: 164
     - title: Global guidelines for the sustainable use of non-native trees to prevent
         tree invasions and mitigate their negative impacts
       authors: Giuseppe Brundu et al.
       year: 2020
       venue: NeoBiota
       doi: 10.3897/neobiota.61.58380
-      cited_by: 155
+      cited_by: 156
     - title: 'Plant respiration: Controlled by photosynthesis or biomass?'
       authors: Alessio Collalti et al.
       year: 2019
@@ -3211,9 +3215,9 @@ software:
       year: 2021
       venue: Ecology and Evolution
       doi: 10.1002/ece3.7391
-      cited_by: 112
+      cited_by: 113
     downloads:
-      total: 13321
+      total: 13348
       years:
       - 2020
       - 2021
@@ -3229,8 +3233,8 @@ software:
       - 1604
       - 1768
       - 997
-      - 335
-      through: '2026-12-10'
+      - 362
+      through: '2026-12-18'
     scholar_history:
       years:
       - 2019
@@ -3252,7 +3256,7 @@ software:
       - 7
       as_of: '2026-10-20'
   r3pg:
-    scholar: 61
+    scholar: 62
     scholar_entries: 2
     scholar_cites_url: https://scholar.google.com/scholar?cites=12131520588258606158,14490943841576546183,96140388996254093
     cran_ref:
@@ -3267,21 +3271,21 @@ software:
       year: 2024
       venue: Nature Food
       doi: 10.1038/s43016-024-01039-1
-      cited_by: 117
-    - title: Calibration of the process-based model 3-PG for major central European
-        tree species
-      authors: David I. Forrester et al.
-      year: 2021
-      venue: European Journal of Forest Research
-      doi: 10.1007/s10342-021-01370-3
-      cited_by: 64
+      cited_by: 126
     - title: Tree growth in Switzerland is increasingly constrained by rising evaporative
         demand
       authors: Volodymyr Trotsiuk et al.
       year: 2021
       venue: Journal of Ecology
       doi: 10.1111/1365-2745.13712
-      cited_by: 63
+      cited_by: 65
+    - title: Calibration of the process-based model 3-PG for major central European
+        tree species
+      authors: David I. Forrester et al.
+      year: 2021
+      venue: European Journal of Forest Research
+      doi: 10.1007/s10342-021-01370-3
+      cited_by: 65
     - title: Sharp decline in future productivity of tropical reforestation above
         29°C mean annual temperature
       authors: Anja Nölte et al.
@@ -3297,7 +3301,7 @@ software:
       doi: 10.1016/j.foreco.2021.119271
       cited_by: 28
     downloads:
-      total: 29255
+      total: 29409
       years:
       - 2020
       - 2021
@@ -3313,8 +3317,8 @@ software:
       - 3426
       - 3150
       - 2938
-      - 8419
-      through: '2026-12-12'
+      - 8573
+      through: '2026-12-19'
     scholar_history:
       years:
       - 2021
@@ -3342,7 +3346,7 @@ software:
       year: 2020
       venue: Global Change Biology
       doi: 10.1111/gcb.15409
-      cited_by: 102
+      cited_by: 104
     - title: A fundamental theorem for eco-environmental surface modelling and its
         applications
       authors: Guirui Yu et al.
@@ -3350,6 +3354,13 @@ software:
       venue: Science China Earth Sciences
       doi: 10.1007/s11430-019-9594-3
       cited_by: 77
+    - title: 'Parameter Estimation in Land Surface Models: Challenges and Opportunities
+        With Data Assimilation and Machine Learning'
+      authors: Nina Raoult et al.
+      year: 2025
+      venue: Journal of Advances in Modeling Earth Systems
+      doi: 10.1029/2024ms004733
+      cited_by: 71
     - title: Advancing simulations of water fluxes, soil moisture and drought stress
         by using the LWF-Brook90 hydrological model in R
       authors: Paul Schmidt‐Walter et al.
@@ -3357,20 +3368,13 @@ software:
       venue: Agricultural and Forest Meteorology
       doi: 10.1016/j.agrformet.2020.108023
       cited_by: 69
-    - title: 'Parameter Estimation in Land Surface Models: Challenges and Opportunities
-        With Data Assimilation and Machine Learning'
-      authors: Nina Raoult et al.
-      year: 2025
-      venue: Journal of Advances in Modeling Earth Systems
-      doi: 10.1029/2024ms004733
-      cited_by: 68
     - title: Regional carbon stock assessment and the potential effects of land cover
         change
       authors: James Fryer & Ian David Williams
       year: 2021
       venue: The Science of The Total Environment
       doi: 10.1016/j.scitotenv.2021.145815
-      cited_by: 56
+      cited_by: 57
     scholar_history:
       years:
       - 2019
@@ -3406,7 +3410,7 @@ software:
       year: 2024
       venue: Global Ecology and Conservation
       doi: 10.1016/j.gecco.2024.e02943
-      cited_by: 79
+      cited_by: 81
     - title: Scale dependency of joint species distribution models challenges interpretation
         of biotic interactions
       authors: Christian König et al.
@@ -3414,28 +3418,28 @@ software:
       venue: Journal of Biogeography
       doi: 10.1111/jbi.14106
       cited_by: 77
-    - title: Future trends of marine fish biomass distributions from the North Sea
-        to the Barents Sea
-      authors: Cesc Gordó−Vilaseca et al.
-      year: 2024
-      venue: Nature Communications
-      doi: 10.1038/s41467-024-49911-9
-      cited_by: 54
     - title: Spatial match–mismatch between predators and prey under climate change
       authors: Gemma Carroll et al.
       year: 2024
       venue: Nature Ecology & Evolution
       doi: 10.1038/s41559-024-02454-0
-      cited_by: 54
+      cited_by: 62
     - title: 'Opportunities and challenges of machine learning in bioprocesses: Categorization
         from different perspectives and future direction'
       authors: Seung Ji Lim et al.
       year: 2022
       venue: Bioresource Technology
       doi: 10.1016/j.biortech.2022.128518
-      cited_by: 54
+      cited_by: 57
+    - title: Future trends of marine fish biomass distributions from the North Sea
+        to the Barents Sea
+      authors: Cesc Gordó−Vilaseca et al.
+      year: 2024
+      venue: Nature Communications
+      doi: 10.1038/s41467-024-49911-9
+      cited_by: 56
     downloads:
-      total: 18352
+      total: 18638
       years:
       - 2022
       - 2023
@@ -3447,8 +3451,8 @@ software:
       - 2978
       - 3495
       - 3938
-      - 4081
-      through: '2026-12-12'
+      - 4367
+      through: '2026-12-19'
     scholar_history:
       years:
       - 2020
