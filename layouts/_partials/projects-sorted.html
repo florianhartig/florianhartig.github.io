@@ -1,0 +1,11 @@
+{{- /* Projects from data/projects.yaml in the order the site lists them:
+       current projects first (data order), then past ones by end year,
+       newest first (data order within a year), then those without years. */ -}}
+{{- $cur := slice }}{{ $past := slice }}{{ $undated := slice }}
+{{- range hugo.Data.projects.projects }}
+  {{- if not .end }}{{ $undated = $undated | append . }}
+  {{- else if and (eq .status "current") (ge (int .end) now.Year) }}{{ $cur = $cur | append . }}
+  {{- else }}{{ $past = $past | append . }}{{ end }}
+{{- end }}
+{{- $all := $cur | append (sort $past "end" "desc") | append $undated }}
+{{- return $all }}

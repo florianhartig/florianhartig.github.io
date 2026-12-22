@@ -28,4 +28,5 @@ phylogenetic patterns each mechanism, or combination, produces.
 
 The package is not on CRAN and can be installed from GitHub.
 
-**Authors:** Florian Hartig (maintainer), Paul Bauche, Bingxue Wu.
+**Authors:** Florian Hartig (maintainer), Paul Bauche, Bingxue Wu. **Contributors:** Stefan Paul, Betim Musa, Tankred Ott,
+Christian Buschbeck, Melina de Souza Leite, Andrea Ingrosso.

@@ -1,19 +1,10 @@
-{{- /* Hugo's sitemap, except that pages listing other pages carry the newest
-       date of what they list: git dates a list page by its own file only,
-       so /publications/ would keep an old lastmod when papers are added.
-       Nodes (home, sections) use their pages; pages with
-       lastmod_with_papers: true (co-authors, CV) use the paper pages.
-       Changes to data files alone (e.g. data/coauthors.yaml) move no date. */ -}}
+{{- /* Hugo's sitemap, with list pages dated by what they list (partial lastmod.html). */ -}}
 {{ printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  {{- $papers := where site.RegularPages "Section" "publications" }}
   {{- range where .Pages "Sitemap.Disable" "ne" true }}
   {{- if .Permalink }}
-  {{- $lastmod := .Lastmod }}
-  {{- $listed := slice }}
-  {{- if .IsNode }}{{ $listed = .RegularPagesRecursive }}{{ else if .Params.lastmod_with_papers }}{{ $listed = $papers }}{{ end }}
-  {{- range $listed }}{{ if .Lastmod.After $lastmod }}{{ $lastmod = .Lastmod }}{{ end }}{{ end }}
+  {{- $lastmod := partial "lastmod.html" . }}
   <url>
     <loc>{{ .Permalink }}</loc>{{ if not $lastmod.IsZero }}
     <lastmod>{{ safeHTML ($lastmod.Format "2006-01-02T15:04:05-07:00") }}</lastmod>{{ end }}{{ with .Sitemap.ChangeFreq }}

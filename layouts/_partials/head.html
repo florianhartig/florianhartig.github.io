@@ -24,7 +24,10 @@
 {{- $desc := .Description | default .Summary | default site.Params.description -}}
 {{- $desc = $desc | plainify | htmlUnescape | chomp -}}
 <meta name="description" content="{{ $desc }}">
+{{- /* Not on paper pages: there the site owner is often not the (first) author. */}}
+{{- if not (and (eq .Section "publications") .IsPage) }}
 <meta name="author" content="{{ site.Params.author.name }}">
+{{- end }}
 <link rel="canonical" href="{{ .Permalink }}">
 {{- with site.Params.googleSiteVerification }}
 <meta name="google-site-verification" content="{{ . }}">
@@ -77,11 +80,9 @@
 {{- with .OutputFormats.Get "rss" }}
 <link rel="alternate" type="application/rss+xml" href="{{ .Permalink }}" title="{{ site.Title }}">
 {{- end }}
-
 {{- $css := resources.Get "css/main.css" | minify | fingerprint -}}
 <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
 
-<link rel="manifest" href="{{ "site.webmanifest" | relURL }}">
 
 {{ partial "schema.html" . }}
 

@@ -6,7 +6,8 @@
        the finer Europe layers (scripts/world_map.py, same projection as each
        record's x/y). One dot per city (per-institution dots
        stacked on top of each other); the tooltip lists institution → names.
-       Each name links to /publications/?keys=… (exactly the joint papers). */ -}}
+       Each name links to the joint paper, or to /publications/?keys=… with
+       exactly the joint papers (partial coauthor-href.html). */ -}}
 {{- $c := hugo.Data.coauthors }}
 {{- $pubs := "/publications/" | relURL }}
 {{- $cities := newScratch }}
@@ -80,9 +81,9 @@
     <details class="ca-all-list">
       <summary>Show all {{ len $c.people }} names</summary>
     <p class="ca-all">
-      {{- range $i, $p := sort $c.people "id" }}{{ if $i }}, {{ end }}<a href="{{ $pubs }}?keys={{ delimit $p.papers "," }}&amp;with={{ $p.name | urlquery }}">{{ $p.name }}</a>{{ end -}}
+      {{- range $i, $p := sort $c.people "id" }}{{ if $i }}, {{ end }}<a href="{{ partial "coauthor-href.html" $p }}">{{ $p.name }}</a>{{ end -}}
     </p>
-    <p class="ca-note">Alphabetical by family name. Each name opens the list of joint publications.</p>
+    <p class="ca-note">Alphabetical by family name. Each name opens the joint publication, or the list of joint publications.</p>
     </details>
 
     <details class="ca-bycountry">
@@ -102,7 +103,7 @@
         {{- range $inst, $people := $byInst.Values }}
         {{- $iKeys := slice }}{{ range $people }}{{ $iKeys = $iKeys | append .papers }}{{ end }}
         <li><a class="ca-inst" href="{{ $pubs }}?keys={{ delimit (sort (uniq $iKeys)) "," }}&amp;at={{ $inst | urlquery }}">{{ $inst }}</a>:
-          {{- range $i, $p := $people }}{{ if $i }},{{ end }} <a href="{{ $pubs }}?keys={{ delimit $p.papers "," }}&amp;with={{ $p.name | urlquery }}">{{ $p.name }}</a>{{ end }}</li>
+          {{- range $i, $p := $people }}{{ if $i }},{{ end }} <a href="{{ partial "coauthor-href.html" $p }}">{{ $p.name }}</a>{{ end }}</li>
         {{- end }}
       </ul>
       {{- end }}

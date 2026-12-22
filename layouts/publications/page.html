@@ -82,6 +82,13 @@
              count line says so instead of showing 0. */}}
       {{- $onScholar := or .scholar .scholar_id }}
       {{- $spark := and $onScholar (gt (len $years) 0) }}
+      {{- /* The yearly history is fetched separately and can lag the total by
+             months; a chart summing to less than 90 % of the total shown
+             beside it, and at least 50 citations short, would mislead, so it
+             is left out until refetched. */}}
+      {{- $sum := 0 }}{{ range $vals }}{{ $sum = add $sum (int .) }}{{ end }}
+      {{- $tot := int (.scholar | default 0) }}
+      {{- if and (lt (mul $sum 10) (mul $tot 9)) (ge (sub $tot $sum) 50) }}{{ $spark = false }}{{ end }}
       {{- /* "Citation statistics: ▁▃▆█ ▶ 125 (Google Scholar) · …" the word-sized chart with its caret comes first, as a
              button that expands the full chart with years and values inline
              below the line; then the counts with their sources. */}}

@@ -60,8 +60,10 @@ CORPORATE = {"European Food Safety Authority": "EFSA"}
 
 def clean(s: str) -> str:
     # Some deposits glue a word to a following italic name ("on<i>Pinus").
-    s = re.sub(r"(?<=\w)<(i|em|b|scp)>", r" <\1>", s or "")
-    return re.sub(r"\s+", " ", html.unescape(TAG.sub("", s))).strip()
+    # Small caps (<scp>) sit inside a name ("block<scp>CV</scp>"): no space there.
+    s = re.sub(r"(?<=\w)<(i|em|b)>", r" <\1>", s or "")
+    s = re.sub(r"\s+", " ", html.unescape(TAG.sub("", s))).strip()
+    return re.sub(r"\s+(?=[:\u2010])", "", s)
 
 
 def crossref(doi: str) -> dict | None:

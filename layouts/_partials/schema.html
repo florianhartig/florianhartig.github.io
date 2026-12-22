@@ -125,6 +125,7 @@
     "isPartOf" (dict "@id" (printf "%s#website" site.BaseURL))
     "mainEntity" (dict "@id" $personID)
   -}}
+  {{- with partial "lastmod.html" . }}{{ if not .IsZero }}{{ $profile = merge $profile (dict "dateModified" (.Format "2006-01-02")) }}{{ end }}{{ end -}}
   {{- $graph := dict "@context" "https://schema.org" "@graph" (slice $person $website $profile) -}}
 <script type="application/ld+json">{{ $graph | jsonify (dict "indent" "  ") | safeJS }}</script>
 
@@ -306,9 +307,9 @@
     "isPartOf" (dict "@id" (printf "%s#website" site.BaseURL))
     "about" (dict "@id" $personID)
   -}}
-  {{- with .Lastmod -}}
+  {{- with partial "lastmod.html" . -}}{{- if not .IsZero -}}
     {{- $page = merge $page (dict "dateModified" (.Format "2006-01-02")) -}}
-  {{- end -}}
+  {{- end -}}{{- end -}}
 <script type="application/ld+json">{{ $page | jsonify (dict "indent" "  ") | safeJS }}</script>
 {{- /* The co-authors page sits under /publications/. */ -}}
 {{- if eq .RelPermalink "/publications/coauthors/" -}}

@@ -60,3 +60,5 @@ Disallow: /publications/*?
 Allow: /
 
 Sitemap: {{ "sitemap.xml" | absURL }}
+Sitemap: {{ "DHARMa/sitemap.xml" | absURL }}
+Sitemap: {{ "BayesianTools/sitemap.xml" | absURL }}

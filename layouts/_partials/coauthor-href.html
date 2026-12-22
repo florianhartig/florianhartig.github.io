@@ -1,0 +1,7 @@
+{{- /* Link target for a co-author's name: the paper page when there is one
+       joint paper, else the publication list filtered to the joint papers.
+       Input: a person record from data/coauthors.yaml. */ -}}
+{{- $pubs := "/publications/" | relURL }}
+{{- $href := printf "%s?keys=%s&with=%s" $pubs (delimit .papers ",") (.name | urlquery) }}
+{{- if eq (len .papers) 1 }}{{ $href = printf "%s%s/" $pubs (index .papers 0) }}{{ end }}
+{{- return $href }}

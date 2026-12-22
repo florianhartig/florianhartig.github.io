@@ -1,0 +1,12 @@
+{{- /* A page's modification date for the sitemap and structured data. Pages
+       listing other pages carry the newest date of what they list: git dates
+       a list page by its own file only, so /publications/ would keep an old
+       date when papers are added. Nodes (home, sections) use their pages;
+       pages with lastmod_with_papers: true (co-authors, CV) use the paper
+       pages. Changes to data files alone (e.g. data/coauthors.yaml) move no
+       date. Input: the page. */ -}}
+{{- $lastmod := .Lastmod }}
+{{- $listed := slice }}
+{{- if .IsNode }}{{ $listed = .RegularPagesRecursive }}{{ else if .Params.lastmod_with_papers }}{{ $listed = where site.RegularPages "Section" "publications" }}{{ end }}
+{{- range $listed }}{{ if .Lastmod.After $lastmod }}{{ $lastmod = .Lastmod }}{{ end }}{{ end }}
+{{- return $lastmod }}
