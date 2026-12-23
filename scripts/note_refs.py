@@ -9,9 +9,8 @@ A note that places a paper in its field cites other work in author–year form
 label. This script fetches the metadata of every such DOI from Crossref, once,
 and stores it in data/note_refs.yaml, so the site build stays offline and the
 reference list shows the registered metadata rather than retyped text. The page
-template fails the build if a cited DOI is missing from that file, and
-check_site.py checks that every listed reference is cited in the text and vice
-versa. data/note_refs.yaml must be committed with the .bib.
+template fails the build if a cited DOI is missing from that file.
+data/note_refs.yaml must be committed with the .bib.
 
     python3 scripts/note_refs.py            # add missing DOIs
     python3 scripts/note_refs.py --refresh  # re-fetch all

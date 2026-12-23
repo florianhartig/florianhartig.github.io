@@ -18,8 +18,8 @@
 #      are reported side by side rather than picked as "the" number.
 #
 # Usage:
-#   Rscript scripts/citation_stats.R                 # weekly: 5 history requests
-#   Rscript scripts/citation_stats.R --histories=20  # while the histories are first filled (once a day)
+#   Rscript scripts/citation_stats.R                 # monthly: totals only, no per-paper histories
+#   Rscript scripts/citation_stats.R --histories=5   # also fetch up to 5 per-paper histories
 #   (--citing also writes citing_papers.csv; --force overrides the one-run-per-20-h guard)
 #
 # Requires (install once):
@@ -70,10 +70,10 @@ OPENALEX_MAILTO <- ""  # keep empty: no personal data in requests unless explici
 
 dir.create(OUT_DIR, showWarnings = FALSE, recursive = TRUE)
 
-# Rolling Scholar histories (section 6). Scholar is used despite its robots.txt, gently — 5 history requests per run, 20 while the
-# file is first filled, at most one run per 20 hours.
+# Rolling Scholar histories (section 6): no history requests unless
+# --histories=N is given, at most one run per 20 hours.
 ARGS <- commandArgs(trailingOnly = TRUE)
-N_HIST <- if (any(grepl("^--histories=", ARGS))) as.integer(sub("^--histories=", "", grep("^--histories=", ARGS, value = TRUE)[1])) else 5L
+N_HIST <- if (any(grepl("^--histories=", ARGS))) as.integer(sub("^--histories=", "", grep("^--histories=", ARGS, value = TRUE)[1])) else 0L
 PAUSE <- c(20, 40)  # seconds between history requests, drawn uniformly
 LOG_PATH <- ".claude/maintenance/scholar_log.tsv"
 QUEUE_PATH <- ".claude/maintenance/scholar_queue.json"
@@ -517,8 +517,8 @@ if (dir.exists("content/software")) {
 #    they describe the same moment, on every run.
 #    Per-paper and per-package yearly histories need one request per Scholar
 #    entry. They are fetched in a slow rolling queue —
-#    at most N_HIST history requests per run (`--histories=N`, default 5;
-#    20 a day while the file is first filled), 20–40 s apart, never fetched
+#    at most N_HIST history requests per run (`--histories=N`, default 0),
+#    20–40 s apart, never fetched
 #    first, then the oldest. get_article_cite_history() does not throw when
 #    Scholar refuses — it returns an empty table — so 2 empty answers in a
 #    row stop the queue. Every history keeps its own date; whatever was not

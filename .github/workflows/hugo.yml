@@ -57,6 +57,39 @@ jobs:
         with:
           path: ./public
 
+  # Checks run next to the deploy and do not block it; a failure shows as a
+  # red mark on the commit.
+  check:
+    runs-on: ubuntu-latest
+    env:
+      HUGO_VERSION: 0.164.0
+    steps:
+      - name: Install Hugo CLI
+        run: |
+          wget -O ${{ runner.temp }}/hugo.deb \
+            https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_extended_${HUGO_VERSION}_linux-amd64.deb
+          sudo dpkg -i ${{ runner.temp }}/hugo.deb
+
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Publication pages match the .bib
+        run: |
+          # The co-author location cache is not in git; an empty one suffices here.
+          mkdir -p .claude/maintenance && echo '{}' > .claude/maintenance/coauthors.json
+          python3 scripts/bib2content.py
+          git diff --exit-code -- content/publications data/coauthors.yaml
+
+      - name: Build without warnings
+        env:
+          TZ: Europe/Berlin
+        run: hugo --panicOnWarning -d public
+
+      - name: Links, anchors, JSON-LD and sitemap
+        run: python3 scripts/ci_check.py public
+
   deploy:
     needs: build
     runs-on: ubuntu-latest
