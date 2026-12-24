@@ -3,7 +3,7 @@
 # institution … y: last known institution (mapped people only). Sources, notes and
 # ORCIDs are kept privately in .claude/maintenance/coauthors.json (not in the repo).
 # Values in JSON notation; hand edits must keep it.
-count: 715
+count: 717
 located: 697
 locations_as_of: "2026-12-10"
 merge: {"minnuno-f": "minunno-f", "efiom-e": "effiom-e", "schupp-g": "schupp-e", "lasch-p": "lasch-born-p", "strickland-w": "strickland-c"}
@@ -476,6 +476,18 @@ people:
     lon: 8.6595
     x: 519.9
     y: 70.9
+  - id: "de-souza-leite-m"
+    name: "Melina de Souza Leite"
+    aliases: []
+    n: 3
+    papers: ["trautner2026makes", "leite2025dispersion", "hulsmann2024latitudinal"]
+    institution: "University of Regensburg"
+    city: "Regensburg"
+    country: "Germany"
+    lat: 49.0151
+    lon: 12.1016
+    x: 527.9
+    y: 72.3
   - id: "etienne-r"
     name: "Rampal S. Etienne"
     aliases: []
@@ -1136,6 +1148,18 @@ people:
     lon: 11.5789
     x: 526.5
     y: 69.6
+  - id: "mcmahon-s"
+    name: "Sean M. McMahon"
+    aliases: ["Sean McMahon"]
+    n: 2
+    papers: ["trautner2026makes", "hulsmann2024latitudinal"]
+    institution: "UMR Botanique et Modélisation de l’Architecture des Plantes et des végétations"
+    city: "Montpellier"
+    country: "France"
+    lat: 43.6109
+    lon: 3.8763
+    x: 509.3
+    y: 88.8
   - id: "pohle-p"
     name: "Perdita Pohle"
     aliases: []
@@ -1280,18 +1304,6 @@ people:
     lon: -2.7999
     x: 493.8
     y: 57.9
-  - id: "de-souza-leite-m"
-    name: "Melina de Souza Leite"
-    aliases: []
-    n: 2
-    papers: ["leite2025dispersion", "hulsmann2024latitudinal"]
-    institution: "University of Regensburg"
-    city: "Regensburg"
-    country: "Germany"
-    lat: 49.0151
-    lon: 12.1016
-    x: 527.9
-    y: 72.3
   - id: "fritz-s"
     name: "Susanne A. Fritz"
     aliases: ["Susanne Fritz"]
@@ -3085,6 +3097,11 @@ people:
     lon: 13.7624
     x: 530.7
     y: 60.8
+  - id: "shue-j"
+    name: "Jessica Shue"
+    aliases: []
+    n: 1
+    papers: ["trautner2026makes"]
   - id: "signer-j"
     name: "Johannes Signer"
     aliases: []
@@ -3133,6 +3150,11 @@ people:
     lon: -3.7026
     x: 490.9
     y: 98.9
+  - id: "trautner-o"
+    name: "Oscar Trautner"
+    aliases: []
+    n: 1
+    papers: ["trautner2026makes"]
   - id: "trinzen-m"
     name: "Manfred Trinzen"
     aliases: []
@@ -4597,18 +4619,6 @@ people:
     lon: -90.7043
     x: 271.2
     y: 113.9
-  - id: "mcmahon-s"
-    name: "Sean M. McMahon"
-    aliases: []
-    n: 1
-    papers: ["hulsmann2024latitudinal"]
-    institution: "UMR Botanique et Modélisation de l’Architecture des Plantes et des végétations"
-    city: "Montpellier"
-    country: "France"
-    lat: 43.6109
-    lon: 3.8763
-    x: 509.3
-    y: 88.8
   - id: "mcshea-w"
     name: "William J. McShea"
     aliases: []

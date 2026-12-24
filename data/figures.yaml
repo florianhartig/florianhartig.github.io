@@ -189,6 +189,10 @@ taubert2013challenge:
   label: "Figure 1"
   caption: "Outline of tree size measurements in forests."
   source: "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0058036"
+trautner2026makes:
+  label: "Fig. 2"
+  caption: "Stem number and stem size of multi-stemmed individuals."
+  source: "https://ecoevorxiv.org/repository/view/16799/"
 trotsiuk2020assessing:
   label: "Figure 5"
   caption: "Spatial variation of simulated net primary productivity (NPP) anomalies (percent deviation) in selected extreme years relative to the 1961–1990 reference period for Picea abies (left) and Fagus sylvatica (right)."
