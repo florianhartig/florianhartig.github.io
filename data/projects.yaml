@@ -3,7 +3,7 @@
 # the projects counts box and the per-theme project links on /research/.
 # status: current | past (an entry with an `end` year before this year counts
 # as past automatically). start/end: years. role/funder/grant: fill in where
-# known (TODO Florian for past projects). summary: markdown.
+# known (past projects: to be completed). summary: markdown.
 # themes: ids from data/research.yaml (the theme sections of /research/ list
 # their projects; a project can belong to several themes).
 projects:
@@ -30,7 +30,7 @@ projects:
   - name: "sCOM"
     themes: ["communities", "statistics-ml"]
     status: past
-    # years from public sources, to be confirmed by Florian: sDiv meetings Oct 2021 and May 2022, https://www.idiv.de/scom
+    # years from public sources (to be confirmed): sDiv meetings Oct 2021 and May 2022, https://www.idiv.de/scom
     start: 2021
     end: 2022
     role: ""
@@ -52,7 +52,7 @@ projects:
   - name: "sELDiG"
     themes: ["macroecology"]
     status: past
-    # years from public sources, to be confirmed by Florian: sDiv meetings Oct 2017 and Jun 2018, https://www.idiv.de/en/seldig.html
+    # years from public sources (to be confirmed): sDiv meetings Oct 2017 and Jun 2018, https://www.idiv.de/en/seldig.html
     start: 2017
     end: 2018
     role: ""
@@ -64,7 +64,7 @@ projects:
     description: "An EU ERA-NET project on the mechanisms underlying forest resilience to climate change and on evaluating regionally adapted management."
     themes: ["process-models"]
     status: past
-    # years from public sources, to be confirmed by Florian: Mar 2017 to Feb 2020 per project flyer, https://archives.irstea.fr/www.reforce-project.eu/wp-content/uploads/2018/01/Flyer-Reforce-F.pdf
+    # years from public sources (to be confirmed): Mar 2017 to Feb 2020 per project flyer, https://archives.irstea.fr/www.reforce-project.eu/wp-content/uploads/2018/01/Flyer-Reforce-F.pdf
     start: 2017
     end: 2020
     role: ""
@@ -116,7 +116,7 @@ projects:
     summary: >-
       a DFG-funded theory and modelling project within the [Biodiversity Exploratories](https://www.biodiversity-exploratories.de/en/), Germany's long-term land-use and biodiversity research platform. In two phases (2014–2017 and 2017–2020), it fitted the process-based vegetation model LPJ-GUESS to Exploratory data with Bayesian statistics, to test mechanisms linking biodiversity, land use and ecosystem functions; see [rLPJGUESS](/software/rlpjguess/).
 
-# Projects led by others in which Florian Hartig is a partner (Florian, 6 Nov
+# Projects led by others in which Florian Hartig is a partner (6 Nov
 # 2026: listed briefly in their own section on /cv/, no project page, no bar
 # in the career box, not counted in the projects box).
 partner:

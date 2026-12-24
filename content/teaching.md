@@ -49,7 +49,7 @@ I also coordinate the MSc programme **Ecology, Evolution & Conservation
 - **In the media** (in German):
   - Clara Lietzmann,
     [<span lang="de">„Eine Glaskugel für die Natur: Regensburger Wissenschaftler wollen mit KI Bienen zählen“</span>](https://www.mittelbayerische.de/lokales/stadt-regensburg/eine-glaskugel-fuer-die-natur-regensburger-wissenschaftler-wollen-mit-ki-bienen-zaehlen-21427091),
-    Mittelbayerische Zeitung, 26 June 2026 (paywalled) — on the chair's two new bayklif2 projects using AI to study biodiversity.
+    Mittelbayerische Zeitung, 26 June 2026 (paywalled) — on two new bayklif2 projects in Regensburg using AI to study biodiversity.
   - Christian Schwägerl,
     [<span lang="de">„Gleiche Daten, unterschiedliche Resultate: Hat die Ökologie ein Glaubwürdigkeitsproblem?“</span>](https://www.riffreporter.de/de/umwelt/wissenschaftliche-methodik-datenanalyse-oekologie-forschungsqualitaet),
     RiffReporter, 16 April 2025 — on many-analyst studies in ecology.

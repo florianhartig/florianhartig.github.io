@@ -7,9 +7,9 @@
 # text: the short description (ring card; theme section if there is no long).
 # long: the theme section's text on /research/ (markdown, paragraphs separated
 # by a blank line): the research field in general and why it matters, ending
-# with a sentence on Florian's own focus; the papers are listed below it.
+# with a sentence on the site owner's own focus; the papers are listed below it.
 # Voice of text and long: first person, "I", now and then "my group"
-# (Florian, 7 Nov 2026).
+# (7 Nov 2026).
 # papers: publication keys shown as key papers on /research/.
 # software: page names under /software/.
 # figure: theme image on /research/ — a figure (or a cropped part of one) from

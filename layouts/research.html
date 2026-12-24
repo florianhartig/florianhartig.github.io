@@ -25,8 +25,7 @@
       {{- else }}
       <p>{{ .text | markdownify }}</p>
       {{- end }}
-      {{- /* Key papers, software and projects as one short paragraph (Florian,
-             6 Nov: no list); papers as author–year citations, the title on
+      {{- /* Key papers, software and projects as one short paragraph (6 Nov: no list); papers as author–year citations, the title on
              hover and on the paper page. */}}
       {{- $tp := slice }}{{ range $projects }}{{ if in .themes $id }}{{ $tp = $tp | append . }}{{ end }}{{ end }}
       <p class="theme-refs">
