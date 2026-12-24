@@ -209,3 +209,7 @@ wiegrebe2024analyzing:
   label: "Fig. 4"
   caption: "LongGWAS is viable with GMMAT/MAGEE and identifies five loci with genome-wide significance for eGFR-decline."
   source: "https://www.nature.com/articles/s41467-024-54483-9"
+wintermantel2026equivalence:
+  label: "Fig. 4"
+  caption: "Interpretation of pesticide effects based on different statistical tests."
+  source: "https://www.sciencedirect.com/science/article/pii/S0160412026005349"
