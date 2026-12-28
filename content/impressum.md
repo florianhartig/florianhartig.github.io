@@ -1,6 +1,6 @@
 ---
 title: "Impressum / Legal notice"
-description: "Impressum (legal notice) and privacy notice for florianhartig.github.io and the documentation sites of the R packages I maintain."
+description: "Impressum (legal notice) and privacy notice for florianhartig.github.io and the documentation sites of the R packages I maintain and the DHARMa teaching website."
 ---
 
 <div lang="de">
@@ -24,7 +24,10 @@ und im
 [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
 Dieser Hinweis gilt auch für die Dokumentationsseiten der R-Pakete, die ich
-betreue (BayesianTools, DHARMa, EcoPhyloSim, ProfoundData). Diese Seiten binden
+betreue (BayesianTools, DHARMa, EcoPhyloSim, ProfoundData), und für die Seite
+mit Lehrmaterial zu DHARMa
+([dharma-project.github.io/teaching](https://dharma-project.github.io/teaching/)).
+Die Paketseiten binden
 Grafiken (Status-Badges) oder Skripte von Drittanbietern ein, etwa von
 img.shields.io, r-pkg.org, repostatus.org, github.com oder
 cdnjs.cloudflare.com. Beim Laden erhalten diese Anbieter technisch
@@ -85,7 +88,10 @@ and in the
 [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
 This notice also applies to the documentation sites of the R packages I
-maintain (BayesianTools, DHARMa, EcoPhyloSim, ProfoundData). These sites embed
+maintain (BayesianTools, DHARMa, EcoPhyloSim, ProfoundData) and to the DHARMa
+teaching website
+([dharma-project.github.io/teaching](https://dharma-project.github.io/teaching/)).
+The package sites embed
 images (status badges) or scripts from third parties, for example from
 img.shields.io, r-pkg.org, repostatus.org, github.com or cdnjs.cloudflare.com. When these load, the providers receive your IP address for
 technical reasons.
