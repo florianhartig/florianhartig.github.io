@@ -14,6 +14,8 @@ links:
     url: "https://cran.r-project.org/web/packages/DHARMa/index.html"
   - name: "r-universe"
     url: "https://florianhartig.r-universe.dev/DHARMa"
+  - name: "Workshops"
+    url: "https://dharma-project.github.io/teaching/"
 # Entry in the publication list: title and first-release year
 # from the Crossref record of the CRAN DOI, authors from the credit line below.
 pub_entry:

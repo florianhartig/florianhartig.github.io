@@ -108,6 +108,10 @@ materials:
   - name: "Introduction to Bayesian Statistics with R"
     url: "https://florianhartig.github.io/LearningBayes/"
     kind: book
+  - name: "Teaching material for the DHARMa package"
+    url: "https://dharma-project.github.io/teaching/"
+    kind: notes
+    note: "slides, exercises and solutions of workshops and lectures on residual diagnostics"
   - name: "Grundlagen der Statistik"
     url: "https://theoreticalecology.github.io/BScStatistikUndBioinformatik/"
     kind: notes
