@@ -3,7 +3,7 @@
 # institution … y: last known institution (mapped people only). Sources, notes and
 # ORCIDs are kept privately in .claude/maintenance/coauthors.json (not in the repo).
 # Values in JSON notation; hand edits must keep it.
-count: 717
+count: 719
 located: 697
 locations_as_of: "2026-12-10"
 merge: {"minnuno-f": "minunno-f", "efiom-e": "effiom-e", "schupp-g": "schupp-e", "lasch-p": "lasch-born-p", "strickland-w": "strickland-c"}
@@ -3311,6 +3311,11 @@ people:
     lon: -1.256
     x: 497.2
     y: 64.4
+  - id: "bluthgen-n"
+    name: "Nico Blüthgen"
+    aliases: []
+    n: 1
+    papers: ["dormann2025predicting"]
   - id: "buddie-a"
     name: "Alan G. Buddie"
     aliases: []
@@ -3983,6 +3988,11 @@ people:
     lon: 9.9323
     x: 522.5
     y: 65.0
+  - id: "tinoco-b"
+    name: "Boris A. Tinoco"
+    aliases: []
+    n: 1
+    papers: ["dormann2025predicting"]
   - id: "topper-j"
     name: "Joachim Paul Töpper"
     aliases: []
